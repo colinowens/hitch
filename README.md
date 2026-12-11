@@ -18,12 +18,12 @@ A cosine-corrected geographic projection (`cos(meanLat)`) for datasets with lati
 ### Force-Directed — *Star Wars* + *Andor*
 An underdamped spring-damper physics simulation with boundary bounce and **label bounding-box repulsion** so character names settle into readable clusters—combining Evelina Gabasova's Episodes I–VII interaction network with *Andor* characters bridged through Mon Mothma and Bail Organa (shown with **Qui-Gon** selected).
 
-![Force-directed layout of Star Wars and Andor characters with Qui-Gon selected](docs/screenshots/force-starwars.svg)
+![Force-directed layout of Star Wars and Andor characters with Qui-Gon selected](docs/screenshots/force-starwars-quigon.svg)
 
 ### Radial — Composers & Influences
 Center-pulled Bézier curves connecting each node to its influences around a sortable ring, with living composers highlighted in red (sorted by **Connections** with **Stravinsky, Igor** selected).
 
-![Radial layout of classical composers and their influences with Stravinsky selected](docs/screenshots/radial-composers.svg)
+![Radial layout of classical composers and their influences with Stravinsky selected](docs/screenshots/radial-composers-stravinsky.svg)
 
 ### Plot — Sorted Time-Series / Connections
 Maps any active sort key along the X-axis against total connections on the Y-axis using 3-segment right-angle orthogonal routing (shown sorted by **Scenes** with **C-3PO** selected).
