@@ -1,3 +1,4 @@
+import { computeGeoLabelPlacements } from '../layout/geoLabels';
 import { computePlotBounds } from '../layout/layouts';
 import { getHighlightedSet, getSearchMatches } from './canvas';
 import type { AppState, HitchNode } from '../types';
@@ -50,14 +51,19 @@ export function buildSvgDocument(
     const isFocusedEdge =
       focusId !== null && (edge.sourceId === focusId || edge.targetId === focusId);
 
-    let stroke = `rgba(220,38,38,${nodes.length > 200 ? 0.14 : 0.22})`;
-    let strokeWidth = '0.6';
+    let stroke = edge.color ?? `rgba(220,38,38,${nodes.length > 200 ? 0.14 : 0.22})`;
+    let strokeWidth = edge.color ? '1.4' : '0.6';
+    let strokeOpacity = edge.color ? '0.78' : '1';
     if (focusId !== null && !isFocusedEdge) {
-      stroke = 'rgba(220,38,38,0.045)';
+      stroke = edge.color ?? 'rgba(220,38,38,0.045)';
       strokeWidth = '0.45';
+      strokeOpacity = edge.color ? '0.14' : '1';
     } else if (isFocusedEdge) {
-      stroke = edge.targetId === focusId ? 'rgba(220,38,38,0.78)' : 'rgba(15,118,110,0.78)';
-      strokeWidth = '1.4';
+      stroke =
+        edge.color ??
+        (edge.targetId === focusId ? 'rgba(220,38,38,0.78)' : 'rgba(15,118,110,0.78)');
+      strokeWidth = edge.color ? '2.2' : '1.4';
+      strokeOpacity = edge.color ? '0.95' : '1';
     }
 
     let d = '';
@@ -77,17 +83,18 @@ export function buildSvgDocument(
       const ctrlX = (dst.x + src.x) / 2 - (dy / dist) * bend;
       const ctrlY = (dst.y + src.y) / 2 + (dx / dist) * bend;
       d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} Q ${ctrlX.toFixed(2)} ${ctrlY.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
-    } else if (layout === 'force') {
+    } else if (layout === 'force' || layout === 'geo') {
       d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} L ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     } else {
       d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} C ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} ${cx.toFixed(2)} ${cy.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     }
 
-    edgePaths.push(`<path d="${d}" stroke="${stroke}" stroke-width="${strokeWidth}" />`);
+    edgePaths.push(`<path d="${d}" stroke="${stroke}" stroke-opacity="${strokeOpacity}" stroke-width="${strokeWidth}" />`);
   }
 
   const fontSize = nodes.length > 200 ? 7.5 : 10;
   const nodeElements: string[] = [];
+  const geoLabeledNodes: HitchNode[] = [];
 
   for (const node of orderedNodes) {
     const isFocused = node.id === focusId;
@@ -101,20 +108,23 @@ export function buildSvgDocument(
     const deg = ((node.angle * 180) / Math.PI).toFixed(2);
     const nodeSize = isFocused ? 9 : isNeighbor || isSearchHit ? 6.5 : 4.8;
 
+    const glyphOpacity = isDimmed && node.color ? '0.18' : '1';
     const glyphFill = isFocused
       ? '#b91c1c'
-      : isDimmed
-        ? 'rgba(0,60,0,0.16)'
-        : 'rgb(0,60,0)';
+      : node.color
+        ? node.color
+        : isDimmed
+          ? 'rgba(0,60,0,0.16)'
+          : 'rgb(0,60,0)';
 
     if (shape === 'circle') {
       nodeElements.push(
-        `<circle cx="${x}" cy="${y}" r="${(nodeSize * 0.52).toFixed(2)}" fill="${glyphFill}" />`,
+        `<circle cx="${x}" cy="${y}" r="${(nodeSize * 0.52).toFixed(2)}" fill="${glyphFill}" fill-opacity="${glyphOpacity}" />`,
       );
     } else if (shape === 'rectangle') {
       const side = nodeSize * 1.15;
       nodeElements.push(
-        `<rect x="${(node.x - side / 2).toFixed(2)}" y="${(node.y - side / 2).toFixed(2)}" width="${side.toFixed(2)}" height="${side.toFixed(2)}" fill="${glyphFill}" />`,
+        `<rect x="${(node.x - side / 2).toFixed(2)}" y="${(node.y - side / 2).toFixed(2)}" width="${side.toFixed(2)}" height="${side.toFixed(2)}" fill="${glyphFill}" fill-opacity="${glyphOpacity}" />`,
       );
     } else {
       const scale = isFocused ? 1.5 : isNeighbor || isSearchHit ? 1.2 : 1;
@@ -131,11 +141,17 @@ export function buildSvgDocument(
       layout === 'horizon' ||
       layout === 'grid' ||
       (layout === 'force' && (nodes.length <= 160 || node.highlight)) ||
+      (layout === 'geo' && node.highlight) ||
       isFocused ||
       isNeighbor ||
       isSearchHit;
 
     if (!showLabel) continue;
+
+    if (layout === 'geo') {
+      geoLabeledNodes.push(node);
+      continue;
+    }
 
     const offsetX = layout === 'radial' ? (node.highlight ? 18 : 10) : 8;
     const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.78;
@@ -153,6 +169,33 @@ export function buildSvgDocument(
     nodeElements.push(
       `<text transform="translate(${x}, ${y}) rotate(${deg})" x="${offsetX}" y="0" dominant-baseline="central" fill="${labelFill}" font-size="${fontSize}"${fontWeight}>${escapeXml(text)}</text>`,
     );
+  }
+
+  if (layout === 'geo' && geoLabeledNodes.length > 0) {
+    const geoFontSize = 7.5;
+    const placements = computeGeoLabelPlacements(
+      geoLabeledNodes,
+      nodes,
+      (n) => (schema.formatNodeLabel ? schema.formatNodeLabel(n) : n.label),
+      geoFontSize,
+    );
+    for (const p of placements) {
+      const isFocused = p.node.id === focusId;
+      const isNeighbor = highlighted?.has(p.node.id) ?? false;
+      const isSearchHit = searchMatches?.has(p.node.id) ?? false;
+      const isDimmed =
+        (highlighted !== null && !isNeighbor) || (searchMatches !== null && !isSearchHit);
+      const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.85;
+      const labelFill = p.node.highlight
+        ? `rgba(17,24,39,${alpha})`
+        : `rgba(55,65,81,${alpha})`;
+      const anchor = p.align === 'left' ? 'start' : 'end';
+      const fontWeight = isFocused ? ' font-weight="700"' : '';
+
+      nodeElements.push(
+        `<text x="${p.lx.toFixed(2)}" y="${p.ly.toFixed(2)}" text-anchor="${anchor}" dominant-baseline="central" fill="${labelFill}" font-size="${geoFontSize}"${fontWeight}>${escapeXml(p.text)}</text>`,
+      );
+    }
   }
 
   let inspectorSvg = '';

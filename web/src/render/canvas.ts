@@ -1,3 +1,4 @@
+import { computeGeoLabelPlacements } from '../layout/geoLabels';
 import { computePlotBounds } from '../layout/layouts';
 import type { AppState, HitchNode } from '../types';
 
@@ -101,13 +102,21 @@ export function renderCanvas(
       focusId !== null && (edge.sourceId === focusId || edge.targetId === focusId);
 
     if (focusId !== null && !isFocusedEdge) {
-      ctx.strokeStyle = 'rgba(220, 38, 38, 0.04)';
+      ctx.strokeStyle = edge.color ?? 'rgba(220, 38, 38, 0.04)';
+      ctx.globalAlpha = edge.color ? 0.14 : 1;
       ctx.lineWidth = 0.4 / viewport.scale;
     } else if (isFocusedEdge) {
       ctx.strokeStyle =
-        edge.targetId === focusId ? 'rgba(220, 38, 38, 0.72)' : 'rgba(15, 118, 110, 0.72)';
-      ctx.lineWidth = 1.35 / viewport.scale;
+        edge.color ??
+        (edge.targetId === focusId ? 'rgba(220, 38, 38, 0.72)' : 'rgba(15, 118, 110, 0.72)');
+      ctx.globalAlpha = edge.color ? 0.95 : 1;
+      ctx.lineWidth = (edge.color ? 2.2 : 1.35) / viewport.scale;
+    } else if (edge.color) {
+      ctx.strokeStyle = edge.color;
+      ctx.globalAlpha = 0.78;
+      ctx.lineWidth = 1.4 / viewport.scale;
     } else {
+      ctx.globalAlpha = 1;
       const baseAlpha = nodes.length > 200 ? 0.12 : 0.22;
       ctx.strokeStyle = `rgba(220, 38, 38, ${baseAlpha})`;
       ctx.lineWidth = 0.55 / viewport.scale;
@@ -133,7 +142,7 @@ export function renderCanvas(
       const ctrlX = (dst.x + src.x) / 2 - (dy / dist) * bend;
       const ctrlY = (dst.y + src.y) / 2 + (dx / dist) * bend;
       ctx.quadraticCurveTo(ctrlX, ctrlY, src.x, src.y);
-    } else if (layout === 'force') {
+    } else if (layout === 'force' || layout === 'geo') {
       ctx.lineTo(src.x, src.y);
     } else {
       ctx.bezierCurveTo(dst.x, dst.y, cx, cy, src.x, src.y);
@@ -146,6 +155,8 @@ export function renderCanvas(
   ctx.font = `${fontSize}px ${FONT_FAMILY}`;
   ctx.textBaseline = 'middle';
 
+  const geoLabeledNodes: HitchNode[] = [];
+
   for (const node of orderedNodes) {
     const isFocused = node.id === focusId;
     const isNeighbor = highlighted?.has(node.id) ?? false;
@@ -154,11 +165,14 @@ export function renderCanvas(
       (highlighted !== null && !isNeighbor) || (searchMatches !== null && !isSearchHit);
 
     const nodeSize = isFocused ? 9 : isNeighbor || isSearchHit ? 6.5 : 4.8;
+    ctx.globalAlpha = isDimmed && node.color ? 0.18 : 1;
     ctx.fillStyle = isFocused
       ? '#b91c1c'
-      : isDimmed
-        ? 'rgba(0, 60, 0, 0.16)'
-        : 'rgb(0, 60, 0)';
+      : node.color
+        ? node.color
+        : isDimmed
+          ? 'rgba(0, 60, 0, 0.16)'
+          : 'rgb(0, 60, 0)';
 
     if (shape === 'circle') {
       ctx.beginPath();
@@ -175,17 +189,24 @@ export function renderCanvas(
       ctx.fillRect(node.x - w * 1.15, node.y - h * 0.6, w, h);
       ctx.fillRect(node.x + w * 0.15, node.y - h * 0.35, w, h);
     }
+    ctx.globalAlpha = 1;
 
     const showLabel =
       layout === 'radial' ||
       layout === 'horizon' ||
       layout === 'grid' ||
       (layout === 'force' && (nodes.length <= 160 || node.highlight)) ||
+      (layout === 'geo' && (node.highlight || viewport.scale >= 1.8)) ||
       isFocused ||
       isNeighbor ||
       isSearchHit;
 
     if (!showLabel) continue;
+
+    if (layout === 'geo') {
+      geoLabeledNodes.push(node);
+      continue;
+    }
 
     ctx.save();
     ctx.translate(node.x, node.y);
@@ -204,6 +225,34 @@ export function renderCanvas(
           ? schema.formatNodeLabel(node)
           : node.label;
     ctx.fillText(text, offsetX, 0);
+    ctx.restore();
+  }
+
+  if (layout === 'geo' && geoLabeledNodes.length > 0) {
+    const geoFontSize = Math.min(9, 10.5 / viewport.scale);
+    const placements = computeGeoLabelPlacements(
+      geoLabeledNodes,
+      nodes,
+      (n) => (schema.formatNodeLabel ? schema.formatNodeLabel(n) : n.label),
+      geoFontSize,
+    );
+
+    ctx.save();
+    ctx.font = `${geoFontSize}px ${FONT_FAMILY}`;
+    for (const p of placements) {
+      const isFocused = p.node.id === focusId;
+      const isNeighbor = highlighted?.has(p.node.id) ?? false;
+      const isSearchHit = searchMatches?.has(p.node.id) ?? false;
+      const isDimmed =
+        (highlighted !== null && !isNeighbor) || (searchMatches !== null && !isSearchHit);
+
+      const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.85;
+      ctx.fillStyle = p.node.highlight
+        ? `rgba(17, 24, 39, ${alpha})`
+        : `rgba(55, 65, 81, ${alpha})`;
+      ctx.textAlign = p.align;
+      ctx.fillText(p.text, p.lx, p.ly);
+    }
     ctx.restore();
   }
 

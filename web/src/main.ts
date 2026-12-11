@@ -3,8 +3,10 @@ import composersRaw from '../../data/composers.txt?raw';
 import starWarsData from './data/starwars.json';
 import { loadComposersGraph } from './data/composersAdapter';
 import { parseDelimitedRelations } from './data/edgeListParser';
+import { loadMbtaGraph } from './data/mbtaAdapter';
 import { loadStarWarsGraph, type StarWarsJson } from './data/starWarsAdapter';
 import { kickForceSimulation, stepForceSimulation } from './layout/forceSimulation';
+import { hasGeoCoordinates } from './layout/geoLabels';
 import { applyLayout } from './layout/layouts';
 import { sortNodes } from './layout/sorters';
 import { renderCanvas } from './render/canvas';
@@ -79,6 +81,22 @@ function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
   state.hoveredId = null;
   state.selectedId = null;
 
+  const hasGeo = hasGeoCoordinates(
+    graph.nodes,
+    graph.schema.geo?.latKey,
+    graph.schema.geo?.lonKey,
+  );
+  const geoBtn = document.querySelector<HTMLButtonElement>('button[data-layout="geo"]');
+  if (geoBtn) {
+    geoBtn.style.display = hasGeo ? '' : 'none';
+  }
+  if (!hasGeo && state.layout === 'geo') {
+    state.layout = 'radial';
+    document.querySelectorAll<HTMLButtonElement>('button[data-layout]').forEach((b) => {
+      b.classList.toggle('active', b.dataset.layout === 'radial');
+    });
+  }
+
   renderSortButtons(graph.schema.sortKeys, state.sortId, (sortId) => {
     state.sortId = sortId;
     recomputeLayout();
@@ -109,7 +127,9 @@ function loadActiveDataset(snapImmediately: boolean): void {
     ? parseDelimitedRelations(customRawData.text, customRawData.name, limit)
     : activeBuiltin === 'star-wars'
       ? loadStarWarsGraph(starWarsData as StarWarsJson, limit)
-      : loadComposersGraph(composersRaw, limit);
+      : activeBuiltin === 'mbta'
+        ? loadMbtaGraph(limit)
+        : loadComposersGraph(composersRaw, limit);
   applyGraph(graph, snapImmediately);
 }
 

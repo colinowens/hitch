@@ -1,787 +1,799 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780">
   <rect width="100%" height="100%" fill="#ffffff" />
   
   <g fill="none">
-    <path d="M 573.86 343.26 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 653.73 176.98 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 446.64 63.93 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 630.19 232.14 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 546.83 63.49 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 607.82 161.08 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 574.07 215.89 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 544.04 375.00 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 219.36 143.61" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 286.45 65.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 365.42 289.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 400.88 48.00 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 590.99 48.00 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 489.89 80.54 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 478.18 338.23 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 457.00 165.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 287.90 214.19 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 235.34 251.82 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 415.20 555.74 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 286.52 429.97" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 327.38 409.80 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 412.86 501.53 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 303.67 162.26 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 462.81 120.19 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 504.41 177.35 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 454.24 265.66 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 703.67 120.09 L 454.24 265.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 624.40 459.68 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 573.86 343.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 365.42 289.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 478.18 338.23" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 573.86 343.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 744.35 251.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 573.86 343.26 L 498.07 528.83" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 624.40 459.68 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 557.89 618.40 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 624.40 459.68 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 624.40 459.68 L 709.03 331.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 517.98 424.14 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 825.20 467.74 L 624.40 459.68" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 624.40 459.68 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 704.72 655.77 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 811.00 237.67 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 689.28 486.08 L 709.03 331.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 517.98 424.14 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 689.28 486.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 339.86 181.35 L 519.92 103.64" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 339.86 181.35 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 339.86 181.35 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 339.86 181.35 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 160.11 293.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 339.86 181.35 L 160.11 293.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 267.31 564.50 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 131.65 466.27 L 267.31 564.50" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 131.65 466.27 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 693.79 48.00 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 267.31 564.50 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 354.20 233.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 653.73 176.98 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 653.73 176.98 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 653.73 176.98 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 446.64 63.93" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 446.64 63.93" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 421.81 403.63 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 313.56 480.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 546.83 63.49 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 630.19 232.14 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 546.83 63.49 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 546.83 63.49 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 501.51 367.07 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 630.19 232.14 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 492.90 461.21" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 653.73 176.98" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 653.73 176.98 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 492.90 461.21" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 492.90 461.21" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 607.82 161.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 546.83 63.49 L 607.82 161.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 559.49 135.25 L 630.19 232.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 613.74 313.91 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 613.74 313.91 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 613.74 313.91 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 544.04 375.00 L 481.50 245.10" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 544.04 375.00 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 544.04 375.00 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 544.04 375.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 613.74 313.91 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 313.56 480.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 354.20 233.74 L 405.04 138.69" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 301.31 271.82 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 301.31 271.82" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 301.31 271.82 L 313.56 480.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 267.31 564.50 L 313.56 480.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 219.36 143.61" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 301.31 271.82" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 131.65 466.27 L 160.11 293.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 219.36 143.61 L 286.45 65.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 358.02 111.88 L 286.45 65.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 684.30 266.99 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 684.30 266.99" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 574.07 215.89 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 574.07 215.89 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 365.42 289.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 365.42 289.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 519.92 103.64 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 400.88 48.00 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 400.88 48.00 L 590.99 48.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 400.88 48.00 L 489.89 80.54" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 590.99 48.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 489.89 80.54 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 489.89 80.54 L 590.99 48.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 322.12 534.90 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 322.12 534.90 L 214.90 516.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 214.90 516.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 322.12 534.90 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 243.39 462.77 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 322.12 534.90 L 243.39 462.77" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 243.39 462.77" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 478.18 338.23 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 457.00 165.66 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 478.18 338.23 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 478.18 338.23" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 478.18 338.23 L 457.00 165.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 457.00 165.66 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 457.00 165.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 518.66 227.79 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 563.84 299.23" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 563.84 299.23 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 404.49 356.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 684.30 266.99 L 518.66 227.79" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 243.39 462.77 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 287.90 214.19" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 287.90 214.19 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 287.90 214.19 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 326.31 348.27" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.67 200.07 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 287.90 214.19 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 287.90 214.19 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 786.82 136.24 L 574.07 215.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 527.65 279.29" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 285.12 327.26" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 235.34 251.82 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 415.20 555.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 467.43 387.43 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 795.49 347.61 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 777.85 494.08 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 795.49 347.61" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 795.49 347.61" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 777.85 494.08 L 795.49 347.61" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 702.71 524.60" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 777.85 494.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 777.85 494.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 527.65 279.29 L 365.42 289.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 365.42 289.30 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 208.20 369.71" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 286.52 429.97" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 707.40 195.45 L 441.92 322.49" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 326.31 348.27 L 415.20 555.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 404.49 356.18 L 286.52 429.97" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 286.52 429.97" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 744.35 251.87 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 481.50 245.10 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 744.35 251.87 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 761.88 449.22" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 761.88 449.22 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 478.18 338.23 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 403.37 307.67" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 412.86 501.53 L 327.38 409.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 441.92 322.49 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 607.82 161.08" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 327.38 409.80 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 412.86 501.53 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.20 713.05 L 527.33 692.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 527.33 692.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 527.33 692.78" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 445.20 713.05" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 445.20 713.05" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 487.83 601.73 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 487.83 601.73 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 487.83 601.73 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 487.83 601.73 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 487.83 601.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 487.83 601.73 L 445.20 713.05" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 364.89 550.58 L 487.83 601.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.20 713.05 L 572.25 568.81" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 364.89 550.58 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 557.89 618.40 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 557.89 618.40 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 798.09 403.90 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 369.97 388.80 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 557.89 618.40 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 303.67 162.26 L 462.81 120.19" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 798.09 403.90" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 642.58 106.25" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 185.79 447.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 369.97 388.80 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 303.67 162.26 L 504.41 177.35" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 445.27 442.06 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 303.67 162.26 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 498.07 528.83" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 396.42 424.06" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 498.07 528.83" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 752.09 312.63" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 636.59 284.87" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 715.86 429.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 715.86 429.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 715.86 429.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 715.86 429.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 752.09 312.63" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 636.59 284.87 L 752.09 312.63" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 498.07 528.83" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 498.07 528.83 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 540.65 479.16 L 467.43 387.43" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 498.07 528.83" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 392.42 621.16 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 704.72 655.77" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 704.72 655.77 L 825.20 467.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 825.20 467.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 825.20 467.74 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 704.72 655.77 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 825.20 467.74 L 935.02 410.84" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 811.00 237.67 L 698.52 396.45" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 973.86 285.06 L 935.02 410.84" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 973.86 285.06 L 825.20 467.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 935.02 410.84 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 709.03 331.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 709.03 331.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 709.03 331.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1025.71 390.19 L 935.02 410.84" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1025.71 390.19 L 825.20 467.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 517.98 424.14 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 517.98 424.14 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 517.98 424.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 825.20 467.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 753.33 384.19" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 679.33 556.74 L 611.84 590.80" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 580.53 395.02" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 618.69 518.14 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 558.18 442.66 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 580.53 395.02 L 679.33 556.74" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 616.03 414.95 L 761.47 567.73" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 935.02 410.84 L 1067.67 305.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 863.93 178.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 732.02 474.44 L 855.98 293.76" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 825.20 467.74 L 616.03 414.95" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 825.20 467.74 L 618.69 518.14" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 936.99 333.03 L 855.98 293.76" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 947.36 214.35 L 936.99 333.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 936.99 333.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 936.99 333.03 L 863.93 178.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 947.36 214.35 L 855.98 293.76" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 753.33 384.19 L 855.98 293.76" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 855.98 293.76 L 863.93 178.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 947.36 214.35 L 753.33 384.19" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 947.36 214.35 L 863.93 178.03" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 558.18 442.66" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 698.52 396.45 L 540.65 479.16" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 783.30 752.00 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 1017.52 672.75 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 915.41 752.00 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 919.94 640.68 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 841.79 734.89 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 915.41 752.00 L 783.30 752.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 919.94 640.68 L 783.30 752.00" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 915.41 752.00 L 1017.52 672.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 841.79 734.89 L 1017.52 672.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.57 628.32 L 915.42 552.85" stroke="rgba(220,38,38,0.78)" stroke-width="1.4" />
-    <path d="M 829.21 587.18 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 768.13 646.39 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 963.56 655.44 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 971.49 718.79 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 906.53 693.15 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1017.52 672.75 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 866.58 428.21 L 915.42 552.85" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 768.13 646.39 L 829.21 587.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 963.56 655.44 L 829.21 587.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 829.21 587.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 906.53 693.15 L 829.21 587.18" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 963.56 655.44 L 768.13 646.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.57 628.32 L 768.13 646.39" stroke="rgba(220,38,38,0.78)" stroke-width="1.4" />
-    <path d="M 657.91 750.63 L 768.13 646.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 702.71 524.60 L 768.13 646.39" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 657.91 750.63 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 720.43 733.15 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 602.48 713.48 L 702.71 524.60" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 866.58 428.21 L 702.71 524.60" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 648.41 367.75 L 702.71 524.60" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.57 628.32 L 702.71 524.60" stroke="rgba(220,38,38,0.78)" stroke-width="1.4" />
-    <path d="M 853.26 511.61 L 702.71 524.60" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 866.58 428.21 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.26 511.61 L 648.41 367.75" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.26 511.61 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 1019.37 752.00 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 971.49 718.79 L 853.57 628.32" stroke="rgba(15,118,110,0.78)" stroke-width="1.4" />
-    <path d="M 971.49 718.79 L 841.79 734.89" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1053.32 551.49 L 971.04 531.36" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1078.46 613.30 L 971.04 531.36" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 906.53 693.15 L 971.04 531.36" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1092.51 457.30 L 971.04 531.36" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1017.52 672.75 L 971.04 531.36" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.57 628.32 L 971.04 531.36" stroke="rgba(220,38,38,0.78)" stroke-width="1.4" />
-    <path d="M 906.53 693.15 L 1078.46 613.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 1092.51 457.30 L 1078.46 613.30" stroke="rgba(220,38,38,0.045)" stroke-width="0.45" />
-    <path d="M 853.57 628.32 L 1053.32 551.49" stroke="rgba(220,38,38,0.78)" stroke-width="1.4" />
+    <path d="M 695.33 323.10 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 554.27 394.61 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 503.40 254.92" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 577.41 287.51 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.96 118.03 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 470.39 108.18 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 665.62 181.54 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 616.07 70.29 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 715.09 245.63 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 689.80 210.79 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.32 405.14 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 395.09 371.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 255.99 290.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 307.67 111.08" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 621.53 164.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 440.42 60.19 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 523.73 48.00 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 387.50 90.37 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 564.20 332.99 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 693.67 135.96" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 346.03 268.03 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 338.83 195.12 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 484.78 556.42 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 576.79 147.52" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 582.73 202.18 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 446.29 337.54 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 279.43 376.49 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 246.42 233.74 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 272.34 174.21 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.40 254.92 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.28 83.14 L 503.40 254.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 585.81 475.20 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 554.27 394.61 L 695.33 323.10" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 665.62 181.54" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 621.53 164.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 564.20 332.99" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 695.33 323.10" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 829.52 289.50" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 695.33 323.10 L 666.21 504.33" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 585.81 475.20 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 563.42 588.68 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 585.81 475.20 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 585.81 475.20 L 462.18 267.44" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 409.26 523.32 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 734.80 364.06 L 585.81 475.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 585.81 475.20 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 548.55 277.82 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 303.51 253.72 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 495.24 354.70 L 462.18 267.44" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 409.26 523.32 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 495.24 354.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 360.95 357.67" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 379.48 154.23 L 559.42 58.78" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 379.48 154.23 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 379.48 154.23 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 545.56 237.12 L 507.97 318.73" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 379.48 154.23 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 189.81 214.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 379.48 154.23 L 189.81 214.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 258.83 438.46 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 162.79 367.37 L 258.83 438.46" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 162.79 367.37 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 612.88 265.38" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 507.97 318.73 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 799.22 48.00 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 395.09 371.64" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 507.97 318.73 L 395.09 371.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 395.09 371.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 258.83 438.46 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 545.56 237.12 L 435.65 384.76" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 577.41 287.51 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 577.41 287.51" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 500.62 443.74 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 400.93 221.14 L 435.65 384.76" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 554.27 394.61 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 554.27 394.61 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.96 118.03 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.96 118.03 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 638.96 118.03 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 470.39 108.18" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 577.41 287.51 L 470.39 108.18" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 524.09 165.42 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 500.62 443.74 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 358.31 494.89" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 616.07 70.29 L 665.62 181.54" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 665.62 181.54 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 665.62 181.54" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 616.07 70.29 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 616.07 70.29 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 524.09 165.42 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 554.27 394.61 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 554.27 394.61 L 665.62 181.54" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 647.94 359.11" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 665.62 181.54 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 665.62 181.54" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 642.48 547.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 638.96 118.03" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.96 118.03 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 685.13 374.45" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 612.88 265.38 L 642.48 547.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 642.48 547.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 715.09 245.63" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 616.07 70.29 L 715.09 245.63" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 524.09 165.42 L 665.62 181.54" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 760.19 228.61 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 536.76 369.21" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 760.19 228.61 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 760.19 228.61 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 545.56 237.12 L 608.53 347.32" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 545.56 237.12 L 689.80 210.79" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 646.90 299.27 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 503.32 405.14 L 545.56 237.12" stroke="rgba(15,118,110,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 608.53 347.32 L 689.80 210.79" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 608.53 347.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.32 405.14 L 608.53 347.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 689.80 210.79" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 503.32 405.14 L 689.80 210.79" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 503.32 405.14" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 760.19 228.61 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 608.53 347.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 689.80 210.79" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 395.09 371.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 358.31 494.89" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 435.65 384.76 L 395.09 371.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 389.20 285.99 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 389.20 285.99" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 389.20 285.99 L 358.31 494.89" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 258.83 438.46 L 358.31 494.89" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 255.99 290.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 389.20 285.99" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 162.79 367.37 L 189.81 214.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 255.99 290.19 L 307.67 111.08" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 400.93 221.14 L 307.67 111.08" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 783.87 342.64 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 783.87 342.64" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 689.80 210.79 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 689.80 210.79 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 621.53 164.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 621.53 164.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 559.42 58.78 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 440.42 60.19 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 440.42 60.19 L 523.73 48.00" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 440.42 60.19 L 387.50 90.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 523.73 48.00" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 387.50 90.37 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 387.50 90.37 L 523.73 48.00" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 324.10 556.65 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 324.10 556.65 L 415.96 614.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 415.96 614.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 324.10 556.65 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 322.69 454.58 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 324.10 556.65 L 322.69 454.58" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 322.69 454.58" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 564.20 332.99 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 693.67 135.96 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 564.20 332.99 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 564.20 332.99" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 564.20 332.99 L 693.67 135.96" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 693.67 135.96 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 693.67 135.96" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 612.88 265.38 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 669.30 458.97" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 608.53 347.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 669.30 458.97 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 608.53 347.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 783.87 342.64 L 612.88 265.38" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 322.69 454.58 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 346.03 268.03" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 346.03 268.03 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 346.03 268.03 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 360.95 357.67" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 424.24 175.63 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 346.03 268.03 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 346.03 268.03 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 874.16 85.97 L 689.80 210.79" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 577.41 287.51" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 428.06 302.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 338.83 195.12 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 484.78 556.42" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 536.76 369.21 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 865.98 415.35 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 822.99 492.37 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 865.98 415.35" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 865.98 415.35" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 822.99 492.37 L 865.98 415.35" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 822.99 492.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 822.99 492.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 577.41 287.51 L 621.53 164.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 621.53 164.37 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 748.50 65.13" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 576.79 147.52" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 767.83 155.65 L 507.97 318.73" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 360.95 357.67 L 484.78 556.42" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 608.53 347.32 L 576.79 147.52" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 576.79 147.52" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 829.52 289.50 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 545.56 237.12 L 708.97 413.81" stroke="rgba(220,38,38,0.78)" stroke-opacity="1" stroke-width="1.4" />
+    <path d="M 646.90 299.27 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 829.52 289.50 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 907.93 260.02" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 907.93 260.02 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 564.20 332.99 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 649.87 227.60" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 446.29 337.54 L 582.73 202.18" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 507.97 318.73 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 715.09 245.63" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 582.73 202.18 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 446.29 337.54 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 752.78 691.13 L 737.58 584.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 737.58 584.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 737.58 584.65" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 752.78 691.13" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 752.78 691.13" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.57 607.20 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.57 607.20 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.57 607.20 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.57 607.20 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 638.57 607.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 638.57 607.20 L 752.78 691.13" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 514.28 665.89 L 638.57 607.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 752.78 691.13 L 772.95 506.28" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 514.28 665.89 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 563.42 588.68 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 563.42 588.68 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 854.40 328.41 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.24 542.33 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 563.42 588.68 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 279.43 376.49 L 246.42 233.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 854.40 328.41" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 533.43 126.37" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 318.79 345.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.24 542.33 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 279.43 376.49 L 272.34 174.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 646.90 299.27 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 279.43 376.49 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 666.21 504.33" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 462.77 475.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 666.21 504.33" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 820.84 445.40" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 685.13 374.45" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 816.34 397.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 816.34 397.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 816.34 397.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 816.34 397.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 820.84 445.40" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 685.13 374.45 L 820.84 445.40" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 666.21 504.33" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 666.21 504.33 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.19 440.39 L 536.76 369.21" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 666.21 504.33" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 596.43 523.49 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 548.55 277.82" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 548.55 277.82 L 734.80 364.06" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 734.80 364.06" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 734.80 364.06 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 548.55 277.82 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 734.80 364.06 L 875.90 273.16" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 303.51 253.72 L 450.26 425.78" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 935.20 396.07 L 875.90 273.16" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 935.20 396.07 L 734.80 364.06" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 875.90 273.16 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 462.18 267.44" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 462.18 267.44" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 462.18 267.44" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 984.85 375.17 L 875.90 273.16" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 984.85 375.17 L 734.80 364.06" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 409.26 523.32 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 409.26 523.32 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 409.26 523.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 734.80 364.06" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 775.71 384.02" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 727.34 477.20 L 562.15 535.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 647.94 359.11" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 552.95 455.74 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 641.57 398.26 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 647.94 359.11 L 727.34 477.20" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 591.97 416.43 L 687.31 282.75" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 875.90 273.16 L 1052.94 215.56" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 973.39 195.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 740.99 307.20 L 877.17 197.85" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 734.80 364.06 L 591.97 416.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 734.80 364.06 L 552.95 455.74" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1027.83 325.70 L 877.17 197.85" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 951.04 307.62 L 1027.83 325.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 1027.83 325.70" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1027.83 325.70 L 973.39 195.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 951.04 307.62 L 877.17 197.85" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 775.71 384.02 L 877.17 197.85" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 877.17 197.85 L 973.39 195.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 951.04 307.62 L 775.71 384.02" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 951.04 307.62 L 973.39 195.19" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 641.57 398.26" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 450.26 425.78 L 641.19 440.39" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 719.79 677.92 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 983.72 494.82 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 926.18 732.00 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 830.64 732.00 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1051.88 659.96 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 926.18 732.00 L 719.79 677.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 830.64 732.00 L 719.79 677.92" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 926.18 732.00 L 983.72 494.82" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1051.88 659.96 L 983.72 494.82" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.98 623.43 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 880.81 542.48 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 814.82 660.32 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 989.44 642.74 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1095.71 584.91 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.20 708.67 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 983.72 494.82 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 812.86 602.73 L 943.71 583.09" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 814.82 660.32 L 880.81 542.48" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 989.44 642.74 L 880.81 542.48" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 880.81 542.48" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.20 708.67 L 880.81 542.48" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 989.44 642.74 L 814.82 660.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.98 623.43 L 814.82 660.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 705.91 732.00 L 814.82 660.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 726.88 531.69 L 814.82 660.32" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 705.91 732.00 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 651.53 711.64 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 566.56 727.57 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 812.86 602.73 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 708.97 413.81 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.98 623.43 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 696.91 633.14 L 726.88 531.69" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 812.86 602.73 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 696.91 633.14 L 708.97 413.81" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 696.91 633.14 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1064.35 512.79 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1095.71 584.91 L 882.98 623.43" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1095.71 584.91 L 1051.88 659.96" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1063.00 732.00 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 1015.52 713.50 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.20 708.67 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 930.43 679.74 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 983.72 494.82 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.98 623.43 L 1020.01 567.61" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.20 708.67 L 1015.52 713.50" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 930.43 679.74 L 1015.52 713.50" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
+    <path d="M 882.98 623.43 L 1063.00 732.00" stroke="rgba(220,38,38,0.045)" stroke-opacity="1" stroke-width="0.45" />
   </g>
   <g font-family="Garamond, Georgia, serif">
-    <circle cx="454.24" cy="265.66" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(454.24, 265.66) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">190   DARTH VADER</text>
-    <circle cx="573.86" cy="343.26" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(573.86, 343.26) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">171   R2-D2</text>
-    <circle cx="616.03" cy="414.95" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(616.03, 414.95) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">170   HAN</text>
-    <circle cx="853.57" cy="628.32" r="4.68" fill="#b91c1c" />
-    <text transform="translate(853.57, 628.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,1)" font-size="10" font-weight="700">165   CASSIAN ANDOR</text>
-    <circle cx="540.65" cy="479.16" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(540.65, 479.16) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">161   LUKE</text>
-    <circle cx="580.53" cy="395.02" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(580.53, 395.02) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">151   C-3PO</text>
-    <circle cx="441.92" cy="322.49" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(441.92, 322.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">148   OBI-WAN</text>
-    <circle cx="624.40" cy="459.68" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(624.40, 459.68) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">145   CHEWBACCA</text>
-    <circle cx="558.18" cy="442.66" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(558.18, 442.66) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 99   LEIA</text>
-    <circle cx="915.42" cy="552.85" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(915.42, 552.85) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 95   LUTHEN RAEL</text>
-    <circle cx="971.04" cy="531.36" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(971.04, 531.36) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 88   DEDRA MEERO</text>
-    <circle cx="527.65" cy="279.29" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(527.65, 279.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 75   PADME</text>
-    <circle cx="1053.32" cy="551.49" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(1053.32, 551.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 74   SYRIL KARN</text>
-    <circle cx="1017.52" cy="672.75" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(1017.52, 672.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 66   BIX CALEEN</text>
-    <circle cx="618.69" cy="518.14" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(618.69, 518.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 64   FINN</text>
-    <circle cx="481.50" cy="245.10" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(481.50, 245.10) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 62   QUI-GON</text>
-    <circle cx="829.21" cy="587.18" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(829.21, 587.18) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 58   KLEYA MARKI</text>
-    <circle cx="698.52" cy="396.45" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(698.52, 396.45) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 57   REY</text>
-    <circle cx="768.13" cy="646.39" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(768.13, 646.39) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 54   VEL SARTHA</text>
-    <circle cx="467.43" cy="387.43" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(467.43, 387.43) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 52   EMPEROR</text>
-    <circle cx="1019.37" cy="752.00" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(1019.37, 752.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 52   K-2SO</text>
-    <circle cx="971.49" cy="718.79" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(971.49, 718.79) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 48   SAW GERRERA</text>
-    <circle cx="445.27" cy="442.06" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(445.27, 442.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 46   YODA</text>
-    <circle cx="915.41" cy="752.00" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(915.41, 752.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 44   BRASSO</text>
-    <circle cx="518.66" cy="227.79" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(518.66, 227.79) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 42   JAR JAR</text>
-    <circle cx="498.07" cy="528.83" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(498.07, 528.83) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 42   LANDO</text>
-    <circle cx="1078.46" cy="613.30" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(1078.46, 613.30) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 42   MAJOR PARTAGAZ</text>
-    <circle cx="689.28" cy="486.08" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(689.28, 486.08) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 40   BB-8</text>
-    <circle cx="1092.51" cy="457.30" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(1092.51, 457.30) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 40   ORSON KRENNIC</text>
-    <circle cx="783.30" cy="752.00" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(783.30, 752.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 38   MAARVA ANDOR</text>
-    <circle cx="963.56" cy="655.44" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(963.56, 655.44) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 36   CINTA KAZ</text>
-    <circle cx="487.83" cy="601.73" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(487.83, 601.73) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 34   RED LEADER</text>
-    <circle cx="919.94" cy="640.68" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(919.94, 640.68) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 34   B2EMO</text>
-    <circle cx="841.79" cy="734.89" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(841.79, 734.89) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 32   WILMON PAAK</text>
-    <circle cx="753.33" cy="384.19" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(753.33, 384.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 31   POE</text>
-    <circle cx="906.53" cy="693.15" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(906.53, 693.15) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 30   LONNI JUNG</text>
-    <circle cx="853.26" cy="511.61" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(853.26, 511.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 30   GENERAL DRAVEN</text>
-    <circle cx="392.42" cy="621.16" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(392.42, 621.16) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 29   WEDGE</text>
-    <circle cx="602.48" cy="713.48" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(602.48, 713.48) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 28   PERRIN FERTHA</text>
-    <circle cx="866.58" cy="428.21" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(866.58, 428.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 26   ERSKIN SEMAJ</text>
-    <circle cx="326.31" cy="348.27" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(326.31, 348.27) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 25   NUTE GUNRAY</text>
-    <circle cx="648.41" cy="367.75" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(648.41, 367.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 24   BAIL ORGANA</text>
-    <circle cx="720.43" cy="733.15" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(720.43, 733.15) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 24   KINO LOY</text>
-    <circle cx="404.49" cy="356.18" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(404.49, 356.18) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 23   MACE WINDU</text>
-    <circle cx="825.20" cy="467.74" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(825.20, 467.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 23   KYLO REN</text>
-    <circle cx="657.91" cy="750.63" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(657.91, 750.63) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 22   KARIS NEMIK</text>
-    <circle cx="354.20" cy="233.74" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(354.20, 233.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 20   CAPTAIN PANAKA</text>
-    <circle cx="572.25" cy="568.81" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(572.25, 568.81) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 19   BIGGS</text>
-    <circle cx="445.20" cy="713.05" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(445.20, 713.05) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 15   GOLD LEADER</text>
-    <circle cx="935.02" cy="410.84" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(935.02, 410.84) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 15   GENERAL HUX</text>
-    <circle cx="415.20" cy="555.74" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(415.20, 555.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   GENERAL GRIEVOUS</text>
-    <circle cx="412.86" cy="501.53" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(412.86, 501.53) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   TARKIN</text>
-    <circle cx="303.67" cy="162.26" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(303.67, 162.26) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   PIETT</text>
-    <circle cx="611.84" cy="590.80" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(611.84, 590.80) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   ADMIRAL ACKBAR</text>
-    <circle cx="559.49" cy="135.25" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(559.49, 135.25) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 12   SHMI</text>
-    <circle cx="358.02" cy="111.88" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(358.02, 111.88) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 12   RIC OLIE</text>
-    <circle cx="492.90" cy="461.21" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(492.90, 461.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 12   FODE/BEED</text>
-    <circle cx="478.18" cy="338.23" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(478.18, 338.23) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   OWEN</text>
-    <circle cx="396.42" cy="424.06" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(396.42, 424.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   BOBA FETT</text>
-    <circle cx="267.31" cy="564.50" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(267.31, 564.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   RUNE</text>
-    <circle cx="285.12" cy="327.26" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(285.12, 327.26) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 10   COUNT DOOKU</text>
-    <circle cx="501.51" cy="367.07" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(501.51, 367.07) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   WATTO</text>
-    <circle cx="421.81" cy="403.63" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(421.81, 403.63) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   SIO BIBBLE</text>
-    <circle cx="214.90" cy="516.75" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(214.90, 516.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   LAMA SU</text>
-    <circle cx="364.89" cy="550.58" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(364.89, 550.58) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   RED TEN</text>
-    <circle cx="636.59" cy="284.87" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(636.59, 284.87) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  8   JABBA</text>
-    <circle cx="557.89" cy="618.40" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(557.89, 618.40) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  8   RIEEKAN</text>
-    <circle cx="322.12" cy="534.90" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(322.12, 534.90) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  8   TAUN WE</text>
-    <circle cx="574.07" cy="215.89" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(574.07, 215.89) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   KI-ADI-MUNDI</text>
-    <circle cx="365.42" cy="289.30" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(365.42, 289.30) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   CAPTAIN TYPHO</text>
-    <circle cx="403.37" cy="307.67" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(403.37, 307.67) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   BERU</text>
-    <circle cx="517.98" cy="424.14" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(517.98, 424.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   MAZ</text>
-    <circle cx="761.47" cy="567.73" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(761.47, 567.73) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   CAPTAIN PHASMA</text>
-    <circle cx="369.97" cy="388.80" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(369.97, 388.80) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   ZEV</text>
-    <circle cx="219.36" cy="143.61" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(219.36, 143.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   BRAVO TWO</text>
-    <circle cx="811.00" cy="237.67" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(811.00, 237.67) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   UNKAR PLUTT</text>
-    <circle cx="313.56" cy="480.78" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(313.56, 480.78) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   DARTH MAUL</text>
-    <circle cx="243.39" cy="462.77" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(243.39, 462.77) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   JANGO FETT</text>
-    <circle cx="732.02" cy="474.44" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(732.02, 474.44) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   SNAP</text>
-    <circle cx="630.19" cy="232.14" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(630.19, 232.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   KITSTER</text>
-    <circle cx="405.04" cy="138.69" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(405.04, 138.69) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   BOSS NASS</text>
-    <circle cx="489.89" cy="80.54" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(489.89, 80.54) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   RUWEE</text>
-    <circle cx="235.34" cy="251.82" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(235.34, 251.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   ODD BALL</text>
-    <circle cx="286.52" cy="429.97" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(286.52, 429.97) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   CLONE COMMANDER CODY</text>
-    <circle cx="709.03" cy="331.18" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(709.03, 331.18) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   BALA-TIK</text>
-    <circle cx="704.72" cy="655.77" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(704.72, 655.77) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   LOR SAN TEKKA</text>
-    <circle cx="339.86" cy="181.35" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(339.86, 181.35) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   TC-14</text>
-    <circle cx="131.65" cy="466.27" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(131.65, 466.27) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   TEY HOW</text>
-    <circle cx="301.31" cy="271.82" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(301.31, 271.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   GENERAL CEEL</text>
-    <circle cx="702.71" cy="524.60" r="3.38" fill="rgb(0,60,0)" />
-    <text transform="translate(702.71, 524.60) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  5   MON MOTHMA</text>
-    <circle cx="208.20" cy="369.71" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(208.20, 369.71) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   CLONE COMMANDER GREE</text>
-    <circle cx="642.58" cy="106.25" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(642.58, 106.25) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   DACK</text>
-    <circle cx="185.79" cy="447.43" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(185.79, 447.43) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   JANSON</text>
-    <circle cx="1025.71" cy="390.19" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(1025.71, 390.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   SNOKE</text>
-    <circle cx="863.93" cy="178.03" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(863.93, 178.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   ELLO ASTY</text>
-    <circle cx="855.98" cy="293.76" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(855.98, 293.76) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   JESS</text>
-    <circle cx="653.73" cy="176.98" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(653.73, 176.98) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SEBULBA</text>
-    <circle cx="446.64" cy="63.93" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(446.64, 63.93) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   JIRA</text>
-    <circle cx="546.83" cy="63.49" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(546.83, 63.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   WALD</text>
-    <circle cx="607.82" cy="161.08" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(607.82, 161.08) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   GREEDO</text>
-    <circle cx="286.45" cy="65.06" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(286.45, 65.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BRAVO THREE</text>
-    <circle cx="400.88" cy="48.00" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(400.88, 48.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SOLA</text>
-    <circle cx="590.99" cy="48.00" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(590.99, 48.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   JOBAL</text>
-    <circle cx="457.00" cy="165.66" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(457.00, 165.66) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CLIEGG</text>
-    <circle cx="392.67" cy="200.07" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(392.67, 200.07) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SUN RIT</text>
-    <circle cx="287.90" cy="214.19" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(287.90, 214.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   POGGLE</text>
-    <circle cx="327.38" cy="409.80" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(327.38, 409.80) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   MOTTI</text>
-    <circle cx="462.81" cy="120.19" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(462.81, 120.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   OZZEL</text>
-    <circle cx="504.41" cy="177.35" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(504.41, 177.35) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   NEEDA</text>
-    <circle cx="703.67" cy="120.09" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(703.67, 120.09) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   JERJERROD</text>
-    <circle cx="744.35" cy="251.87" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(744.35, 251.87) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CAPTAIN ANTILLES</text>
-    <circle cx="519.92" cy="103.64" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(519.92, 103.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   PK-4</text>
-    <circle cx="160.11" cy="293.85" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(160.11, 293.85) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DOFINE</text>
-    <circle cx="693.79" cy="48.00" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(693.79, 48.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   TARPALS</text>
-    <circle cx="613.74" cy="313.91" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(613.74, 313.91) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   VALORUM</text>
-    <circle cx="563.84" cy="299.23" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(563.84, 299.23) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SENATOR ASK AAK</text>
-    <circle cx="684.30" cy="266.99" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(684.30, 266.99) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   ORN FREE TAA</text>
-    <circle cx="786.82" cy="136.24" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(786.82, 136.24) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   PLO KOON</text>
-    <circle cx="795.49" cy="347.61" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(795.49, 347.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   FANG ZAR</text>
-    <circle cx="707.40" cy="195.45" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(707.40, 195.45) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   TION MEDON</text>
-    <circle cx="761.88" cy="449.22" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(761.88, 449.22) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CAMIE</text>
-    <circle cx="527.33" cy="692.78" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(527.33, 692.78) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DODONNA</text>
-    <circle cx="798.09" cy="403.90" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(798.09, 403.90) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DERLIN</text>
-    <circle cx="752.09" cy="312.63" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(752.09, 312.63) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BIB FORTUNA</text>
-    <circle cx="715.86" cy="429.39" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(715.86, 429.39) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BOUSHH</text>
-    <circle cx="973.86" cy="285.06" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(973.86, 285.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   LIEUTENANT MITAKA</text>
-    <circle cx="679.33" cy="556.74" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(679.33, 556.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   ADMIRAL STATURA</text>
-    <circle cx="1067.67" cy="305.00" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(1067.67, 305.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   COLONEL DATOO</text>
-    <circle cx="936.99" cy="333.03" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(936.99, 333.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   NIV LEK</text>
-    <circle cx="947.36" cy="214.35" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(947.36, 214.35) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   YOLO ZIFF</text>
-    <circle cx="544.04" cy="375.00" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(544.04, 375.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  3   RABE</text>
-    <circle cx="777.85" cy="494.08" r="2.50" fill="rgba(0,60,0,0.16)" />
-    <text transform="translate(777.85, 494.08) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  3   GIDDEAN DANU</text>
+    <circle cx="503.40" cy="254.92" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(503.40, 254.92) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10">190   DARTH VADER</text>
+    <circle cx="695.33" cy="323.10" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(695.33, 323.10) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10">171   R2-D2</text>
+    <circle cx="591.97" cy="416.43" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(591.97, 416.43) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">170   HAN</text>
+    <circle cx="882.98" cy="623.43" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(882.98, 623.43) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">165   CASSIAN ANDOR</text>
+    <circle cx="641.19" cy="440.39" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(641.19, 440.39) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">161   LUKE</text>
+    <circle cx="647.94" cy="359.11" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(647.94, 359.11) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10">151   C-3PO</text>
+    <circle cx="507.97" cy="318.73" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(507.97, 318.73) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10">148   OBI-WAN</text>
+    <circle cx="585.81" cy="475.20" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(585.81, 475.20) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10">145   CHEWBACCA</text>
+    <circle cx="641.57" cy="398.26" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(641.57, 398.26) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 99   LEIA</text>
+    <circle cx="943.71" cy="583.09" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(943.71, 583.09) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 95   LUTHEN RAEL</text>
+    <circle cx="1020.01" cy="567.61" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1020.01, 567.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 88   DEDRA MEERO</text>
+    <circle cx="577.41" cy="287.51" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(577.41, 287.51) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 75   PADME</text>
+    <circle cx="1063.00" cy="732.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1063.00, 732.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 74   SYRIL KARN</text>
+    <circle cx="983.72" cy="494.82" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(983.72, 494.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 66   BIX CALEEN</text>
+    <circle cx="552.95" cy="455.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(552.95, 455.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 64   FINN</text>
+    <circle cx="545.56" cy="237.12" r="4.68" fill="#b91c1c" fill-opacity="1" />
+    <text transform="translate(545.56, 237.12) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,1)" font-size="10" font-weight="700"> 62   QUI-GON</text>
+    <circle cx="880.81" cy="542.48" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(880.81, 542.48) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 58   KLEYA MARKI</text>
+    <circle cx="450.26" cy="425.78" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(450.26, 425.78) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 57   REY</text>
+    <circle cx="814.82" cy="660.32" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(814.82, 660.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 54   VEL SARTHA</text>
+    <circle cx="536.76" cy="369.21" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(536.76, 369.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.78)" font-size="10"> 52   EMPEROR</text>
+    <circle cx="1064.35" cy="512.79" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1064.35, 512.79) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(220,38,38,0.15)" font-size="10"> 52   K-2SO</text>
+    <circle cx="1095.71" cy="584.91" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1095.71, 584.91) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 48   SAW GERRERA</text>
+    <circle cx="646.90" cy="299.27" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(646.90, 299.27) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 46   YODA</text>
+    <circle cx="926.18" cy="732.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(926.18, 732.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 44   BRASSO</text>
+    <circle cx="612.88" cy="265.38" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(612.88, 265.38) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 42   JAR JAR</text>
+    <circle cx="666.21" cy="504.33" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(666.21, 504.33) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 42   LANDO</text>
+    <circle cx="1015.52" cy="713.50" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1015.52, 713.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 42   MAJOR PARTAGAZ</text>
+    <circle cx="495.24" cy="354.70" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(495.24, 354.70) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 40   BB-8</text>
+    <circle cx="930.43" cy="679.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(930.43, 679.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 40   ORSON KRENNIC</text>
+    <circle cx="719.79" cy="677.92" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(719.79, 677.92) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 38   MAARVA ANDOR</text>
+    <circle cx="989.44" cy="642.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(989.44, 642.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 36   CINTA KAZ</text>
+    <circle cx="638.57" cy="607.20" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(638.57, 607.20) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 34   RED LEADER</text>
+    <circle cx="830.64" cy="732.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(830.64, 732.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 34   B2EMO</text>
+    <circle cx="1051.88" cy="659.96" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1051.88, 659.96) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 32   WILMON PAAK</text>
+    <circle cx="775.71" cy="384.02" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(775.71, 384.02) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 31   POE</text>
+    <circle cx="882.20" cy="708.67" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(882.20, 708.67) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 30   LONNI JUNG</text>
+    <circle cx="696.91" cy="633.14" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(696.91, 633.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 30   GENERAL DRAVEN</text>
+    <circle cx="596.43" cy="523.49" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(596.43, 523.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 29   WEDGE</text>
+    <circle cx="566.56" cy="727.57" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(566.56, 727.57) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 28   PERRIN FERTHA</text>
+    <circle cx="812.86" cy="602.73" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(812.86, 602.73) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 26   ERSKIN SEMAJ</text>
+    <circle cx="360.95" cy="357.67" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(360.95, 357.67) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 25   NUTE GUNRAY</text>
+    <circle cx="708.97" cy="413.81" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(708.97, 413.81) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 24   BAIL ORGANA</text>
+    <circle cx="651.53" cy="711.64" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(651.53, 711.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 24   KINO LOY</text>
+    <circle cx="608.53" cy="347.32" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(608.53, 347.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 23   MACE WINDU</text>
+    <circle cx="734.80" cy="364.06" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(734.80, 364.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 23   KYLO REN</text>
+    <circle cx="705.91" cy="732.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(705.91, 732.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 22   KARIS NEMIK</text>
+    <circle cx="435.65" cy="384.76" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(435.65, 384.76) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 20   CAPTAIN PANAKA</text>
+    <circle cx="772.95" cy="506.28" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(772.95, 506.28) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 19   BIGGS</text>
+    <circle cx="752.78" cy="691.13" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(752.78, 691.13) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 15   GOLD LEADER</text>
+    <circle cx="875.90" cy="273.16" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(875.90, 273.16) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 15   GENERAL HUX</text>
+    <circle cx="484.78" cy="556.42" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(484.78, 556.42) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   GENERAL GRIEVOUS</text>
+    <circle cx="446.29" cy="337.54" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(446.29, 337.54) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   TARKIN</text>
+    <circle cx="279.43" cy="376.49" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(279.43, 376.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   PIETT</text>
+    <circle cx="562.15" cy="535.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(562.15, 535.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 13   ADMIRAL ACKBAR</text>
+    <circle cx="524.09" cy="165.42" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(524.09, 165.42) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 12   SHMI</text>
+    <circle cx="400.93" cy="221.14" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(400.93, 221.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10"> 12   RIC OLIE</text>
+    <circle cx="642.48" cy="547.65" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(642.48, 547.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 12   FODE/BEED</text>
+    <circle cx="564.20" cy="332.99" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(564.20, 332.99) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   OWEN</text>
+    <circle cx="462.77" cy="475.19" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(462.77, 475.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   BOBA FETT</text>
+    <circle cx="258.83" cy="438.46" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(258.83, 438.46) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 11   RUNE</text>
+    <circle cx="428.06" cy="302.09" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(428.06, 302.09) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10"> 10   COUNT DOOKU</text>
+    <circle cx="554.27" cy="394.61" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(554.27, 394.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  9   WATTO</text>
+    <circle cx="500.62" cy="443.74" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(500.62, 443.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  9   SIO BIBBLE</text>
+    <circle cx="415.96" cy="614.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(415.96, 614.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   LAMA SU</text>
+    <circle cx="514.28" cy="665.89" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(514.28, 665.89) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  9   RED TEN</text>
+    <circle cx="685.13" cy="374.45" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(685.13, 374.45) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  8   JABBA</text>
+    <circle cx="563.42" cy="588.68" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(563.42, 588.68) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  8   RIEEKAN</text>
+    <circle cx="324.10" cy="556.65" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(324.10, 556.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  8   TAUN WE</text>
+    <circle cx="689.80" cy="210.79" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(689.80, 210.79) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  7   KI-ADI-MUNDI</text>
+    <circle cx="621.53" cy="164.37" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(621.53, 164.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   CAPTAIN TYPHO</text>
+    <circle cx="649.87" cy="227.60" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(649.87, 227.60) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   BERU</text>
+    <circle cx="409.26" cy="523.32" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(409.26, 523.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   MAZ</text>
+    <circle cx="687.31" cy="282.75" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(687.31, 282.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   CAPTAIN PHASMA</text>
+    <circle cx="450.24" cy="542.33" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(450.24, 542.33) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  7   ZEV</text>
+    <circle cx="255.99" cy="290.19" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(255.99, 290.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   BRAVO TWO</text>
+    <circle cx="303.51" cy="253.72" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(303.51, 253.72) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   UNKAR PLUTT</text>
+    <circle cx="358.31" cy="494.89" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(358.31, 494.89) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   DARTH MAUL</text>
+    <circle cx="322.69" cy="454.58" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(322.69, 454.58) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   JANGO FETT</text>
+    <circle cx="740.99" cy="307.20" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(740.99, 307.20) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  6   SNAP</text>
+    <circle cx="665.62" cy="181.54" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(665.62, 181.54) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  5   KITSTER</text>
+    <circle cx="395.09" cy="371.64" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(395.09, 371.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  5   BOSS NASS</text>
+    <circle cx="387.50" cy="90.37" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(387.50, 90.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   RUWEE</text>
+    <circle cx="338.83" cy="195.12" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(338.83, 195.12) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   ODD BALL</text>
+    <circle cx="576.79" cy="147.52" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(576.79, 147.52) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   CLONE COMMANDER CODY</text>
+    <circle cx="462.18" cy="267.44" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(462.18, 267.44) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   BALA-TIK</text>
+    <circle cx="548.55" cy="277.82" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(548.55, 277.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   LOR SAN TEKKA</text>
+    <circle cx="379.48" cy="154.23" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(379.48, 154.23) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  5   TC-14</text>
+    <circle cx="162.79" cy="367.37" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(162.79, 367.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   TEY HOW</text>
+    <circle cx="389.20" cy="285.99" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(389.20, 285.99) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   GENERAL CEEL</text>
+    <circle cx="726.88" cy="531.69" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(726.88, 531.69) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   MON MOTHMA</text>
+    <circle cx="748.50" cy="65.13" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(748.50, 65.13) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   CLONE COMMANDER GREE</text>
+    <circle cx="533.43" cy="126.37" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(533.43, 126.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   DACK</text>
+    <circle cx="318.79" cy="345.09" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(318.79, 345.09) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   JANSON</text>
+    <circle cx="984.85" cy="375.17" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(984.85, 375.17) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   SNOKE</text>
+    <circle cx="973.39" cy="195.19" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(973.39, 195.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   ELLO ASTY</text>
+    <circle cx="877.17" cy="197.85" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(877.17, 197.85) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  5   JESS</text>
+    <circle cx="638.96" cy="118.03" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(638.96, 118.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  4   SEBULBA</text>
+    <circle cx="470.39" cy="108.18" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(470.39, 108.18) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  4   JIRA</text>
+    <circle cx="616.07" cy="70.29" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(616.07, 70.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  4   WALD</text>
+    <circle cx="715.09" cy="245.63" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(715.09, 245.63) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  4   GREEDO</text>
+    <circle cx="307.67" cy="111.08" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(307.67, 111.08) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BRAVO THREE</text>
+    <circle cx="440.42" cy="60.19" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(440.42, 60.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SOLA</text>
+    <circle cx="523.73" cy="48.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(523.73, 48.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   JOBAL</text>
+    <circle cx="693.67" cy="135.96" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(693.67, 135.96) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CLIEGG</text>
+    <circle cx="424.24" cy="175.63" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(424.24, 175.63) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SUN RIT</text>
+    <circle cx="346.03" cy="268.03" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(346.03, 268.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   POGGLE</text>
+    <circle cx="582.73" cy="202.18" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(582.73, 202.18) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   MOTTI</text>
+    <circle cx="246.42" cy="233.74" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(246.42, 233.74) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   OZZEL</text>
+    <circle cx="272.34" cy="174.21" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(272.34, 174.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   NEEDA</text>
+    <circle cx="685.28" cy="83.14" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(685.28, 83.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   JERJERROD</text>
+    <circle cx="829.52" cy="289.50" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(829.52, 289.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CAPTAIN ANTILLES</text>
+    <circle cx="559.42" cy="58.78" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(559.42, 58.78) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   PK-4</text>
+    <circle cx="189.81" cy="214.75" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(189.81, 214.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DOFINE</text>
+    <circle cx="799.22" cy="48.00" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(799.22, 48.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   TARPALS</text>
+    <circle cx="760.19" cy="228.61" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(760.19, 228.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  4   VALORUM</text>
+    <circle cx="669.30" cy="458.97" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(669.30, 458.97) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   SENATOR ASK AAK</text>
+    <circle cx="783.87" cy="342.64" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(783.87, 342.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   ORN FREE TAA</text>
+    <circle cx="874.16" cy="85.97" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(874.16, 85.97) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   PLO KOON</text>
+    <circle cx="865.98" cy="415.35" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(865.98, 415.35) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   FANG ZAR</text>
+    <circle cx="767.83" cy="155.65" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(767.83, 155.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   TION MEDON</text>
+    <circle cx="907.93" cy="260.02" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(907.93, 260.02) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   CAMIE</text>
+    <circle cx="737.58" cy="584.65" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(737.58, 584.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DODONNA</text>
+    <circle cx="854.40" cy="328.41" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(854.40, 328.41) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   DERLIN</text>
+    <circle cx="820.84" cy="445.40" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(820.84, 445.40) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BIB FORTUNA</text>
+    <circle cx="816.34" cy="397.39" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(816.34, 397.39) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   BOUSHH</text>
+    <circle cx="935.20" cy="396.07" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(935.20, 396.07) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   LIEUTENANT MITAKA</text>
+    <circle cx="727.34" cy="477.20" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(727.34, 477.20) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   ADMIRAL STATURA</text>
+    <circle cx="1052.94" cy="215.56" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1052.94, 215.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   COLONEL DATOO</text>
+    <circle cx="1027.83" cy="325.70" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(1027.83, 325.70) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   NIV LEK</text>
+    <circle cx="951.04" cy="307.62" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(951.04, 307.62) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  4   YOLO ZIFF</text>
+    <circle cx="503.32" cy="405.14" r="3.38" fill="rgb(0,60,0)" fill-opacity="1" />
+    <text transform="translate(503.32, 405.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.78)" font-size="10">  3   RABE</text>
+    <circle cx="822.99" cy="492.37" r="2.50" fill="rgba(0,60,0,0.16)" fill-opacity="1" />
+    <text transform="translate(822.99, 492.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.15)" font-size="10">  3   GIDDEAN DANU</text>
   </g>
-  <g transform="translate(916, 422)">
-    <rect width="264" height="358" rx="10" fill="rgba(255,255,255,0.96)" stroke="#e5e7eb" stroke-width="1" />
-    <text x="16" y="26" font-family="Garamond, Georgia, serif" font-size="18" font-weight="700" fill="#111827">CASSIAN ANDOR</text>
-    <text x="16" y="44" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="600" fill="#b91c1c">165 scenes · 15 connections</text>
-    <text x="16" y="70" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#6b7280">CONNECTED WITH (IN) (5)</text>
-    <text x="24" y="86" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• LUTHEN RAEL</text>
-    <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• VEL SARTHA</text>
-    <text x="24" y="118" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• MON MOTHMA</text>
-    <text x="24" y="134" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• DEDRA MEERO</text>
-    <text x="24" y="150" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• SYRIL KARN</text>
-    <text x="16" y="172" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#6b7280">CONNECTED WITH (OUT) (10)</text>
-    <text x="24" y="188" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• MAARVA ANDOR</text>
-    <text x="24" y="204" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• BIX CALEEN</text>
-    <text x="24" y="220" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• BRASSO</text>
-    <text x="24" y="236" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• B2EMO</text>
-    <text x="24" y="252" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• WILMON PAAK</text>
-    <text x="24" y="268" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• KARIS NEMIK</text>
-    <text x="24" y="284" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• KINO LOY</text>
-    <text x="24" y="300" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• GENERAL DRAVEN</text>
-    <text x="24" y="316" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• K-2SO</text>
-    <text x="24" y="332" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• SAW GERRERA</text>
+  <g transform="translate(996, 210)">
+    <rect width="264" height="550" rx="10" fill="rgba(255,255,255,0.96)" stroke="#e5e7eb" stroke-width="1" />
+    <text x="16" y="26" font-family="Garamond, Georgia, serif" font-size="18" font-weight="700" fill="#111827">QUI-GON</text>
+    <text x="16" y="44" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="600" fill="#b91c1c">62 scenes · 27 connections</text>
+    <text x="16" y="70" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#6b7280">CONNECTED WITH (IN) (16)</text>
+    <text x="24" y="86" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• DARTH VADER</text>
+    <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• NUTE GUNRAY</text>
+    <text x="24" y="118" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• OBI-WAN</text>
+    <text x="24" y="134" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• JAR JAR</text>
+    <text x="24" y="150" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• BOSS NASS</text>
+    <text x="24" y="166" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• CAPTAIN PANAKA</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• PADME</text>
+    <text x="24" y="198" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• JIRA</text>
+    <text x="24" y="214" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• KITSTER</text>
+    <text x="24" y="230" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• C-3PO</text>
+    <text x="24" y="246" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• JABBA</text>
+    <text x="24" y="262" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• GREEDO</text>
+    <text x="24" y="278" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• EMPEROR</text>
+    <text x="24" y="294" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• MACE WINDU</text>
+    <text x="24" y="310" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• KI-ADI-MUNDI</text>
+    <text x="24" y="326" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• BAIL ORGANA</text>
+    <text x="16" y="348" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#6b7280">CONNECTED WITH (OUT) (11)</text>
+    <text x="24" y="364" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• R2-D2</text>
+    <text x="24" y="380" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• TC-14</text>
+    <text x="24" y="396" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• SIO BIBBLE</text>
+    <text x="24" y="412" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• RIC OLIE</text>
+    <text x="24" y="428" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• WATTO</text>
+    <text x="24" y="444" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• SEBULBA</text>
+    <text x="24" y="460" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• SHMI</text>
+    <text x="24" y="476" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• WALD</text>
+    <text x="24" y="492" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• VALORUM</text>
+    <text x="24" y="508" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• YODA</text>
+    <text x="24" y="524" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• RABE</text>
   </g>
 </svg>

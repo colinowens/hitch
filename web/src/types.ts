@@ -1,4 +1,4 @@
-export type LayoutMode = 'radial' | 'horizon' | 'grid' | 'plot' | 'force';
+export type LayoutMode = 'radial' | 'horizon' | 'grid' | 'plot' | 'force' | 'geo';
 
 export type NodeShape = 'circle' | 'rectangle' | 'svg';
 
@@ -36,6 +36,10 @@ export interface DatasetSchema {
   sortKeys: SortDescriptor[];
   defaultSortId: string;
   plot: PlotConfig;
+  geo?: {
+    latKey: string;
+    lonKey: string;
+  };
   formatNodeLabel?: (node: HitchNode) => string;
   formatNodeMeta?: (node: HitchNode) => string;
 }
@@ -48,8 +52,10 @@ export interface HitchNode {
   /** Adjacency lists in node IDs */
   sourceIds: number[];
   targetIds: number[];
-  /** Dataset-driven visual emphasis flag (e.g. living composer, active gene) */
+  /** Dataset-driven visual emphasis flag (e.g. living composer, transfer hub) */
   highlight: boolean;
+  /** Optional per-node semantic color (e.g. transit line color) */
+  color?: string;
   /** Current animated coordinates */
   x: number;
   y: number;
@@ -67,6 +73,7 @@ export interface HitchEdge {
   sourceId: number;
   targetId: number;
   weight?: number;
+  color?: string;
 }
 
 export interface HitchGraph {

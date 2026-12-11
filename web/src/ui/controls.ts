@@ -1,6 +1,6 @@
 import type { AppState, HitchNode, LayoutMode, NodeShape, SortDescriptor } from '../types';
 
-export type BuiltinDatasetId = 'composers' | 'star-wars';
+export type BuiltinDatasetId = 'composers' | 'star-wars' | 'mbta';
 
 export interface ControlCallbacks {
   onBuiltinDatasetChange: (datasetId: BuiltinDatasetId) => void;

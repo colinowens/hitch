@@ -7,6 +7,9 @@ export interface RawRow {
   targetAttributes?: Record<string, AttributeValue>;
   sourceHighlight?: boolean;
   targetHighlight?: boolean;
+  sourceColor?: string;
+  targetColor?: string;
+  edgeColor?: string;
 }
 
 /**
@@ -24,6 +27,7 @@ export function buildGraphFromRelations(
     key: string,
     attributes?: Record<string, AttributeValue>,
     highlight?: boolean,
+    color?: string,
   ): HitchNode => {
     let node = nodeMap.get(key);
     if (!node) {
@@ -35,6 +39,7 @@ export function buildGraphFromRelations(
         sourceIds: [],
         targetIds: [],
         highlight: Boolean(highlight),
+        color,
         x: 0,
         y: 0,
         vx: 0,
@@ -47,14 +52,23 @@ export function buildGraphFromRelations(
       };
       nodeMap.set(key, node);
       orderedKeys.push(key);
-    } else if (attributes) {
-      for (const [k, v] of Object.entries(attributes)) {
-        if (node.attributes[k] === undefined || node.attributes[k] === null || node.attributes[k] === 0) {
-          node.attributes[k] = v;
+    } else {
+      if (attributes) {
+        for (const [k, v] of Object.entries(attributes)) {
+          if (node.attributes[k] === undefined || node.attributes[k] === null || node.attributes[k] === 0) {
+            node.attributes[k] = v;
+          }
         }
       }
       if (highlight !== undefined) {
         node.highlight = node.highlight || highlight;
+      }
+      if (color && node.color && node.color !== color) {
+        // Multi-line transfer station
+        node.color = '#111827';
+        node.highlight = true;
+      } else if (color && !node.color) {
+        node.color = color;
       }
     }
     return node;
@@ -65,15 +79,15 @@ export function buildGraphFromRelations(
 
   for (const row of rows) {
     if (!row.sourceKey || !row.targetKey) continue;
-    const src = ensureNode(row.sourceKey, row.sourceAttributes, row.sourceHighlight);
-    const dst = ensureNode(row.targetKey, row.targetAttributes, row.targetHighlight);
+    const src = ensureNode(row.sourceKey, row.sourceAttributes, row.sourceHighlight, row.sourceColor);
+    const dst = ensureNode(row.targetKey, row.targetAttributes, row.targetHighlight, row.targetColor);
 
     const edgeKey = `${src.id}->${dst.id}`;
     if (!edgeSet.has(edgeKey)) {
       edgeSet.add(edgeKey);
       src.targetIds.push(dst.id);
       dst.sourceIds.push(src.id);
-      edges.push({ sourceId: src.id, targetId: dst.id });
+      edges.push({ sourceId: src.id, targetId: dst.id, color: row.edgeColor });
     }
   }
 

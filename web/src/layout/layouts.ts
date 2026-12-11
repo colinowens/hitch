@@ -142,5 +142,58 @@ export function applyLayout(
       });
       break;
     }
+
+    case 'geo': {
+      const latKey = schema.geo?.latKey ?? 'lat';
+      const lonKey = schema.geo?.lonKey ?? 'lon';
+      const geoNodes = orderedNodes.filter(
+        (n) =>
+          typeof n.attributes[latKey] === 'number' &&
+          typeof n.attributes[lonKey] === 'number',
+      );
+
+      if (geoNodes.length < 2) {
+        // Graceful fallback when dataset has no geographic coordinates
+        applyLayout(orderedNodes, 'radial', width, height, schema);
+        return;
+      }
+
+      const lats = geoNodes.map((n) => n.attributes[latKey] as number);
+      const lons = geoNodes.map((n) => n.attributes[lonKey] as number);
+      const minLat = Math.min(...lats);
+      const maxLat = Math.max(...lats);
+      const minLon = Math.min(...lons);
+      const maxLon = Math.max(...lons);
+      const meanLatRad = (((minLat + maxLat) / 2) * Math.PI) / 180;
+      const cosLat = Math.cos(meanLatRad) || 1;
+
+      const geoW = Math.max(1e-6, (maxLon - minLon) * cosLat);
+      const geoH = Math.max(1e-6, maxLat - minLat);
+      const marginX = 72;
+      const marginY = 64;
+      const availW = Math.max(200, width - marginX * 2);
+      const availH = Math.max(200, height - marginY * 2);
+      const scale = Math.min(availW / geoW, availH / geoH);
+
+      const drawW = geoW * scale;
+      const drawH = geoH * scale;
+      const offsetX = (width - drawW) / 2;
+      const offsetY = (height - drawH) / 2;
+
+      orderedNodes.forEach((node) => {
+        const lat = node.attributes[latKey];
+        const lon = node.attributes[lonKey];
+        if (typeof lat === 'number' && typeof lon === 'number') {
+          node.targetX = offsetX + (lon - minLon) * cosLat * scale;
+          node.targetY = offsetY + (maxLat - lat) * scale;
+        } else {
+          node.targetX = cx;
+          node.targetY = cy;
+        }
+        node.targetAngle = 0;
+        node.labelAlign = 'LEFT';
+      });
+      break;
+    }
   }
 }
