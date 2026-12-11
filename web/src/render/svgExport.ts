@@ -1,3 +1,5 @@
+import { computePlotBounds } from '../layout/layouts';
+import { getHighlightedSet, getSearchMatches } from './canvas';
 import type { AppState, HitchNode } from '../types';
 
 function escapeXml(str: string): string {
@@ -9,10 +11,27 @@ function escapeXml(str: string): string {
 }
 
 export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): string {
-  const { width, height, layout, shape, graph } = state;
+  const { width, height, layout, shape, graph, sortId } = state;
   const { nodes, edges, schema } = graph;
   const cx = width / 2;
   const cy = height / 2;
+
+  const highlighted = getHighlightedSet(state);
+  const searchMatches = getSearchMatches(state);
+  const focusId = state.selectedId ?? state.hoveredId;
+
+  const axisElements: string[] = [];
+  if (layout === 'plot') {
+    const marginX = 96;
+    const marginY = 80;
+    const activeSort = schema.sortKeys.find((s) => s.id === sortId);
+    const bounds = computePlotBounds(nodes, schema, activeSort);
+    axisElements.push(
+      `<polyline points="${marginX},${marginY} ${marginX},${height - marginY} ${width - marginX},${height - marginY}" fill="none" stroke="rgba(0,0,0,0.16)" stroke-width="1" />`,
+      `<text x="${marginX}" y="${height - marginY + 24}" fill="rgba(0,0,0,0.5)" font-family="sans-serif" font-size="11">${escapeXml(bounds.xLabel)} (1 – ${bounds.xMax})</text>`,
+      `<text x="${marginX}" y="${marginY - 14}" fill="rgba(0,0,0,0.5)" font-family="sans-serif" font-size="11">${escapeXml(bounds.yLabel)} (${bounds.yMin} – ${bounds.yMax})</text>`,
+    );
+  }
 
   const edgePaths: string[] = [];
   for (const edge of edges) {
@@ -20,18 +39,28 @@ export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): st
     const dst = nodes[edge.targetId];
     if (!src || !dst) continue;
 
+    const isFocusedEdge =
+      focusId !== null && (edge.sourceId === focusId || edge.targetId === focusId);
+
+    let stroke = `rgba(220,38,38,${nodes.length > 200 ? 0.14 : 0.22})`;
+    let strokeWidth = '0.6';
+    if (focusId !== null && !isFocusedEdge) {
+      stroke = 'rgba(220,38,38,0.045)';
+      strokeWidth = '0.45';
+    } else if (isFocusedEdge) {
+      stroke = edge.targetId === focusId ? 'rgba(220,38,38,0.78)' : 'rgba(15,118,110,0.78)';
+      strokeWidth = '1.4';
+    }
+
+    let d = '';
     if (layout === 'horizon') {
       const arcMidX = (dst.x + src.x) / 2;
       const span = Math.abs(dst.x - src.x);
       const arcY = dst.y - Math.min(280, span * 0.35);
-      edgePaths.push(
-        `<path d="M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} Q ${arcMidX.toFixed(2)} ${arcY.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}" />`,
-      );
+      d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} Q ${arcMidX.toFixed(2)} ${arcY.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     } else if (layout === 'plot') {
       const midX = (dst.x + src.x) / 2;
-      edgePaths.push(
-        `<path d="M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} L ${midX.toFixed(2)} ${dst.y.toFixed(2)} L ${midX.toFixed(2)} ${src.y.toFixed(2)} L ${src.x.toFixed(2)} ${src.y.toFixed(2)}" />`,
-      );
+      d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} L ${midX.toFixed(2)} ${dst.y.toFixed(2)} L ${midX.toFixed(2)} ${src.y.toFixed(2)} L ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     } else if (layout === 'grid') {
       const dx = src.x - dst.x;
       const dy = src.y - dst.y;
@@ -39,58 +68,90 @@ export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): st
       const bend = Math.min(64, dist * 0.14);
       const ctrlX = (dst.x + src.x) / 2 - (dy / dist) * bend;
       const ctrlY = (dst.y + src.y) / 2 + (dx / dist) * bend;
-      edgePaths.push(
-        `<path d="M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} Q ${ctrlX.toFixed(2)} ${ctrlY.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}" />`,
-      );
+      d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} Q ${ctrlX.toFixed(2)} ${ctrlY.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     } else if (layout === 'force') {
-      edgePaths.push(
-        `<path d="M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} L ${src.x.toFixed(2)} ${src.y.toFixed(2)}" />`,
-      );
+      d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} L ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     } else {
-      edgePaths.push(
-        `<path d="M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} C ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} ${cx.toFixed(2)} ${cy.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}" />`,
-      );
+      d = `M ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} C ${dst.x.toFixed(2)} ${dst.y.toFixed(2)} ${cx.toFixed(2)} ${cy.toFixed(2)} ${src.x.toFixed(2)} ${src.y.toFixed(2)}`;
     }
+
+    edgePaths.push(`<path d="${d}" stroke="${stroke}" stroke-width="${strokeWidth}" />`);
   }
 
   const fontSize = nodes.length > 200 ? 7.5 : 10;
   const nodeElements: string[] = [];
 
   for (const node of orderedNodes) {
+    const isFocused = node.id === focusId;
+    const isNeighbor = highlighted?.has(node.id) ?? false;
+    const isSearchHit = searchMatches?.has(node.id) ?? false;
+    const isDimmed =
+      (highlighted !== null && !isNeighbor) || (searchMatches !== null && !isSearchHit);
+
     const x = node.x.toFixed(2);
     const y = node.y.toFixed(2);
     const deg = ((node.angle * 180) / Math.PI).toFixed(2);
+    const nodeSize = isFocused ? 9 : isNeighbor || isSearchHit ? 6.5 : 4.8;
+
+    const glyphFill = isFocused
+      ? '#b91c1c'
+      : isDimmed
+        ? 'rgba(0,60,0,0.16)'
+        : 'rgb(0,60,0)';
 
     if (shape === 'circle') {
-      nodeElements.push(`<circle cx="${x}" cy="${y}" r="2.5" fill="rgb(0,60,0)" />`);
-    } else if (shape === 'rectangle') {
       nodeElements.push(
-        `<rect x="${(node.x - 2.75).toFixed(2)}" y="${(node.y - 2.75).toFixed(2)}" width="5.5" height="5.5" fill="rgb(0,60,0)" />`,
+        `<circle cx="${x}" cy="${y}" r="${(nodeSize * 0.52).toFixed(2)}" fill="${glyphFill}" />`,
+      );
+    } else if (shape === 'rectangle') {
+      const side = nodeSize * 1.15;
+      nodeElements.push(
+        `<rect x="${(node.x - side / 2).toFixed(2)}" y="${(node.y - side / 2).toFixed(2)}" width="${side.toFixed(2)}" height="${side.toFixed(2)}" fill="${glyphFill}" />`,
       );
     } else {
+      const scale = isFocused ? 1.5 : isNeighbor || isSearchHit ? 1.2 : 1;
+      const w = 3.2 * scale;
+      const h = 6.2 * scale;
+      const svgFill = isDimmed ? 'rgba(195,16,130,0.2)' : '#c31082';
       nodeElements.push(
-        `<g transform="translate(${x}, ${y})"><rect x="-3.7" y="-3.7" width="3.2" height="6.2" fill="#c31082" /><rect x="0.5" y="-2.2" width="3.2" height="6.2" fill="#c31082" /></g>`,
+        `<g transform="translate(${x}, ${y})"><rect x="${(-w * 1.15).toFixed(2)}" y="${(-h * 0.6).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" fill="${svgFill}" /><rect x="${(w * 0.15).toFixed(2)}" y="${(-h * 0.35).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" fill="${svgFill}" /></g>`,
       );
     }
 
+    const showLabel =
+      layout === 'radial' ||
+      layout === 'horizon' ||
+      layout === 'grid' ||
+      (layout === 'force' && (nodes.length <= 160 || node.highlight)) ||
+      isFocused ||
+      isNeighbor ||
+      isSearchHit;
+
+    if (!showLabel) continue;
+
     const offsetX = layout === 'radial' ? (node.highlight ? 18 : 10) : 8;
-    const fill = node.highlight ? 'rgb(220,38,38)' : 'rgba(17,24,39,0.75)';
+    const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.78;
+    const labelFill = node.highlight
+      ? `rgba(220,38,38,${alpha})`
+      : `rgba(17,24,39,${alpha})`;
     const text =
       layout === 'grid'
         ? node.label
         : schema.formatNodeLabel
           ? schema.formatNodeLabel(node)
           : node.label;
+    const fontWeight = isFocused ? ' font-weight="700"' : '';
 
     nodeElements.push(
-      `<text transform="translate(${x}, ${y}) rotate(${deg})" x="${offsetX}" y="0" dominant-baseline="central" fill="${fill}" font-size="${fontSize}">${escapeXml(text)}</text>`,
+      `<text transform="translate(${x}, ${y}) rotate(${deg})" x="${offsetX}" y="0" dominant-baseline="central" fill="${labelFill}" font-size="${fontSize}"${fontWeight}>${escapeXml(text)}</text>`,
     );
   }
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">
   <rect width="100%" height="100%" fill="#ffffff" />
-  <g fill="none" stroke="rgba(220,38,38,0.18)" stroke-width="0.55">
+  ${axisElements.join('\n  ')}
+  <g fill="none">
     ${edgePaths.join('\n    ')}
   </g>
   <g font-family="Garamond, Georgia, serif">
