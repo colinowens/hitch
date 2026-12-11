@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hitch — Composer Influence Network</title>
+    <script type="module" crossorigin src="/assets/index-CxhdwJlO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DZ0ZQzMr.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <div class="brand">
+          <h1>Hitch</h1>
+          <span class="subtitle" id="stats-label">Loading…</span>
+        </div>
+
+        <div class="controls">
+          <div class="control-group" role="group" aria-label="Layout mode">
+            <span class="group-label">Layout</span>
+            <button data-layout="radial" class="active">Radial</button>
+            <button data-layout="horizon">Horizon</button>
+            <button data-layout="grid">Grid</button>
+            <button data-layout="plot">Plot</button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Sort order">
+            <span class="group-label">Sort</span>
+            <button data-sort="birth" title="Key 1">1 · Birth</button>
+            <button data-sort="death" title="Key 2">2 · Death</button>
+            <button data-sort="id" class="active" title="Key 3">3 · Name/ID</button>
+            <button data-sort="influence" title="Key 4">4 · Influences</button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Node shape">
+            <span class="group-label">Shape</span>
+            <button data-shape="circle" class="active">Circle</button>
+            <button data-shape="rectangle">Rect</button>
+            <button data-shape="svg">SVG</button>
+          </div>
+
+          <div class="control-group">
+            <label class="toggle" title="Toggle between original 150-row slice and full dataset">
+              <input type="checkbox" id="full-dataset-toggle" checked />
+              <span>Full dataset</span>
+            </label>
+          </div>
+
+          <div class="control-group search-group">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search composer…"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="control-group">
+            <button id="reset-view-btn" title="Reset pan & zoom">Reset View</button>
+            <button id="export-svg-btn" class="primary" title="Download current view as SVG">
+              Export SVG
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="hitch-canvas"></canvas>
+        <aside id="inspector" class="inspector hidden" aria-live="polite"></aside>
+      </main>
+    </div>
+  </body>
+</html>

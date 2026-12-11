@@ -1,0 +1,146 @@
+import type { DatasetSchema, HitchNode, LayoutMode, SortDescriptor } from '../types';
+
+export interface PlotBounds {
+  xMin: number;
+  xMax: number;
+  yMin: number;
+  yMax: number;
+  xLabel: string;
+  yLabel: string;
+}
+
+export function computePlotBounds(
+  nodes: HitchNode[],
+  schema: DatasetSchema,
+  activeSort?: SortDescriptor,
+): PlotBounds {
+  const yKey = schema.plot.yAttributeKey;
+
+  let yMin = 0;
+  let yMax = Math.max(1, ...nodes.map((n) => n.sourceIds.length + n.targetIds.length));
+  if (yKey) {
+    const yVals = nodes
+      .map((n) => n.attributes[yKey])
+      .filter((v): v is number => typeof v === 'number');
+    if (yVals.length > 0) {
+      yMin = Math.min(...yVals);
+      yMax = Math.max(...yVals);
+    }
+  }
+
+  const sortName = activeSort ? activeSort.label.replace(/^\d+\s*·\s*/, '') : 'Order';
+  return {
+    xMin: 1,
+    xMax: Math.max(1, nodes.length),
+    yMin,
+    yMax,
+    xLabel: `Sorted by ${sortName}`,
+    yLabel: schema.plot.yLabel,
+  };
+}
+
+export function applyLayout(
+  orderedNodes: HitchNode[],
+  mode: LayoutMode,
+  width: number,
+  height: number,
+  schema: DatasetSchema,
+): void {
+  const count = orderedNodes.length;
+  if (count === 0) return;
+
+  const cx = width / 2;
+  const cy = height / 2;
+
+  switch (mode) {
+    case 'radial': {
+      const radius = Math.max(160, Math.min(width, height) * 0.34);
+      const step = (Math.PI * 2) / count;
+      orderedNodes.forEach((node, i) => {
+        const angle = step * i;
+        node.targetX = Math.cos(angle) * radius + cx;
+        node.targetY = Math.sin(angle) * radius + cy;
+        node.targetAngle = angle;
+        node.labelAlign = 'RADIAL';
+      });
+      break;
+    }
+
+    case 'horizon': {
+      const marginX = 64;
+      const usableW = Math.max(200, width - marginX * 2);
+      const stepX = count > 1 ? usableW / (count - 1) : 0;
+      const lineY = cy + 40;
+      orderedNodes.forEach((node, i) => {
+        node.targetX = marginX + stepX * i;
+        node.targetY = lineY;
+        node.targetAngle = -Math.PI / 2;
+        node.labelAlign = 'LEFT';
+      });
+      break;
+    }
+
+    case 'grid': {
+      const cols = Math.max(4, Math.ceil(Math.sqrt(count * (width / Math.max(1, height)))));
+      const rows = Math.ceil(count / cols);
+      const marginX = 80;
+      const marginY = 72;
+      const cellW = Math.max(90, (width - marginX * 2) / cols);
+      const cellH = Math.max(38, (height - marginY * 2) / rows);
+
+      orderedNodes.forEach((node, i) => {
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        node.targetX = marginX + col * cellW + cellW * 0.25;
+        node.targetY = marginY + row * cellH + cellH * 0.5;
+        node.targetAngle = 0;
+        node.labelAlign = 'LEFT';
+      });
+      break;
+    }
+
+    case 'plot': {
+      const marginX = 96;
+      const marginY = 80;
+      const plotW = Math.max(200, width - marginX * 2);
+      const plotH = Math.max(200, height - marginY * 2);
+
+      const bounds = computePlotBounds(orderedNodes, schema);
+      const ySpan = Math.max(1, bounds.yMax - bounds.yMin);
+      const yKey = schema.plot.yAttributeKey;
+
+      orderedNodes.forEach((node, index) => {
+        const normX = count > 1 ? index / (count - 1) : 0.5;
+        const rawY =
+          yKey && typeof node.attributes[yKey] === 'number'
+            ? (node.attributes[yKey] as number)
+            : node.sourceIds.length + node.targetIds.length;
+
+        const normY = Math.max(0, Math.min(1, (rawY - bounds.yMin) / ySpan));
+
+        node.targetX = marginX + normX * plotW;
+        node.targetY = height - marginY - normY * plotH;
+        node.targetAngle = -Math.PI / 6;
+        node.labelAlign = 'LEFT';
+      });
+      break;
+    }
+
+    case 'force': {
+      const seedRadius = Math.max(90, Math.min(width, height) * 0.22);
+      const step = (Math.PI * 2) / count;
+      orderedNodes.forEach((node, i) => {
+        if (node.x === 0 && node.y === 0) {
+          const angle = step * i;
+          node.x = Math.cos(angle) * seedRadius + cx;
+          node.y = Math.sin(angle) * seedRadius + cy;
+        }
+        node.targetX = node.x;
+        node.targetY = node.y;
+        node.targetAngle = 0;
+        node.labelAlign = 'LEFT';
+      });
+      break;
+    }
+  }
+}

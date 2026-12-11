@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hitch — Relational Graph Architecture</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <div class="brand">
+          <h1>Hitch</h1>
+          <span class="subtitle" id="stats-label">Loading…</span>
+        </div>
+
+        <div class="controls">
+          <div class="control-group" role="group" aria-label="Dataset">
+            <span class="group-label">Data</span>
+            <select id="dataset-select" aria-label="Select dataset">
+              <option value="composers">Composers</option>
+              <option value="star-wars">Star Wars (Ep. I–VII)</option>
+            </select>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Layout mode">
+            <span class="group-label">Layout</span>
+            <button data-layout="radial" class="active">Radial</button>
+            <button data-layout="horizon">Horizon</button>
+            <button data-layout="grid">Grid</button>
+            <button data-layout="plot">Plot</button>
+            <button data-layout="force">Force</button>
+          </div>
+
+          <div id="sort-group" class="control-group" role="group" aria-label="Sort order">
+            <span class="group-label">Sort</span>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Node shape">
+            <span class="group-label">Shape</span>
+            <button data-shape="circle" class="active">Circle</button>
+            <button data-shape="rectangle">Rect</button>
+            <button data-shape="svg">SVG</button>
+          </div>
+
+          <div class="control-group">
+            <label class="toggle" title="Toggle between 150-row slice and full dataset">
+              <input type="checkbox" id="full-dataset-toggle" checked />
+              <span>Full dataset</span>
+            </label>
+          </div>
+
+          <div class="control-group search-group">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search nodes…"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="control-group">
+            <input type="file" id="file-input" accept=".txt,.tsv,.csv" hidden />
+            <button id="load-file-btn" title="Load any 2-column TSV or CSV relationship file">
+              Load TSV/CSV
+            </button>
+            <button id="reset-view-btn" title="Reset pan & zoom">Reset View</button>
+            <button id="export-svg-btn" class="primary" title="Download current view as SVG">
+              Export SVG
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="hitch-canvas"></canvas>
+        <aside id="inspector" class="inspector hidden" aria-live="polite"></aside>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
