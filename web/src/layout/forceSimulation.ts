@@ -11,13 +11,13 @@ export interface ForceConfig {
 }
 
 const DEFAULT_CONFIG: ForceConfig = {
-  repulsion: 2400,
-  springStrength: 0.032,
-  restLength: 78,
-  gravity: 0.012,
+  repulsion: 5200,
+  springStrength: 0.026,
+  restLength: 135,
+  gravity: 0.005,
   damping: 0.88, // underdamped for a subtle physics bounce
   bounce: 0.65,
-  labelRepulsion: 0.16,
+  labelRepulsion: 0.34,
 };
 
 /**
@@ -68,10 +68,10 @@ export function stepForceSimulation(
 
   // Precompute approximate label bounding boxes for each node:
   // glyph sits at (x, y); label starts at x + 8 and extends right.
-  const charW = n > 200 ? 4.1 : 5.3;
-  const halfH = n > 200 ? 6.5 : 8.5;
-  const leftPad = 6;
-  const rightPad = 6;
+  const charW = n > 200 ? 4.5 : 5.8;
+  const halfH = n > 200 ? 8 : 10.5;
+  const leftPad = 10;
+  const rightPad = 14;
 
   const boxLeft = new Float64Array(n);
   const boxRight = new Float64Array(n);
@@ -81,7 +81,7 @@ export function stepForceSimulation(
   for (let i = 0; i < n; i++) {
     const node = nodes[i];
     const text = formatLabel ? formatLabel(node) : node.label;
-    const labelW = Math.min(180, text.length * charW);
+    const labelW = Math.min(200, text.length * charW);
     boxLeft[i] = node.x - leftPad;
     boxRight[i] = node.x + 8 + labelW + rightPad;
     boxTop[i] = node.y - halfH;
@@ -111,9 +111,9 @@ export function stepForceSimulation(
         distSq = dx * dx + dy * dy + 1;
       }
 
-      if (distSq <= 90000) {
+      if (distSq <= 250000) {
         const dist = Math.sqrt(distSq);
-        const force = repulsion / (distSq + 48);
+        const force = repulsion / (distSq + 64);
         const fx = (dx / dist) * force;
         const fy = (dy / dist) * force;
 
