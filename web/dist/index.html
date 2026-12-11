@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hitch — Composer Influence Network</title>
-    <script type="module" crossorigin src="/assets/index-CxhdwJlO.js"></script>
+    <title>Hitch — Relational Graph Architecture</title>
+    <script type="module" crossorigin src="/assets/index-WAAJVPgJ.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DZ0ZQzMr.css">
   </head>
   <body>
@@ -16,20 +16,25 @@
         </div>
 
         <div class="controls">
+          <div class="control-group" role="group" aria-label="Dataset">
+            <span class="group-label">Data</span>
+            <select id="dataset-select" aria-label="Select dataset">
+              <option value="composers">Composers</option>
+              <option value="star-wars">Star Wars (Ep. I–VII)</option>
+            </select>
+          </div>
+
           <div class="control-group" role="group" aria-label="Layout mode">
             <span class="group-label">Layout</span>
             <button data-layout="radial" class="active">Radial</button>
             <button data-layout="horizon">Horizon</button>
             <button data-layout="grid">Grid</button>
             <button data-layout="plot">Plot</button>
+            <button data-layout="force">Force</button>
           </div>
 
-          <div class="control-group" role="group" aria-label="Sort order">
+          <div id="sort-group" class="control-group" role="group" aria-label="Sort order">
             <span class="group-label">Sort</span>
-            <button data-sort="birth" title="Key 1">1 · Birth</button>
-            <button data-sort="death" title="Key 2">2 · Death</button>
-            <button data-sort="id" class="active" title="Key 3">3 · Name/ID</button>
-            <button data-sort="influence" title="Key 4">4 · Influences</button>
           </div>
 
           <div class="control-group" role="group" aria-label="Node shape">
@@ -40,7 +45,7 @@
           </div>
 
           <div class="control-group">
-            <label class="toggle" title="Toggle between original 150-row slice and full dataset">
+            <label class="toggle" title="Toggle between 150-row slice and full dataset">
               <input type="checkbox" id="full-dataset-toggle" checked />
               <span>Full dataset</span>
             </label>
@@ -50,12 +55,16 @@
             <input
               type="search"
               id="search-input"
-              placeholder="Search composer…"
+              placeholder="Search nodes…"
               autocomplete="off"
             />
           </div>
 
           <div class="control-group">
+            <input type="file" id="file-input" accept=".txt,.tsv,.csv" hidden />
+            <button id="load-file-btn" title="Load any 2-column TSV or CSV relationship file">
+              Load TSV/CSV
+            </button>
             <button id="reset-view-btn" title="Reset pan & zoom">Reset View</button>
             <button id="export-svg-btn" class="primary" title="Download current view as SVG">
               Export SVG

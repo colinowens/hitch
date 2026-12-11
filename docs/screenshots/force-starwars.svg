@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g fill="none" stroke="rgba(220,38,38,0.18)" stroke-width="0.55">
+    <path d="M 597.98 373.46 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 537.61 433.21" />
+    <path d="M 683.66 315.82 L 561.75 306.55" />
+    <path d="M 576.41 269.60 L 561.75 306.55" />
+    <path d="M 589.67 311.50 L 561.75 306.55" />
+    <path d="M 690.14 269.78 L 561.75 306.55" />
+    <path d="M 600.72 277.51 L 561.75 306.55" />
+    <path d="M 619.14 184.64 L 561.75 306.55" />
+    <path d="M 653.57 245.94 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 607.08 407.72" />
+    <path d="M 637.80 299.29 L 561.75 306.55" />
+    <path d="M 653.51 200.86 L 561.75 306.55" />
+    <path d="M 534.71 323.97 L 561.75 306.55" />
+    <path d="M 616.77 342.71 L 561.75 306.55" />
+    <path d="M 574.35 239.76 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 497.64 231.01" />
+    <path d="M 470.59 317.49 L 561.75 306.55" />
+    <path d="M 541.33 246.59 L 561.75 306.55" />
+    <path d="M 616.09 233.35 L 561.75 306.55" />
+    <path d="M 532.55 349.26 L 561.75 306.55" />
+    <path d="M 501.43 267.33 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 554.59 195.14" />
+    <path d="M 561.75 306.55 L 442.47 426.61" />
+    <path d="M 561.75 306.55 L 419.37 388.94" />
+    <path d="M 561.75 306.55 L 506.19 300.56" />
+    <path d="M 530.08 213.32 L 561.75 306.55" />
+    <path d="M 585.62 167.68 L 561.75 306.55" />
+    <path d="M 541.32 153.04 L 561.75 306.55" />
+    <path d="M 634.58 153.27 L 561.75 306.55" />
+    <path d="M 563.73 398.55 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 646.97 330.20" />
+    <path d="M 561.75 306.55 L 680.92 354.59" />
+    <path d="M 477.05 370.31 L 561.75 306.55" />
+    <path d="M 444.02 332.56 L 561.75 306.55" />
+    <path d="M 453.80 259.94 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 473.60 282.71" />
+    <path d="M 463.12 189.25 L 561.75 306.55" />
+    <path d="M 538.89 293.15 L 561.75 306.55" />
+    <path d="M 403.05 307.82 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 642.80 361.28" />
+    <path d="M 561.75 306.55 L 463.92 224.04" />
+    <path d="M 599.32 445.81 L 561.75 306.55" />
+    <path d="M 563.30 363.75 L 561.75 306.55" />
+    <path d="M 474.70 404.22 L 561.75 306.55" />
+    <path d="M 496.31 339.65 L 561.75 306.55" />
+    <path d="M 422.42 238.67 L 561.75 306.55" />
+    <path d="M 662.03 289.06 L 561.75 306.55" />
+    <path d="M 561.75 306.55 L 502.68 414.45" />
+    <path d="M 637.93 395.23 L 561.75 306.55" />
+    <path d="M 567.12 438.03 L 561.75 306.55" />
+    <path d="M 650.52 420.06 L 561.75 306.55" />
+    <path d="M 695.16 179.82 L 561.75 306.55" />
+    <path d="M 597.98 373.46 L 537.61 433.21" />
+    <path d="M 597.98 373.46 L 530.69 488.10" />
+    <path d="M 537.61 433.21 L 530.69 488.10" />
+    <path d="M 597.98 373.46 L 534.71 323.97" />
+    <path d="M 597.98 373.46 L 589.67 311.50" />
+    <path d="M 597.98 373.46 L 576.41 269.60" />
+    <path d="M 683.66 315.82 L 597.98 373.46" />
+    <path d="M 597.98 373.46 L 607.08 407.72" />
+    <path d="M 597.98 373.46 L 637.80 299.29" />
+    <path d="M 597.98 373.46 L 616.77 342.71" />
+    <path d="M 597.98 373.46 L 538.89 293.15" />
+    <path d="M 597.98 373.46 L 506.19 300.56" />
+    <path d="M 597.98 373.46 L 646.97 330.20" />
+    <path d="M 597.98 373.46 L 563.73 398.55" />
+    <path d="M 597.98 373.46 L 642.80 361.28" />
+    <path d="M 532.55 349.26 L 597.98 373.46" />
+    <path d="M 597.98 373.46 L 650.52 420.06" />
+    <path d="M 597.98 373.46 L 599.32 445.81" />
+    <path d="M 597.98 373.46 L 743.15 344.46" />
+    <path d="M 597.98 373.46 L 721.39 427.61" />
+    <path d="M 597.98 373.46 L 567.12 438.03" />
+    <path d="M 597.98 373.46 L 637.93 395.23" />
+    <path d="M 534.71 323.97 L 537.61 433.21" />
+    <path d="M 537.61 433.21 L 607.08 407.72" />
+    <path d="M 650.52 420.06 L 537.61 433.21" />
+    <path d="M 567.12 438.03 L 537.61 433.21" />
+    <path d="M 616.77 342.71 L 537.61 433.21" />
+    <path d="M 599.32 445.81 L 537.61 433.21" />
+    <path d="M 546.13 524.59 L 537.61 433.21" />
+    <path d="M 637.93 395.23 L 537.61 433.21" />
+    <path d="M 537.61 433.21 L 502.68 414.45" />
+    <path d="M 578.26 508.90 L 537.61 433.21" />
+    <path d="M 497.59 475.41 L 537.61 433.21" />
+    <path d="M 537.61 433.21 L 488.83 545.72" />
+    <path d="M 462.37 531.62 L 537.61 433.21" />
+    <path d="M 656.92 461.64 L 537.61 433.21" />
+    <path d="M 528.73 562.28 L 537.61 433.21" />
+    <path d="M 537.61 433.21 L 510.83 515.44" />
+    <path d="M 656.92 461.64 L 530.69 488.10" />
+    <path d="M 573.63 474.48 L 530.69 488.10" />
+    <path d="M 497.59 475.41 L 530.69 488.10" />
+    <path d="M 399.02 521.17 L 530.69 488.10" />
+    <path d="M 578.26 508.90 L 530.69 488.10" />
+    <path d="M 567.12 438.03 L 530.69 488.10" />
+    <path d="M 530.69 488.10 L 488.83 545.72" />
+    <path d="M 462.37 531.62 L 530.69 488.10" />
+    <path d="M 599.32 445.81 L 530.69 488.10" />
+    <path d="M 607.08 407.72 L 530.69 488.10" />
+    <path d="M 576.41 269.60 L 453.80 259.94" />
+    <path d="M 499.34 174.37 L 584.23 204.16" />
+    <path d="M 499.34 174.37 L 534.71 323.97" />
+    <path d="M 499.34 174.37 L 576.41 269.60" />
+    <path d="M 576.41 269.60 L 534.71 323.97" />
+    <path d="M 499.34 174.37 L 453.80 259.94" />
+    <path d="M 453.80 259.94 L 400.89 173.13" />
+    <path d="M 499.34 174.37 L 400.89 173.13" />
+    <path d="M 362.83 316.32 L 453.80 259.94" />
+    <path d="M 337.08 242.30 L 362.83 316.32" />
+    <path d="M 337.08 242.30 L 453.80 259.94" />
+    <path d="M 538.89 293.15 L 497.64 231.01" />
+    <path d="M 530.08 213.32 L 538.89 293.15" />
+    <path d="M 530.08 213.32 L 497.64 231.01" />
+    <path d="M 576.41 269.60 L 600.72 277.51" />
+    <path d="M 534.71 323.97 L 600.72 277.51" />
+    <path d="M 767.88 241.92 L 600.72 277.51" />
+    <path d="M 576.41 269.60 L 554.59 195.14" />
+    <path d="M 534.71 323.97 L 554.59 195.14" />
+    <path d="M 600.72 277.51 L 554.59 195.14" />
+    <path d="M 453.80 259.94 L 538.89 293.15" />
+    <path d="M 362.83 316.32 L 538.89 293.15" />
+    <path d="M 530.08 213.32 L 453.80 259.94" />
+    <path d="M 530.08 213.32 L 600.72 277.51" />
+    <path d="M 600.72 277.51 L 497.64 231.01" />
+    <path d="M 530.08 213.32 L 576.41 269.60" />
+    <path d="M 576.41 269.60 L 497.64 231.01" />
+    <path d="M 589.67 311.50 L 497.64 231.01" />
+    <path d="M 576.41 269.60 L 589.67 311.50" />
+    <path d="M 530.08 213.32 L 589.67 311.50" />
+    <path d="M 534.71 323.97 L 497.64 231.01" />
+    <path d="M 470.59 317.49 L 534.71 323.97" />
+    <path d="M 470.59 317.49 L 600.72 277.51" />
+    <path d="M 470.59 317.49 L 576.41 269.60" />
+    <path d="M 470.59 317.49 L 497.64 231.01" />
+    <path d="M 589.67 311.50 L 600.72 277.51" />
+    <path d="M 683.66 315.82 L 576.41 269.60" />
+    <path d="M 683.66 315.82 L 589.67 311.50" />
+    <path d="M 690.14 269.78 L 600.72 277.51" />
+    <path d="M 690.14 269.78 L 576.41 269.60" />
+    <path d="M 690.14 269.78 L 589.67 311.50" />
+    <path d="M 576.41 269.60 L 619.14 184.64" />
+    <path d="M 589.67 311.50 L 619.14 184.64" />
+    <path d="M 653.57 245.94 L 600.72 277.51" />
+    <path d="M 653.57 245.94 L 576.41 269.60" />
+    <path d="M 653.57 245.94 L 589.67 311.50" />
+    <path d="M 589.67 311.50 L 607.08 407.72" />
+    <path d="M 530.08 213.32 L 534.71 323.97" />
+    <path d="M 538.89 293.15 L 375.67 363.02" />
+    <path d="M 653.51 200.86 L 637.80 299.29" />
+    <path d="M 637.80 299.29 L 600.72 277.51" />
+    <path d="M 576.41 269.60 L 637.80 299.29" />
+    <path d="M 653.51 200.86 L 600.72 277.51" />
+    <path d="M 653.51 200.86 L 576.41 269.60" />
+    <path d="M 653.57 245.94 L 534.71 323.97" />
+    <path d="M 683.66 315.82 L 607.08 407.72" />
+    <path d="M 683.66 315.82 L 637.80 299.29" />
+    <path d="M 576.41 269.60 L 607.08 407.72" />
+    <path d="M 637.80 299.29 L 607.08 407.72" />
+    <path d="M 589.67 311.50 L 637.80 299.29" />
+    <path d="M 616.77 342.71 L 527.87 384.96" />
+    <path d="M 653.57 245.94 L 616.77 342.71" />
+    <path d="M 653.57 245.94 L 690.14 269.78" />
+    <path d="M 600.72 277.51 L 616.77 342.71" />
+    <path d="M 589.67 311.50 L 616.77 342.71" />
+    <path d="M 690.14 269.78 L 616.77 342.71" />
+    <path d="M 576.41 269.60 L 616.77 342.71" />
+    <path d="M 600.72 277.51 L 527.87 384.96" />
+    <path d="M 589.67 311.50 L 527.87 384.96" />
+    <path d="M 576.41 269.60 L 574.35 239.76" />
+    <path d="M 653.51 200.86 L 574.35 239.76" />
+    <path d="M 653.57 245.94 L 637.80 299.29" />
+    <path d="M 679.56 227.82 L 538.89 293.15" />
+    <path d="M 600.72 277.51 L 538.89 293.15" />
+    <path d="M 576.41 269.60 L 538.89 293.15" />
+    <path d="M 679.56 227.82 L 600.72 277.51" />
+    <path d="M 679.56 227.82 L 576.41 269.60" />
+    <path d="M 576.41 269.60 L 541.33 246.59" />
+    <path d="M 576.41 269.60 L 616.09 233.35" />
+    <path d="M 532.55 349.26 L 576.41 269.60" />
+    <path d="M 501.43 267.33 L 576.41 269.60" />
+    <path d="M 541.33 246.59 L 616.09 233.35" />
+    <path d="M 532.55 349.26 L 541.33 246.59" />
+    <path d="M 501.43 267.33 L 541.33 246.59" />
+    <path d="M 532.55 349.26 L 616.09 233.35" />
+    <path d="M 501.43 267.33 L 616.09 233.35" />
+    <path d="M 532.55 349.26 L 501.43 267.33" />
+    <path d="M 538.89 293.15 L 642.80 361.28" />
+    <path d="M 679.56 227.82 L 642.80 361.28" />
+    <path d="M 532.55 349.26 L 534.71 323.97" />
+    <path d="M 534.71 323.97 L 541.33 246.59" />
+    <path d="M 534.71 323.97 L 616.09 233.35" />
+    <path d="M 589.67 311.50 L 554.59 195.14" />
+    <path d="M 453.80 259.94 L 375.67 363.02" />
+    <path d="M 497.64 231.01 L 554.59 195.14" />
+    <path d="M 589.67 311.50 L 534.71 323.97" />
+    <path d="M 428.56 289.83 L 538.89 293.15" />
+    <path d="M 453.80 259.94 L 428.56 289.83" />
+    <path d="M 428.56 289.83 L 375.67 363.02" />
+    <path d="M 362.83 316.32 L 375.67 363.02" />
+    <path d="M 470.59 317.49 L 442.47 426.61" />
+    <path d="M 600.72 277.51 L 428.56 289.83" />
+    <path d="M 589.67 311.50 L 453.80 259.94" />
+    <path d="M 337.08 242.30 L 400.89 173.13" />
+    <path d="M 442.47 426.61 L 419.37 388.94" />
+    <path d="M 470.59 317.49 L 419.37 388.94" />
+    <path d="M 589.67 311.50 L 538.89 293.15" />
+    <path d="M 628.91 260.56 L 538.89 293.15" />
+    <path d="M 721.77 277.54 L 538.89 293.15" />
+    <path d="M 628.91 260.56 L 721.77 277.54" />
+    <path d="M 541.33 246.59 L 538.89 293.15" />
+    <path d="M 532.55 349.26 L 538.89 293.15" />
+    <path d="M 616.09 233.35 L 538.89 293.15" />
+    <path d="M 541.33 246.59 L 642.80 361.28" />
+    <path d="M 532.55 349.26 L 642.80 361.28" />
+    <path d="M 616.09 233.35 L 642.80 361.28" />
+    <path d="M 600.72 277.51 L 506.19 300.56" />
+    <path d="M 534.71 323.97 L 506.19 300.56" />
+    <path d="M 584.23 204.16 L 534.71 323.97" />
+    <path d="M 585.62 167.68 L 589.67 311.50" />
+    <path d="M 585.62 167.68 L 541.32 153.04" />
+    <path d="M 585.62 167.68 L 634.58 153.27" />
+    <path d="M 589.67 311.50 L 541.32 153.04" />
+    <path d="M 634.58 153.27 L 589.67 311.50" />
+    <path d="M 634.58 153.27 L 541.32 153.04" />
+    <path d="M 380.50 410.50 L 534.71 323.97" />
+    <path d="M 380.50 410.50 L 406.66 450.66" />
+    <path d="M 534.71 323.97 L 406.66 450.66" />
+    <path d="M 380.50 410.50 L 502.68 414.45" />
+    <path d="M 414.57 353.24 L 502.68 414.45" />
+    <path d="M 534.71 323.97 L 502.68 414.45" />
+    <path d="M 380.50 410.50 L 414.57 353.24" />
+    <path d="M 534.71 323.97 L 414.57 353.24" />
+    <path d="M 563.73 398.55 L 607.08 407.72" />
+    <path d="M 607.08 407.72 L 646.97 330.20" />
+    <path d="M 680.92 354.59 L 607.08 407.72" />
+    <path d="M 563.73 398.55 L 646.97 330.20" />
+    <path d="M 589.67 311.50 L 563.73 398.55" />
+    <path d="M 563.73 398.55 L 680.92 354.59" />
+    <path d="M 589.67 311.50 L 646.97 330.20" />
+    <path d="M 680.92 354.59 L 646.97 330.20" />
+    <path d="M 589.67 311.50 L 680.92 354.59" />
+    <path d="M 534.71 323.97 L 642.80 361.28" />
+    <path d="M 534.71 323.97 L 538.89 293.15" />
+    <path d="M 628.91 260.56 L 534.71 323.97" />
+    <path d="M 628.91 260.56 L 642.80 361.28" />
+    <path d="M 600.72 277.51 L 642.80 361.28" />
+    <path d="M 532.55 349.26 L 628.91 260.56" />
+    <path d="M 532.55 349.26 L 600.72 277.51" />
+    <path d="M 628.91 260.56 L 541.33 246.59" />
+    <path d="M 541.33 246.59 L 600.72 277.51" />
+    <path d="M 628.91 260.56 L 600.72 277.51" />
+    <path d="M 589.67 311.50 L 541.33 246.59" />
+    <path d="M 721.77 277.54 L 600.72 277.51" />
+    <path d="M 589.67 311.50 L 473.60 282.71" />
+    <path d="M 414.57 353.24 L 473.60 282.71" />
+    <path d="M 477.05 370.31 L 444.02 332.56" />
+    <path d="M 477.05 370.31 L 453.80 259.94" />
+    <path d="M 444.02 332.56 L 453.80 259.94" />
+    <path d="M 477.05 370.31 L 534.71 323.97" />
+    <path d="M 444.02 332.56 L 534.71 323.97" />
+    <path d="M 534.71 323.97 L 453.80 259.94" />
+    <path d="M 534.71 323.97 L 473.60 282.71" />
+    <path d="M 477.05 370.31 L 589.67 311.50" />
+    <path d="M 477.05 370.31 L 473.60 282.71" />
+    <path d="M 444.02 332.56 L 589.67 311.50" />
+    <path d="M 444.02 332.56 L 473.60 282.71" />
+    <path d="M 453.80 259.94 L 473.60 282.71" />
+    <path d="M 541.33 246.59 L 473.60 282.71" />
+    <path d="M 703.03 132.59 L 616.09 233.35" />
+    <path d="M 532.55 349.26 L 473.60 282.71" />
+    <path d="M 532.55 349.26 L 589.67 311.50" />
+    <path d="M 538.89 293.15 L 473.60 282.71" />
+    <path d="M 463.12 189.25 L 534.71 323.97" />
+    <path d="M 534.71 323.97 L 403.05 307.82" />
+    <path d="M 534.71 323.97 L 607.08 407.72" />
+    <path d="M 538.89 293.15 L 607.08 407.72" />
+    <path d="M 607.08 407.72 L 642.80 361.28" />
+    <path d="M 589.67 311.50 L 642.80 361.28" />
+    <path d="M 694.02 411.50 L 642.80 361.28" />
+    <path d="M 637.01 483.65 L 642.80 361.28" />
+    <path d="M 722.92 375.00 L 642.80 361.28" />
+    <path d="M 589.67 311.50 L 694.02 411.50" />
+    <path d="M 637.01 483.65 L 694.02 411.50" />
+    <path d="M 722.92 375.00 L 694.02 411.50" />
+    <path d="M 589.67 311.50 L 637.01 483.65" />
+    <path d="M 589.67 311.50 L 722.92 375.00" />
+    <path d="M 637.01 483.65 L 722.92 375.00" />
+    <path d="M 589.67 311.50 L 506.19 300.56" />
+    <path d="M 506.19 300.56 L 607.08 407.72" />
+    <path d="M 532.55 349.26 L 383.85 254.73" />
+    <path d="M 534.71 323.97 L 463.92 224.04" />
+    <path d="M 721.50 216.56 L 534.71 323.97" />
+    <path d="M 453.80 259.94 L 403.05 307.82" />
+    <path d="M 541.33 246.59 L 463.92 224.04" />
+    <path d="M 532.55 349.26 L 463.92 224.04" />
+    <path d="M 743.15 344.46 L 642.80 361.28" />
+    <path d="M 576.41 269.60 L 642.80 361.28" />
+    <path d="M 532.55 349.26 L 607.08 407.72" />
+    <path d="M 743.15 344.46 L 607.08 407.72" />
+    <path d="M 650.52 420.06 L 806.34 388.84" />
+    <path d="M 806.34 388.84 L 721.39 427.61" />
+    <path d="M 650.52 420.06 L 721.39 427.61" />
+    <path d="M 650.52 420.06 L 646.97 330.20" />
+    <path d="M 563.73 398.55 L 650.52 420.06" />
+    <path d="M 650.52 420.06 L 607.08 407.72" />
+    <path d="M 599.32 445.81 L 607.08 407.72" />
+    <path d="M 650.52 420.06 L 599.32 445.81" />
+    <path d="M 599.32 445.81 L 646.97 330.20" />
+    <path d="M 534.71 323.97 L 650.52 420.06" />
+    <path d="M 534.71 323.97 L 599.32 445.81" />
+    <path d="M 474.70 404.22 L 563.30 363.75" />
+    <path d="M 534.71 323.97 L 567.12 438.03" />
+    <path d="M 650.52 420.06 L 567.12 438.03" />
+    <path d="M 567.12 438.03 L 574.35 239.76" />
+    <path d="M 616.77 342.71 L 567.12 438.03" />
+    <path d="M 567.12 438.03 L 607.08 407.72" />
+    <path d="M 563.30 363.75 L 599.32 445.81" />
+    <path d="M 474.70 404.22 L 599.32 445.81" />
+    <path d="M 599.32 445.81 L 567.12 438.03" />
+    <path d="M 785.48 484.79 L 810.13 429.87" />
+    <path d="M 759.67 401.29 L 810.13 429.87" />
+    <path d="M 650.52 420.06 L 810.13 429.87" />
+    <path d="M 759.67 401.29 L 785.48 484.79" />
+    <path d="M 650.52 420.06 L 785.48 484.79" />
+    <path d="M 759.67 401.29 L 650.52 420.06" />
+    <path d="M 599.32 445.81 L 721.39 427.61" />
+    <path d="M 713.94 469.43 L 599.32 445.81" />
+    <path d="M 713.94 469.43 L 650.52 420.06" />
+    <path d="M 713.94 469.43 L 721.39 427.61" />
+    <path d="M 607.08 407.72 L 721.39 427.61" />
+    <path d="M 713.94 469.43 L 607.08 407.72" />
+    <path d="M 759.67 401.29 L 713.94 469.43" />
+    <path d="M 713.94 469.43 L 785.48 484.79" />
+    <path d="M 759.67 401.29 L 721.39 427.61" />
+    <path d="M 652.51 535.13 L 713.94 469.43" />
+    <path d="M 785.48 484.79 L 721.39 427.61" />
+    <path d="M 652.51 535.13 L 650.52 420.06" />
+    <path d="M 546.13 524.59 L 567.12 438.03" />
+    <path d="M 546.13 524.59 L 599.32 445.81" />
+    <path d="M 564.50 556.51 L 607.08 407.72" />
+    <path d="M 471.79 462.39 L 567.12 438.03" />
+    <path d="M 546.13 524.59 L 607.08 407.72" />
+    <path d="M 496.31 339.65 L 422.42 238.67" />
+    <path d="M 599.32 445.81 L 564.50 556.51" />
+    <path d="M 650.52 420.06 L 786.56 311.92" />
+    <path d="M 759.67 401.29 L 852.82 328.55" />
+    <path d="M 471.79 462.39 L 650.52 420.06" />
+    <path d="M 496.31 339.65 L 662.03 289.06" />
+    <path d="M 532.55 349.26 L 650.52 420.06" />
+    <path d="M 496.31 339.65 L 502.68 414.45" />
+    <path d="M 637.93 395.23 L 567.12 438.03" />
+    <path d="M 599.32 445.81 L 637.93 395.23" />
+    <path d="M 637.93 395.23 L 607.08 407.72" />
+    <path d="M 637.93 395.23 L 502.68 414.45" />
+    <path d="M 607.08 407.72 L 502.68 414.45" />
+    <path d="M 567.12 438.03 L 502.68 414.45" />
+    <path d="M 599.32 445.81 L 502.68 414.45" />
+    <path d="M 650.52 420.06 L 637.93 395.23" />
+    <path d="M 607.08 407.72 L 717.27 332.04" />
+    <path d="M 616.77 342.71 L 607.08 407.72" />
+    <path d="M 650.52 420.06 L 616.77 342.71" />
+    <path d="M 616.77 342.71 L 677.23 387.23" />
+    <path d="M 607.08 407.72 L 677.23 387.23" />
+    <path d="M 567.12 438.03 L 677.23 387.23" />
+    <path d="M 599.32 445.81 L 677.23 387.23" />
+    <path d="M 650.52 420.06 L 717.27 332.04" />
+    <path d="M 616.77 342.71 L 717.27 332.04" />
+    <path d="M 637.01 483.65 L 567.12 438.03" />
+    <path d="M 567.12 438.03 L 673.22 509.29" />
+    <path d="M 637.01 483.65 L 637.93 395.23" />
+    <path d="M 637.93 395.23 L 673.22 509.29" />
+    <path d="M 637.01 483.65 L 673.22 509.29" />
+    <path d="M 637.01 483.65 L 607.08 407.72" />
+    <path d="M 637.01 483.65 L 599.32 445.81" />
+    <path d="M 637.01 483.65 L 650.52 420.06" />
+    <path d="M 607.08 407.72 L 673.22 509.29" />
+    <path d="M 599.32 445.81 L 673.22 509.29" />
+    <path d="M 650.52 420.06 L 673.22 509.29" />
+    <path d="M 650.52 420.06 L 538.89 293.15" />
+    <path d="M 759.67 401.29 L 637.93 395.23" />
+    <path d="M 759.67 401.29 L 673.22 509.29" />
+    <path d="M 656.92 461.64 L 573.63 474.48" />
+    <path d="M 573.63 474.48 L 528.73 562.28" />
+    <path d="M 656.92 461.64 L 528.73 562.28" />
+    <path d="M 528.73 562.28 L 510.83 515.44" />
+    <path d="M 573.63 474.48 L 510.83 515.44" />
+    <path d="M 656.92 461.64 L 510.83 515.44" />
+    <path d="M 578.26 508.90 L 510.83 515.44" />
+    <path d="M 528.73 562.28 L 592.98 549.11" />
+    <path d="M 399.02 521.17 L 497.59 475.41" />
+    <path d="M 656.92 461.64 L 578.26 508.90" />
+    <path d="M 481.85 635.77 L 592.98 549.11" />
+    <path d="M 481.85 635.77 L 528.73 562.28" />
+    <path d="M 592.98 549.11 L 510.83 515.44" />
+    <path d="M 497.59 475.41 L 578.26 508.90" />
+    <path d="M 497.59 475.41 L 567.12 438.03" />
+    <path d="M 567.12 438.03 L 578.26 508.90" />
+    <path d="M 567.12 438.03 L 488.83 545.72" />
+    <path d="M 497.59 475.41 L 488.83 545.72" />
+    <path d="M 578.26 508.90 L 488.83 545.72" />
+    <path d="M 437.36 508.28 L 592.98 549.11" />
+    <path d="M 437.36 508.28 L 528.73 562.28" />
+    <path d="M 462.37 531.62 L 567.12 438.03" />
+    <path d="M 462.37 531.62 L 578.26 508.90" />
+    <path d="M 497.59 475.41 L 462.37 531.62" />
+    <path d="M 656.92 461.64 L 567.12 438.03" />
+    <path d="M 656.92 461.64 L 599.32 445.81" />
+    <path d="M 599.32 445.81 L 578.26 508.90" />
+    <path d="M 497.59 475.41 L 528.73 562.28" />
+    <path d="M 684.41 447.56 L 656.92 461.64" />
+    <path d="M 656.92 461.64 L 673.22 509.29" />
+    <path d="M 656.92 461.64 L 607.08 407.72" />
+    <path d="M 656.92 461.64 L 612.54 497.53" />
+    <path d="M 684.41 447.56 L 567.12 438.03" />
+    <path d="M 684.41 447.56 L 673.22 509.29" />
+    <path d="M 684.41 447.56 L 578.26 508.90" />
+    <path d="M 684.41 447.56 L 599.32 445.81" />
+    <path d="M 684.41 447.56 L 607.08 407.72" />
+    <path d="M 684.41 447.56 L 612.54 497.53" />
+    <path d="M 567.12 438.03 L 612.54 497.53" />
+    <path d="M 578.26 508.90 L 673.22 509.29" />
+    <path d="M 612.54 497.53 L 673.22 509.29" />
+    <path d="M 578.26 508.90 L 607.08 407.72" />
+    <path d="M 578.26 508.90 L 612.54 497.53" />
+    <path d="M 599.32 445.81 L 612.54 497.53" />
+    <path d="M 607.08 407.72 L 612.54 497.53" />
+    <path d="M 567.12 438.03 L 510.83 515.44" />
+    <path d="M 592.98 549.11 L 756.52 539.15" />
+    <path d="M 656.92 461.64 L 844.90 413.19" />
+    <path d="M 684.41 447.56 L 769.16 445.81" />
+    <path d="M 528.73 562.28 L 567.12 438.03" />
+    <path d="M 528.73 562.28 L 578.26 508.90" />
+    <path d="M 826.21 471.72 L 769.16 445.81" />
+    <path d="M 789.55 361.72 L 826.21 471.72" />
+    <path d="M 656.92 461.64 L 826.21 471.72" />
+    <path d="M 826.21 471.72 L 844.90 413.19" />
+    <path d="M 789.55 361.72 L 769.16 445.81" />
+    <path d="M 656.92 461.64 L 769.16 445.81" />
+    <path d="M 769.16 445.81 L 844.90 413.19" />
+    <path d="M 789.55 361.72 L 656.92 461.64" />
+    <path d="M 789.55 361.72 L 844.90 413.19" />
+    <path d="M 497.59 475.41 L 599.32 445.81" />
+    <path d="M 497.59 475.41 L 650.52 420.06" />
+    <path d="M 596.06 664.07 L 668.60 596.89" />
+    <path d="M 774.40 616.76 L 668.60 596.89" />
+    <path d="M 697.00 677.93 L 668.60 596.89" />
+    <path d="M 662.34 700.02 L 668.60 596.89" />
+    <path d="M 649.57 653.61 L 668.60 596.89" />
+    <path d="M 697.00 677.93 L 596.06 664.07" />
+    <path d="M 662.34 700.02 L 596.06 664.07" />
+    <path d="M 697.00 677.93 L 774.40 616.76" />
+    <path d="M 649.57 653.61 L 774.40 616.76" />
+    <path d="M 668.60 596.89 L 718.92 553.51" />
+    <path d="M 613.61 610.30 L 718.92 553.51" />
+    <path d="M 625.11 569.10 L 718.92 553.51" />
+    <path d="M 696.63 583.76 L 718.92 553.51" />
+    <path d="M 637.01 483.65 L 718.92 553.51" />
+    <path d="M 739.27 642.10 L 718.92 553.51" />
+    <path d="M 682.03 631.96 L 718.92 553.51" />
+    <path d="M 774.40 616.76 L 718.92 553.51" />
+    <path d="M 708.07 503.29 L 718.92 553.51" />
+    <path d="M 625.11 569.10 L 613.61 610.30" />
+    <path d="M 696.63 583.76 L 613.61 610.30" />
+    <path d="M 637.01 483.65 L 613.61 610.30" />
+    <path d="M 682.03 631.96 L 613.61 610.30" />
+    <path d="M 696.63 583.76 L 625.11 569.10" />
+    <path d="M 668.60 596.89 L 625.11 569.10" />
+    <path d="M 558.19 623.58 L 625.11 569.10" />
+    <path d="M 637.01 483.65 L 625.11 569.10" />
+    <path d="M 558.19 623.58 L 668.60 596.89" />
+    <path d="M 548.58 677.40 L 668.60 596.89" />
+    <path d="M 508.83 595.09 L 637.01 483.65" />
+    <path d="M 708.07 503.29 L 637.01 483.65" />
+    <path d="M 642.80 361.28 L 637.01 483.65" />
+    <path d="M 668.60 596.89 L 637.01 483.65" />
+    <path d="M 742.20 492.03 L 637.01 483.65" />
+    <path d="M 708.07 503.29 L 642.80 361.28" />
+    <path d="M 742.20 492.03 L 642.80 361.28" />
+    <path d="M 742.20 492.03 L 668.60 596.89" />
+    <path d="M 792.51 654.58 L 668.60 596.89" />
+    <path d="M 739.27 642.10 L 668.60 596.89" />
+    <path d="M 739.27 642.10 L 649.57 653.61" />
+    <path d="M 804.21 568.21 L 730.16 607.14" />
+    <path d="M 738.28 694.21 L 730.16 607.14" />
+    <path d="M 682.03 631.96 L 730.16 607.14" />
+    <path d="M 630.25 712.53 L 730.16 607.14" />
+    <path d="M 774.40 616.76 L 730.16 607.14" />
+    <path d="M 668.60 596.89 L 730.16 607.14" />
+    <path d="M 682.03 631.96 L 738.28 694.21" />
+    <path d="M 630.25 712.53 L 738.28 694.21" />
+    <path d="M 668.60 596.89 L 804.21 568.21" />
+  </g>
+  <g font-family="Garamond, Georgia, serif">
+    <circle cx="561.75" cy="306.55" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(561.75, 306.55) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">190   DARTH VADER</text>
+    <circle cx="597.98" cy="373.46" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(597.98, 373.46) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">171   R2-D2</text>
+    <circle cx="567.12" cy="438.03" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(567.12, 438.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">170   HAN</text>
+    <circle cx="668.60" cy="596.89" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(668.60, 596.89) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">165   CASSIAN ANDOR</text>
+    <circle cx="650.52" cy="420.06" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(650.52, 420.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">161   LUKE</text>
+    <circle cx="607.08" cy="407.72" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(607.08, 407.72) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">151   C-3PO</text>
+    <circle cx="534.71" cy="323.97" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(534.71, 323.97) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">148   OBI-WAN</text>
+    <circle cx="537.61" cy="433.21" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(537.61, 433.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10">145   CHEWBACCA</text>
+    <circle cx="599.32" cy="445.81" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(599.32, 445.81) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 99   LEIA</text>
+    <circle cx="718.92" cy="553.51" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(718.92, 553.51) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 95   LUTHEN RAEL</text>
+    <circle cx="730.16" cy="607.14" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(730.16, 607.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 88   DEDRA MEERO</text>
+    <circle cx="589.67" cy="311.50" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(589.67, 311.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 75   PADME</text>
+    <circle cx="804.21" cy="568.21" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(804.21, 568.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 74   SYRIL KARN</text>
+    <circle cx="774.40" cy="616.76" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(774.40, 616.76) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 66   BIX CALEEN</text>
+    <circle cx="578.26" cy="508.90" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(578.26, 508.90) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 64   FINN</text>
+    <circle cx="576.41" cy="269.60" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(576.41, 269.60) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 62   QUI-GON</text>
+    <circle cx="613.61" cy="610.30" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(613.61, 610.30) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 58   KLEYA MARKI</text>
+    <circle cx="497.59" cy="475.41" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(497.59, 475.41) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 57   REY</text>
+    <circle cx="625.11" cy="569.10" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(625.11, 569.10) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 54   VEL SARTHA</text>
+    <circle cx="538.89" cy="293.15" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(538.89, 293.15) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 52   EMPEROR</text>
+    <circle cx="792.51" cy="654.58" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(792.51, 654.58) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgb(220,38,38)" font-size="10"> 52   K-2SO</text>
+    <circle cx="739.27" cy="642.10" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(739.27, 642.10) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 48   SAW GERRERA</text>
+    <circle cx="532.55" cy="349.26" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(532.55, 349.26) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 46   YODA</text>
+    <circle cx="697.00" cy="677.93" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(697.00, 677.93) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 44   BRASSO</text>
+    <circle cx="600.72" cy="277.51" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(600.72, 277.51) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 42   JAR JAR</text>
+    <circle cx="637.93" cy="395.23" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(637.93, 395.23) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 42   LANDO</text>
+    <circle cx="738.28" cy="694.21" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(738.28, 694.21) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 42   MAJOR PARTAGAZ</text>
+    <circle cx="530.69" cy="488.10" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(530.69, 488.10) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 40   BB-8</text>
+    <circle cx="630.25" cy="712.53" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(630.25, 712.53) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 40   ORSON KRENNIC</text>
+    <circle cx="596.06" cy="664.07" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(596.06, 664.07) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 38   MAARVA ANDOR</text>
+    <circle cx="696.63" cy="583.76" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(696.63, 583.76) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 36   CINTA KAZ</text>
+    <circle cx="713.94" cy="469.43" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(713.94, 469.43) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 34   RED LEADER</text>
+    <circle cx="662.34" cy="700.02" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(662.34, 700.02) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 34   B2EMO</text>
+    <circle cx="649.57" cy="653.61" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(649.57, 653.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 32   WILMON PAAK</text>
+    <circle cx="656.92" cy="461.64" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(656.92, 461.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 31   POE</text>
+    <circle cx="682.03" cy="631.96" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(682.03, 631.96) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 30   LONNI JUNG</text>
+    <circle cx="742.20" cy="492.03" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(742.20, 492.03) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 30   GENERAL DRAVEN</text>
+    <circle cx="759.67" cy="401.29" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(759.67, 401.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 29   WEDGE</text>
+    <circle cx="508.83" cy="595.09" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(508.83, 595.09) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 28   PERRIN FERTHA</text>
+    <circle cx="708.07" cy="503.29" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(708.07, 503.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 26   ERSKIN SEMAJ</text>
+    <circle cx="453.80" cy="259.94" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(453.80, 259.94) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 25   NUTE GUNRAY</text>
+    <circle cx="642.80" cy="361.28" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(642.80, 361.28) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 24   BAIL ORGANA</text>
+    <circle cx="548.58" cy="677.40" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(548.58, 677.40) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 24   KINO LOY</text>
+    <circle cx="541.33" cy="246.59" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(541.33, 246.59) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 23   MACE WINDU</text>
+    <circle cx="528.73" cy="562.28" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(528.73, 562.28) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 23   KYLO REN</text>
+    <circle cx="558.19" cy="623.58" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(558.19, 623.58) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 22   KARIS NEMIK</text>
+    <circle cx="497.64" cy="231.01" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(497.64, 231.01) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 20   CAPTAIN PANAKA</text>
+    <circle cx="721.39" cy="427.61" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(721.39, 427.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 19   BIGGS</text>
+    <circle cx="785.48" cy="484.79" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(785.48, 484.79) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 15   GOLD LEADER</text>
+    <circle cx="592.98" cy="549.11" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(592.98, 549.11) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 15   GENERAL HUX</text>
+    <circle cx="403.05" cy="307.82" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(403.05, 307.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 13   GENERAL GRIEVOUS</text>
+    <circle cx="474.70" cy="404.22" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(474.70, 404.22) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 13   TARKIN</text>
+    <circle cx="496.31" cy="339.65" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(496.31, 339.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 13   PIETT</text>
+    <circle cx="673.22" cy="509.29" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(673.22, 509.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 13   ADMIRAL ACKBAR</text>
+    <circle cx="653.57" cy="245.94" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(653.57, 245.94) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 12   SHMI</text>
+    <circle cx="470.59" cy="317.49" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(470.59, 317.49) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 12   RIC OLIE</text>
+    <circle cx="527.87" cy="384.96" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(527.87, 384.96) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 12   FODE/BEED</text>
+    <circle cx="563.73" cy="398.55" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(563.73, 398.55) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 11   OWEN</text>
+    <circle cx="502.68" cy="414.45" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(502.68, 414.45) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 11   BOBA FETT</text>
+    <circle cx="362.83" cy="316.32" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(362.83, 316.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 11   RUNE</text>
+    <circle cx="473.60" cy="282.71" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(473.60, 282.71) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10"> 10   COUNT DOOKU</text>
+    <circle cx="683.66" cy="315.82" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(683.66, 315.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  9   WATTO</text>
+    <circle cx="530.08" cy="213.32" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(530.08, 213.32) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  9   SIO BIBBLE</text>
+    <circle cx="406.66" cy="450.66" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(406.66, 450.66) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  9   LAMA SU</text>
+    <circle cx="652.51" cy="535.13" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(652.51, 535.13) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  9   RED TEN</text>
+    <circle cx="616.77" cy="342.71" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(616.77, 342.71) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  8   JABBA</text>
+    <circle cx="546.13" cy="524.59" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(546.13, 524.59) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  8   RIEEKAN</text>
+    <circle cx="380.50" cy="410.50" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(380.50, 410.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  8   TAUN WE</text>
+    <circle cx="616.09" cy="233.35" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(616.09, 233.35) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   KI-ADI-MUNDI</text>
+    <circle cx="506.19" cy="300.56" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(506.19, 300.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   CAPTAIN TYPHO</text>
+    <circle cx="646.97" cy="330.20" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(646.97, 330.20) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   BERU</text>
+    <circle cx="462.37" cy="531.62" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(462.37, 531.62) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   MAZ</text>
+    <circle cx="510.83" cy="515.44" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(510.83, 515.44) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   CAPTAIN PHASMA</text>
+    <circle cx="471.79" cy="462.39" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(471.79, 462.39) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  7   ZEV</text>
+    <circle cx="442.47" cy="426.61" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(442.47, 426.61) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  6   BRAVO TWO</text>
+    <circle cx="399.02" cy="521.17" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(399.02, 521.17) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  6   UNKAR PLUTT</text>
+    <circle cx="375.67" cy="363.02" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(375.67, 363.02) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  6   DARTH MAUL</text>
+    <circle cx="414.57" cy="353.24" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(414.57, 353.24) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  6   JANGO FETT</text>
+    <circle cx="684.41" cy="447.56" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(684.41, 447.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  6   SNAP</text>
+    <circle cx="637.80" cy="299.29" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(637.80, 299.29) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   KITSTER</text>
+    <circle cx="554.59" cy="195.14" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(554.59, 195.14) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   BOSS NASS</text>
+    <circle cx="634.58" cy="153.27" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(634.58, 153.27) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   RUWEE</text>
+    <circle cx="463.12" cy="189.25" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(463.12, 189.25) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   ODD BALL</text>
+    <circle cx="463.92" cy="224.04" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(463.92, 224.04) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   CLONE COMMANDER CODY</text>
+    <circle cx="488.83" cy="545.72" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(488.83, 545.72) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   BALA-TIK</text>
+    <circle cx="573.63" cy="474.48" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(573.63, 474.48) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   LOR SAN TEKKA</text>
+    <circle cx="499.34" cy="174.37" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(499.34, 174.37) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   TC-14</text>
+    <circle cx="337.08" cy="242.30" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(337.08, 242.30) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   TEY HOW</text>
+    <circle cx="428.56" cy="289.83" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(428.56, 289.83) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   GENERAL CEEL</text>
+    <circle cx="637.01" cy="483.65" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(637.01, 483.65) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   MON MOTHMA</text>
+    <circle cx="383.85" cy="254.73" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(383.85, 254.73) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   CLONE COMMANDER GREE</text>
+    <circle cx="786.56" cy="311.92" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(786.56, 311.92) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   DACK</text>
+    <circle cx="852.82" cy="328.55" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(852.82, 328.55) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   JANSON</text>
+    <circle cx="437.36" cy="508.28" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(437.36, 508.28) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   SNOKE</text>
+    <circle cx="844.90" cy="413.19" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(844.90, 413.19) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   ELLO ASTY</text>
+    <circle cx="769.16" cy="445.81" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(769.16, 445.81) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  5   JESS</text>
+    <circle cx="690.14" cy="269.78" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(690.14, 269.78) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   SEBULBA</text>
+    <circle cx="619.14" cy="184.64" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(619.14, 184.64) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   JIRA</text>
+    <circle cx="653.51" cy="200.86" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(653.51, 200.86) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   WALD</text>
+    <circle cx="574.35" cy="239.76" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(574.35, 239.76) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   GREEDO</text>
+    <circle cx="419.37" cy="388.94" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(419.37, 388.94) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   BRAVO THREE</text>
+    <circle cx="585.62" cy="167.68" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(585.62, 167.68) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   SOLA</text>
+    <circle cx="541.32" cy="153.04" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(541.32, 153.04) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   JOBAL</text>
+    <circle cx="680.92" cy="354.59" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(680.92, 354.59) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   CLIEGG</text>
+    <circle cx="477.05" cy="370.31" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(477.05, 370.31) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   SUN RIT</text>
+    <circle cx="444.02" cy="332.56" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(444.02, 332.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   POGGLE</text>
+    <circle cx="563.30" cy="363.75" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(563.30, 363.75) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   MOTTI</text>
+    <circle cx="422.42" cy="238.67" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(422.42, 238.67) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   OZZEL</text>
+    <circle cx="662.03" cy="289.06" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(662.03, 289.06) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   NEEDA</text>
+    <circle cx="695.16" cy="179.82" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(695.16, 179.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   JERJERROD</text>
+    <circle cx="743.15" cy="344.46" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(743.15, 344.46) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   CAPTAIN ANTILLES</text>
+    <circle cx="584.23" cy="204.16" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(584.23, 204.16) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   PK-4</text>
+    <circle cx="400.89" cy="173.13" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(400.89, 173.13) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   DOFINE</text>
+    <circle cx="767.88" cy="241.92" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(767.88, 241.92) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   TARPALS</text>
+    <circle cx="679.56" cy="227.82" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(679.56, 227.82) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   VALORUM</text>
+    <circle cx="628.91" cy="260.56" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(628.91, 260.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   SENATOR ASK AAK</text>
+    <circle cx="721.77" cy="277.54" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(721.77, 277.54) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   ORN FREE TAA</text>
+    <circle cx="703.03" cy="132.59" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(703.03, 132.59) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   PLO KOON</text>
+    <circle cx="694.02" cy="411.50" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(694.02, 411.50) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   FANG ZAR</text>
+    <circle cx="721.50" cy="216.56" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(721.50, 216.56) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   TION MEDON</text>
+    <circle cx="806.34" cy="388.84" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(806.34, 388.84) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   CAMIE</text>
+    <circle cx="810.13" cy="429.87" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(810.13, 429.87) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   DODONNA</text>
+    <circle cx="564.50" cy="556.51" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(564.50, 556.51) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   DERLIN</text>
+    <circle cx="717.27" cy="332.04" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(717.27, 332.04) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   BIB FORTUNA</text>
+    <circle cx="677.23" cy="387.23" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(677.23, 387.23) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   BOUSHH</text>
+    <circle cx="481.85" cy="635.77" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(481.85, 635.77) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   LIEUTENANT MITAKA</text>
+    <circle cx="612.54" cy="497.53" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(612.54, 497.53) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   ADMIRAL STATURA</text>
+    <circle cx="756.52" cy="539.15" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(756.52, 539.15) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   COLONEL DATOO</text>
+    <circle cx="826.21" cy="471.72" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(826.21, 471.72) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   NIV LEK</text>
+    <circle cx="789.55" cy="361.72" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(789.55, 361.72) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  4   YOLO ZIFF</text>
+    <circle cx="501.43" cy="267.33" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(501.43, 267.33) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  3   RABE</text>
+    <circle cx="722.92" cy="375.00" r="2.5" fill="rgb(0,60,0)" />
+    <text transform="translate(722.92, 375.00) rotate(0.00)" x="8" y="0" dominant-baseline="central" fill="rgba(17,24,39,0.75)" font-size="10">  3   GIDDEAN DANU</text>
+  </g>
+</svg>
