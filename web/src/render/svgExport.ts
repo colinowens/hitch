@@ -10,7 +10,15 @@ function escapeXml(str: string): string {
     .replace(/"/g, '&quot;');
 }
 
-export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): string {
+export interface SvgExportOptions {
+  includeInspector?: boolean;
+}
+
+export function buildSvgDocument(
+  state: AppState,
+  orderedNodes: HitchNode[],
+  options: SvgExportOptions = {},
+): string {
   const { width, height, layout, shape, graph, sortId } = state;
   const { nodes, edges, schema } = graph;
   const cx = width / 2;
@@ -147,6 +155,69 @@ export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): st
     );
   }
 
+  let inspectorSvg = '';
+  if (options.includeInspector && focusId !== null && nodes[focusId]) {
+    const focus = nodes[focusId];
+    const metaText = schema.formatNodeMeta ? schema.formatNodeMeta(focus) : '';
+    const inNames = focus.sourceIds.map((id) => nodes[id]?.label).filter(Boolean) as string[];
+    const outNames = focus.targetIds.map((id) => nodes[id]?.label).filter(Boolean) as string[];
+
+    const lines: Array<{ text: string; kind: 'title' | 'meta' | 'heading' | 'item' }> = [
+      { text: focus.label, kind: 'title' },
+    ];
+    if (metaText) lines.push({ text: metaText, kind: 'meta' });
+    lines.push({
+      text: `${schema.sourceRelationLabel.toUpperCase()} (${inNames.length})`,
+      kind: 'heading',
+    });
+    for (const name of inNames) lines.push({ text: name, kind: 'item' });
+    lines.push({
+      text: `${schema.targetRelationLabel.toUpperCase()} (${outNames.length})`,
+      kind: 'heading',
+    });
+    for (const name of outNames) lines.push({ text: name, kind: 'item' });
+
+    const cardW = 264;
+    const padX = 16;
+    let cursorY = 26;
+    const textEls: string[] = [];
+
+    for (const line of lines) {
+      if (line.kind === 'title') {
+        textEls.push(
+          `<text x="${padX}" y="${cursorY}" font-family="Garamond, Georgia, serif" font-size="18" font-weight="700" fill="#111827">${escapeXml(line.text)}</text>`,
+        );
+        cursorY += 18;
+      } else if (line.kind === 'meta') {
+        textEls.push(
+          `<text x="${padX}" y="${cursorY}" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="600" fill="${focus.highlight ? '#b91c1c' : '#6b7280'}">${escapeXml(line.text)}</text>`,
+        );
+        cursorY += 20;
+      } else if (line.kind === 'heading') {
+        cursorY += 6;
+        textEls.push(
+          `<text x="${padX}" y="${cursorY}" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#6b7280">${escapeXml(line.text)}</text>`,
+        );
+        cursorY += 16;
+      } else {
+        textEls.push(
+          `<text x="${padX + 8}" y="${cursorY}" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" fill="#111827" text-decoration="underline" text-decoration-color="#e5e7eb">• ${escapeXml(line.text)}</text>`,
+        );
+        cursorY += 16;
+      }
+    }
+
+    const cardH = cursorY + 10;
+    const cardX = width - cardW - 20;
+    const cardY = height - cardH - 20;
+
+    inspectorSvg = `
+  <g transform="translate(${cardX}, ${cardY})">
+    <rect width="${cardW}" height="${cardH}" rx="10" fill="rgba(255,255,255,0.96)" stroke="#e5e7eb" stroke-width="1" />
+    ${textEls.join('\n    ')}
+  </g>`;
+  }
+
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">
   <rect width="100%" height="100%" fill="#ffffff" />
@@ -156,7 +227,7 @@ export function buildSvgDocument(state: AppState, orderedNodes: HitchNode[]): st
   </g>
   <g font-family="Garamond, Georgia, serif">
     ${nodeElements.join('\n    ')}
-  </g>
+  </g>${inspectorSvg}
 </svg>
 `;
 }
