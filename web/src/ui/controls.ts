@@ -145,6 +145,25 @@ export function renderHighlightButtons(
   }
 }
 
+export function syncStaticControls(state: AppState, datasetId: BuiltinDatasetId): void {
+  const datasetSelect = document.getElementById('dataset-select') as HTMLSelectElement | null;
+  if (datasetSelect) datasetSelect.value = datasetId;
+
+  document.querySelectorAll<HTMLButtonElement>('button[data-layout]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.layout === state.layout);
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('button[data-shape]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.shape === state.shape);
+  });
+
+  const fullToggle = document.getElementById('full-dataset-toggle') as HTMLInputElement | null;
+  if (fullToggle) fullToggle.checked = state.fullDataset;
+
+  const searchInput = document.getElementById('search-input') as HTMLInputElement | null;
+  if (searchInput) searchInput.value = state.searchQuery;
+}
+
 export function bindControls(
   canvas: HTMLCanvasElement,
   state: AppState,

@@ -18,9 +18,10 @@ import {
   renderInspector,
   renderSortButtons,
   syncSortButtonsForLayout,
+  syncStaticControls,
   type BuiltinDatasetId,
 } from './ui/controls';
-import type { AppState, HitchGraph, HitchNode } from './types';
+import type { AppState, HighlightFilter, HitchGraph, HitchNode, LayoutMode, NodeShape } from './types';
 
 const canvas = document.getElementById('hitch-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d')!;
@@ -64,6 +65,68 @@ let dpr = window.devicePixelRatio || 1;
 let activeBuiltin: BuiltinDatasetId = 'composers';
 let customRawData: { name: string; text: string } | null = null;
 
+const VALID_DATASETS = new Set<BuiltinDatasetId>(['composers', 'star-wars', 'mbta', 'cat-breeds']);
+const VALID_LAYOUTS = new Set<LayoutMode>(['radial', 'horizon', 'grid', 'plot', 'force', 'geo']);
+const VALID_SHAPES = new Set<NodeShape>(['circle', 'rectangle', 'svg']);
+const VALID_FILTERS = new Set<HighlightFilter>(['both', 'highlighted', 'others']);
+
+interface InitialUrlOverrides {
+  sortId?: string;
+  highlightFilter?: HighlightFilter;
+  nodeQuery?: string;
+}
+
+let pendingUrlOverrides: InitialUrlOverrides | null = null;
+
+function parseUrlParams(): void {
+  const params = new URLSearchParams(window.location.search);
+  const data = params.get('data') as BuiltinDatasetId | null;
+  if (data && VALID_DATASETS.has(data)) activeBuiltin = data;
+
+  const layout = params.get('layout') as LayoutMode | null;
+  if (layout && VALID_LAYOUTS.has(layout)) state.layout = layout;
+
+  const shape = params.get('shape') as NodeShape | null;
+  if (shape && VALID_SHAPES.has(shape)) state.shape = shape;
+
+  const full = params.get('full');
+  if (full === '0' || full === 'false') state.fullDataset = false;
+  else if (full === '1' || full === 'true') state.fullDataset = true;
+
+  const q = params.get('q');
+  if (q) state.searchQuery = q;
+
+  const sortId = params.get('sort') ?? undefined;
+  const show = params.get('show') as HighlightFilter | null;
+  const highlightFilter = show && VALID_FILTERS.has(show) ? show : undefined;
+  const nodeQuery = params.get('node') ?? undefined;
+
+  if (sortId || highlightFilter || nodeQuery) {
+    pendingUrlOverrides = { sortId, highlightFilter, nodeQuery };
+  }
+}
+
+function syncUrlFromState(): void {
+  const params = new URLSearchParams();
+  if (!customRawData && activeBuiltin !== 'composers') params.set('data', activeBuiltin);
+  if (state.layout !== 'radial') params.set('layout', state.layout);
+  if (state.sortId && state.sortId !== state.graph.schema.defaultSortId) {
+    params.set('sort', state.sortId);
+  }
+  if (state.highlightFilter !== 'both') params.set('show', state.highlightFilter);
+  if (state.shape !== 'circle') params.set('shape', state.shape);
+  if (!state.fullDataset) params.set('full', '0');
+  if (state.searchQuery.trim()) params.set('q', state.searchQuery.trim());
+  if (state.selectedId !== null) {
+    const selectedNode = state.graph.nodes[state.selectedId];
+    if (selectedNode) params.set('node', selectedNode.key || selectedNode.label);
+  }
+
+  const qs = params.toString();
+  const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`;
+  window.history.replaceState(null, '', nextUrl);
+}
+
 function updateStats(): void {
   const { nodes, edges, schema } = state.graph;
   const modeNote = state.fullDataset ? 'full dataset' : 'first 150 rows';
@@ -80,12 +143,25 @@ function getActiveSortDescriptor() {
 }
 
 function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
+  const overrides = pendingUrlOverrides;
+  pendingUrlOverrides = null;
+
   state.graph = graph;
-  state.sortId = graph.schema.defaultSortId;
-  state.highlightFilter = 'both';
+  const validSort = overrides?.sortId && graph.schema.sortKeys.some((s) => s.id === overrides.sortId);
+  state.sortId = validSort ? overrides!.sortId! : graph.schema.defaultSortId;
+  state.highlightFilter =
+    overrides?.highlightFilter && graph.schema.highlightLabel ? overrides.highlightFilter : 'both';
   state.hoveredId = null;
   state.selectedId = null;
   state.viewport = { offsetX: 0, offsetY: 0, scale: 1 };
+
+  if (overrides?.nodeQuery) {
+    const nq = overrides.nodeQuery.trim().toLowerCase();
+    const match = graph.nodes.find(
+      (n) => n.key.toLowerCase() === nq || n.label.toLowerCase() === nq,
+    );
+    if (match) state.selectedId = match.id;
+  }
 
   const hasGeo = hasGeoCoordinates(
     graph.nodes,
@@ -106,11 +182,13 @@ function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
   renderSortButtons(graph.schema.sortKeys, state.sortId, (sortId) => {
     state.sortId = sortId;
     recomputeLayout();
+    syncUrlFromState();
   });
   syncSortButtonsForLayout(state.layout, graph.schema, state.sortId);
 
   renderHighlightButtons(graph.schema, state.highlightFilter, (filter) => {
     state.highlightFilter = filter;
+    syncUrlFromState();
     scheduleFrame();
   });
 
@@ -130,6 +208,7 @@ function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
 
   updateStats();
   renderInspector(inspectorEl, state, selectNode);
+  syncUrlFromState();
   scheduleFrame();
 }
 
@@ -227,6 +306,7 @@ function scheduleFrame(): void {
 function selectNode(id: number | null): void {
   state.selectedId = id;
   renderInspector(inspectorEl, state, selectNode);
+  syncUrlFromState();
   scheduleFrame();
 }
 
@@ -244,13 +324,16 @@ bindControls(canvas, state, {
     }
     syncSortButtonsForLayout(layout, state.graph.schema, state.sortId);
     recomputeLayout();
+    syncUrlFromState();
   },
   onSortChange: (sortId) => {
     state.sortId = sortId;
     recomputeLayout();
+    syncUrlFromState();
   },
   onShapeChange: (shape) => {
     state.shape = shape;
+    syncUrlFromState();
     scheduleFrame();
   },
   onDatasetToggle: (fullDataset) => {
@@ -279,6 +362,7 @@ bindControls(canvas, state, {
     } else if (matches.length === 1) {
       selectNode(matches[0].id);
     } else {
+      syncUrlFromState();
       scheduleFrame();
     }
   },
@@ -303,6 +387,8 @@ bindControls(canvas, state, {
   },
 });
 
+parseUrlParams();
+syncStaticControls(state, activeBuiltin);
 window.addEventListener('resize', resizeCanvas);
 resizeCanvas();
 loadActiveDataset(true);
