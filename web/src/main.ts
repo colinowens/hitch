@@ -412,6 +412,16 @@ window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener('change', (
   scheduleFrame();
 });
 
+const controlsToggle = document.getElementById('controls-toggle') as HTMLButtonElement | null;
+const controlsPanel = document.getElementById('controls-panel') as HTMLElement | null;
+if (controlsToggle && controlsPanel) {
+  controlsToggle.addEventListener('click', () => {
+    const isOpen = controlsPanel.classList.toggle('open');
+    controlsToggle.setAttribute('aria-expanded', String(isOpen));
+    resizeCanvas();
+  });
+}
+
 parseUrlParams();
 syncStaticControls(state, activeBuiltin);
 window.addEventListener('resize', resizeCanvas);

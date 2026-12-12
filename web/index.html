@@ -13,13 +13,35 @@
   </head>
   <body>
     <div id="app">
-      <header class="toolbar">
-        <div class="brand">
-          <h1>Hitch</h1>
-          <span class="subtitle" id="stats-label">Loading…</span>
+      <header class="toolbar" id="toolbar">
+        <div class="toolbar-head">
+          <div class="brand">
+            <h1>Hitch</h1>
+            <a
+              class="github-link"
+              href="https://github.com/colinowens/hitch"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="View Hitch on GitHub"
+            >GitHub &#8599;</a>
+            <span class="subtitle" id="stats-label">Loading…</span>
+          </div>
+          <button
+            id="controls-toggle"
+            class="controls-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="controls-panel"
+            aria-label="Toggle controls"
+          >
+            <span class="hamburger-icon" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+            <span class="toggle-text">Controls</span>
+          </button>
         </div>
 
-        <div class="controls">
+        <div id="controls-panel" class="controls">
           <div class="control-group" role="group" aria-label="Dataset">
             <span class="group-label">Data</span>
             <select id="dataset-select" aria-label="Select dataset">
