@@ -4,8 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hitch — Relational Graph Architecture</title>
-    <script type="module" crossorigin src="./assets/index-DcTE8PBJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CFnuv4kt.css">
+    <script>
+      (function () {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DwPo3x9s.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-fbUR0bzb.css">
   </head>
   <body>
     <div id="app">
@@ -74,6 +80,7 @@
             <button id="export-svg-btn" class="primary" title="Download current view as SVG">
               Export SVG
             </button>
+            <button id="theme-btn" title="Toggle light or dark mode">Theme</button>
           </div>
         </div>
       </header>

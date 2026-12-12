@@ -36,9 +36,17 @@ export function getSearchMatches(state: AppState): Set<number> | null {
   return matches;
 }
 
+function isDarkMode(): boolean {
+  const attr = document.documentElement.getAttribute('data-theme');
+  if (attr === 'dark') return true;
+  if (attr === 'light') return false;
+  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+}
+
 function drawPlotAxes(
   ctx: CanvasRenderingContext2D,
   state: AppState,
+  dark: boolean,
 ): void {
   const { width, height, graph, sortId } = state;
   const marginX = 96;
@@ -47,7 +55,7 @@ function drawPlotAxes(
   const bounds = computePlotBounds(graph.nodes, graph.schema, activeSort);
 
   ctx.save();
-  ctx.strokeStyle = 'rgba(0, 0, 0, 0.14)';
+  ctx.strokeStyle = dark ? 'rgba(255, 255, 255, 0.18)' : 'rgba(0, 0, 0, 0.14)';
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(marginX, marginY);
@@ -55,7 +63,7 @@ function drawPlotAxes(
   ctx.lineTo(width - marginX, height - marginY);
   ctx.stroke();
 
-  ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';
+  ctx.fillStyle = dark ? 'rgba(255, 255, 255, 0.55)' : 'rgba(0, 0, 0, 0.45)';
   ctx.font = '11px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
   ctx.textAlign = 'left';
   ctx.fillText(
@@ -80,16 +88,17 @@ export function renderCanvas(
   const { width, height, viewport, layout, shape, graph } = state;
   const { nodes, edges, schema } = graph;
 
+  const dark = isDarkMode();
   ctx.save();
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  ctx.fillStyle = '#ffffff';
+  ctx.fillStyle = dark ? '#000000' : '#ffffff';
   ctx.fillRect(0, 0, width, height);
 
   ctx.translate(viewport.offsetX, viewport.offsetY);
   ctx.scale(viewport.scale, viewport.scale);
 
   if (layout === 'plot') {
-    drawPlotAxes(ctx, state);
+    drawPlotAxes(ctx, state, dark);
   }
 
   const highlighted = getHighlightedSet(state);
@@ -116,17 +125,19 @@ export function renderCanvas(
       (edge.sourceId === focusId || edge.targetId === focusId);
 
     if (isGeoFilteredEdge) {
-      ctx.strokeStyle = 'rgba(156, 163, 175, 0.38)';
+      ctx.strokeStyle = dark ? 'rgba(156, 163, 175, 0.28)' : 'rgba(156, 163, 175, 0.38)';
       ctx.globalAlpha = 1;
       ctx.lineWidth = 1.0 / viewport.scale;
     } else if (focusId !== null && !isFocusedEdge) {
-      ctx.strokeStyle = edge.color ?? 'rgba(220, 38, 38, 0.04)';
+      ctx.strokeStyle = edge.color ?? (dark ? 'rgba(255, 59, 48, 0.08)' : 'rgba(220, 38, 38, 0.04)');
       ctx.globalAlpha = edge.color ? 0.14 : 1;
       ctx.lineWidth = 0.4 / viewport.scale;
     } else if (isFocusedEdge) {
       ctx.strokeStyle =
         edge.color ??
-        (edge.targetId === focusId ? 'rgba(220, 38, 38, 0.72)' : 'rgba(15, 118, 110, 0.72)');
+        (edge.targetId === focusId
+          ? dark ? 'rgba(255, 59, 48, 0.85)' : 'rgba(220, 38, 38, 0.72)'
+          : dark ? 'rgba(45, 212, 191, 0.85)' : 'rgba(15, 118, 110, 0.72)');
       ctx.globalAlpha = edge.color ? 0.95 : 1;
       ctx.lineWidth = (edge.color ? 2.2 : 1.35) / viewport.scale;
     } else if (edge.color) {
@@ -135,8 +146,8 @@ export function renderCanvas(
       ctx.lineWidth = 1.4 / viewport.scale;
     } else {
       ctx.globalAlpha = 1;
-      const baseAlpha = nodes.length > 200 ? 0.12 : 0.22;
-      ctx.strokeStyle = `rgba(220, 38, 38, ${baseAlpha})`;
+      const baseAlpha = nodes.length > 200 ? (dark ? 0.2 : 0.12) : (dark ? 0.3 : 0.22);
+      ctx.strokeStyle = dark ? `rgba(255, 59, 48, ${baseAlpha})` : `rgba(220, 38, 38, ${baseAlpha})`;
       ctx.lineWidth = 0.55 / viewport.scale;
     }
 
@@ -188,12 +199,12 @@ export function renderCanvas(
     const nodeSize = (isFocused ? 6.8 : isNeighbor || isSearchHit ? 4.8 : 3.4) * dotScale;
     ctx.globalAlpha = isDimmed && node.color ? 0.18 : 1;
     ctx.fillStyle = isFocused
-      ? '#b91c1c'
+      ? (dark ? '#ff3b30' : '#b91c1c')
       : node.color
         ? node.color
         : isDimmed
-          ? 'rgba(0, 60, 0, 0.16)'
-          : 'rgb(0, 60, 0)';
+          ? (dark ? 'rgba(134, 239, 172, 0.22)' : 'rgba(0, 60, 0, 0.16)')
+          : (dark ? 'rgb(134, 239, 172)' : 'rgb(0, 60, 0)');
 
     if (shape === 'circle') {
       ctx.beginPath();
@@ -236,8 +247,8 @@ export function renderCanvas(
     const offsetX = layout === 'radial' ? (node.highlight ? 18 : 10) : 8;
     const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.72;
     ctx.fillStyle = node.highlight
-      ? `rgba(220, 38, 38, ${alpha})`
-      : `rgba(17, 24, 39, ${alpha})`;
+      ? (dark ? `rgba(255, 80, 70, ${alpha})` : `rgba(220, 38, 38, ${alpha})`)
+      : (dark ? `rgba(243, 244, 246, ${alpha})` : `rgba(17, 24, 39, ${alpha})`);
 
     const text =
       layout === 'grid'
@@ -272,8 +283,8 @@ export function renderCanvas(
 
       const alpha = isDimmed ? 0.15 : isFocused || isSearchHit ? 1 : 0.85;
       ctx.fillStyle = p.node.highlight
-        ? `rgba(17, 24, 39, ${alpha})`
-        : `rgba(55, 65, 81, ${alpha})`;
+        ? (dark ? `rgba(255, 255, 255, ${alpha})` : `rgba(17, 24, 39, ${alpha})`)
+        : (dark ? `rgba(156, 163, 175, ${alpha})` : `rgba(55, 65, 81, ${alpha})`);
       ctx.textAlign = p.align;
       ctx.fillText(p.text, p.lx, p.ly);
     }

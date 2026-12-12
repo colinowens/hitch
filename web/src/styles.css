@@ -6,8 +6,39 @@
   --muted: #6b7280;
   --accent: #b91c1c;
   --accent-soft: #fef2f2;
+  --btn-bg: #ffffff;
+  --btn-hover: #f3f4f6;
+  --inspector-bg: rgba(255, 255, 255, 0.96);
   --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
   --serif: 'AGaramondPro-Bold', 'EB Garamond', 'Cormorant Garamond', Garamond, Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000;
+    --surface: #0a0a0a;
+    --border: rgba(255, 255, 255, 0.16);
+    --text: #f3f4f6;
+    --muted: #9ca3af;
+    --accent: #ff3b30;
+    --accent-soft: rgba(255, 59, 48, 0.14);
+    --btn-bg: #141414;
+    --btn-hover: #1f1f1f;
+    --inspector-bg: rgba(15, 15, 15, 0.94);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --border: rgba(255, 255, 255, 0.16);
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #ff3b30;
+  --accent-soft: rgba(255, 59, 48, 0.14);
+  --btn-bg: #141414;
+  --btn-hover: #1f1f1f;
+  --inspector-bg: rgba(15, 15, 15, 0.94);
 }
 
 * {
@@ -85,10 +116,11 @@ body,
   margin-right: 4px;
 }
 
-button {
+button,
+select {
   appearance: none;
   border: 1px solid var(--border);
-  background: #ffffff;
+  background: var(--btn-bg);
   color: var(--text);
   font-family: var(--sans);
   font-size: 12px;
@@ -99,13 +131,14 @@ button {
   transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 
-button:hover {
-  background: #f3f4f6;
+button:hover,
+select:hover {
+  background: var(--btn-hover);
 }
 
 button.active {
   background: var(--text);
-  color: #ffffff;
+  color: var(--bg);
   border-color: var(--text);
 }
 
@@ -141,7 +174,7 @@ button:disabled {
   padding: 5px 10px;
   font-size: 12px;
   width: 170px;
-  background: #ffffff;
+  background: var(--btn-bg);
   color: var(--text);
 }
 
@@ -176,7 +209,7 @@ button:disabled {
   width: 280px;
   max-height: 55vh;
   overflow-y: auto;
-  background: rgba(255, 255, 255, 0.96);
+  background: var(--inspector-bg);
   backdrop-filter: blur(8px);
   border: 1px solid var(--border);
   border-radius: 10px;

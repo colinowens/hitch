@@ -387,6 +387,31 @@ bindControls(canvas, state, {
   },
 });
 
+const themeBtn = document.getElementById('theme-btn') as HTMLButtonElement | null;
+function isDarkTheme(): boolean {
+  const attr = document.documentElement.getAttribute('data-theme');
+  if (attr === 'dark') return true;
+  if (attr === 'light') return false;
+  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+}
+function syncThemeBtn(): void {
+  if (themeBtn) themeBtn.textContent = isDarkTheme() ? 'Light' : 'Dark';
+}
+if (themeBtn) {
+  syncThemeBtn();
+  themeBtn.addEventListener('click', () => {
+    const next = isDarkTheme() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    syncThemeBtn();
+    scheduleFrame();
+  });
+}
+window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener('change', () => {
+  syncThemeBtn();
+  scheduleFrame();
+});
+
 parseUrlParams();
 syncStaticControls(state, activeBuiltin);
 window.addEventListener('resize', resizeCanvas);
