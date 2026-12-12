@@ -75,8 +75,8 @@ export function computeGeoLabelPlacements(
     const dx = node.x - cx;
     const dy = node.y - cy;
     const dist = Math.hypot(dx, dy) || 1;
-    const offsetDist = fontSize * 0.9;
-    const idealX = node.x + (dx / dist) * (offsetDist + w * 0.42);
+    const offsetDist = fontSize * 1.15;
+    const idealX = node.x + (dx / dist) * (offsetDist + w * 0.45);
     const idealY = node.y + (dy / dist) * offsetDist;
     return {
       node,
@@ -93,8 +93,8 @@ export function computeGeoLabelPlacements(
   // Deterministic iterative AABB overlap resolution
   const iterations = 70;
   for (let iter = 0; iter < iterations; iter++) {
-    // 1. Gentle spring pull toward ideal stop-adjacent offset (skip on final 10 passes so overlaps stay resolved)
-    if (iter < iterations - 10) {
+    // 1. Gentle spring pull toward ideal stop-adjacent offset (skip on final 12 passes so overlaps stay resolved)
+    if (iter < iterations - 12) {
       for (const box of boxes) {
         box.x += (box.idealX - box.x) * 0.08;
         box.y += (box.idealY - box.y) * 0.08;
@@ -102,7 +102,7 @@ export function computeGeoLabelPlacements(
     }
 
     // 2. Keep labels from sitting directly on top of any stop dot
-    const stopPad = fontSize * 0.55;
+    const stopPad = fontSize * 0.95;
     for (const box of boxes) {
       for (const stop of allNodes) {
         const dx = box.x - stop.x;
@@ -113,9 +113,9 @@ export function computeGeoLabelPlacements(
           const overlapX = halfW - Math.abs(dx);
           const overlapY = halfH - Math.abs(dy);
           if (overlapX < overlapY) {
-            box.x += overlapX * 0.45 * (dx >= 0 ? 1 : -1);
+            box.x += overlapX * 0.65 * (dx >= 0 ? 1 : -1);
           } else {
-            box.y += overlapY * 0.45 * (dy >= 0 ? 1 : -1);
+            box.y += overlapY * 0.65 * (dy >= 0 ? 1 : -1);
           }
         }
       }
@@ -165,4 +165,61 @@ export function computeGeoLabelPlacements(
       lineY,
     };
   });
+}
+
+function hasLabelOverlap(
+  placements: GeoLabelPlacement[],
+  fontSize: number,
+): boolean {
+  const charW = fontSize * 0.54;
+  const halfH = fontSize * 0.62;
+  for (let i = 0; i < placements.length; i++) {
+    const a = placements[i];
+    const aW = Math.max(fontSize * 2, a.text.length * charW);
+    const aL = a.align === 'left' ? a.lx : a.lx - aW;
+    const aR = a.align === 'left' ? a.lx + aW : a.lx;
+
+    for (let j = i + 1; j < placements.length; j++) {
+      const b = placements[j];
+      const bW = Math.max(fontSize * 2, b.text.length * charW);
+      const bL = b.align === 'left' ? b.lx : b.lx - bW;
+      const bR = b.align === 'left' ? b.lx + bW : b.lx;
+
+      const overlapX = Math.min(aR, bR) - Math.max(aL, bL);
+      const overlapY = Math.min(a.ly + halfH, b.ly + halfH) - Math.max(a.ly - halfH, b.ly - halfH);
+      if (overlapX > 0.5 && overlapY > 0.5) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+/**
+ * Progressively steps font size down from maxFontSize to minFontSize until
+ * placed geo labels fit without overlapping (or reaches the legibility floor).
+ */
+export function fitGeoLabelPlacements(
+  labeledNodes: HitchNode[],
+  allNodes: HitchNode[],
+  getText: (node: HitchNode) => string,
+  maxFontSize: number,
+  minFontSize: number,
+): { fontSize: number; placements: GeoLabelPlacement[] } {
+  const steps = 4;
+  let lastPlacements: GeoLabelPlacement[] = [];
+  let lastSize = maxFontSize;
+
+  for (let s = 0; s <= steps; s++) {
+    const t = steps > 0 ? s / steps : 1;
+    const candidate = maxFontSize - (maxFontSize - minFontSize) * t;
+    const placements = computeGeoLabelPlacements(labeledNodes, allNodes, getText, candidate);
+    lastPlacements = placements;
+    lastSize = candidate;
+    if (!hasLabelOverlap(placements, candidate)) {
+      return { fontSize: candidate, placements };
+    }
+  }
+
+  return { fontSize: lastSize, placements: lastPlacements };
 }

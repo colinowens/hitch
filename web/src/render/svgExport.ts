@@ -1,6 +1,6 @@
-import { computeGeoLabelPlacements } from '../layout/geoLabels';
+import { fitGeoLabelPlacements } from '../layout/geoLabels';
 import { computePlotBounds } from '../layout/layouts';
-import { getHighlightedSet, getSearchMatches } from './canvas';
+import { getHighlightedSet, getSearchMatches, isNodeVisible } from './canvas';
 import type { AppState, HitchNode } from '../types';
 
 function escapeXml(str: string): string {
@@ -47,14 +47,26 @@ export function buildSvgDocument(
     const src = nodes[edge.sourceId];
     const dst = nodes[edge.targetId];
     if (!src || !dst) continue;
+    const srcVisible = isNodeVisible(src, state.highlightFilter);
+    const dstVisible = isNodeVisible(dst, state.highlightFilter);
+    const isGeoFilteredEdge = layout === 'geo' && (!srcVisible || !dstVisible);
+    if (!isGeoFilteredEdge && (!srcVisible || !dstVisible)) {
+      continue;
+    }
 
     const isFocusedEdge =
-      focusId !== null && (edge.sourceId === focusId || edge.targetId === focusId);
+      !isGeoFilteredEdge &&
+      focusId !== null &&
+      (edge.sourceId === focusId || edge.targetId === focusId);
 
     let stroke = edge.color ?? `rgba(220,38,38,${nodes.length > 200 ? 0.14 : 0.22})`;
     let strokeWidth = edge.color ? '1.4' : '0.6';
     let strokeOpacity = edge.color ? '0.78' : '1';
-    if (focusId !== null && !isFocusedEdge) {
+    if (isGeoFilteredEdge) {
+      stroke = '#9ca3af';
+      strokeWidth = '1.0';
+      strokeOpacity = '0.38';
+    } else if (focusId !== null && !isFocusedEdge) {
       stroke = edge.color ?? 'rgba(220,38,38,0.045)';
       strokeWidth = '0.45';
       strokeOpacity = edge.color ? '0.14' : '1';
@@ -97,6 +109,7 @@ export function buildSvgDocument(
   const geoLabeledNodes: HitchNode[] = [];
 
   for (const node of orderedNodes) {
+    if (!isNodeVisible(node, state.highlightFilter)) continue;
     const isFocused = node.id === focusId;
     const isNeighbor = highlighted?.has(node.id) ?? false;
     const isSearchHit = searchMatches?.has(node.id) ?? false;
@@ -106,7 +119,7 @@ export function buildSvgDocument(
     const x = node.x.toFixed(2);
     const y = node.y.toFixed(2);
     const deg = ((node.angle * 180) / Math.PI).toFixed(2);
-    const nodeSize = isFocused ? 9 : isNeighbor || isSearchHit ? 6.5 : 4.8;
+    const nodeSize = isFocused ? 6.8 : isNeighbor || isSearchHit ? 4.8 : 3.4;
 
     const glyphOpacity = isDimmed && node.color ? '0.18' : '1';
     const glyphFill = isFocused
@@ -128,8 +141,8 @@ export function buildSvgDocument(
       );
     } else {
       const scale = isFocused ? 1.5 : isNeighbor || isSearchHit ? 1.2 : 1;
-      const w = 3.2 * scale;
-      const h = 6.2 * scale;
+      const w = 2.4 * scale;
+      const h = 4.8 * scale;
       const svgFill = isDimmed ? 'rgba(195,16,130,0.2)' : '#c31082';
       nodeElements.push(
         `<g transform="translate(${x}, ${y})"><rect x="${(-w * 1.15).toFixed(2)}" y="${(-h * 0.6).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" fill="${svgFill}" /><rect x="${(w * 0.15).toFixed(2)}" y="${(-h * 0.35).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" fill="${svgFill}" /></g>`,
@@ -140,8 +153,8 @@ export function buildSvgDocument(
       layout === 'radial' ||
       layout === 'horizon' ||
       layout === 'grid' ||
+      layout === 'geo' ||
       (layout === 'force' && (nodes.length <= 160 || node.highlight)) ||
-      (layout === 'geo' && node.highlight) ||
       isFocused ||
       isNeighbor ||
       isSearchHit;
@@ -172,12 +185,13 @@ export function buildSvgDocument(
   }
 
   if (layout === 'geo' && geoLabeledNodes.length > 0) {
-    const geoFontSize = 7.5;
-    const placements = computeGeoLabelPlacements(
+    const visibleNodes = nodes.filter((n) => isNodeVisible(n, state.highlightFilter));
+    const { fontSize: geoFontSize, placements } = fitGeoLabelPlacements(
       geoLabeledNodes,
-      nodes,
+      visibleNodes,
       (n) => (schema.formatNodeLabel ? schema.formatNodeLabel(n) : n.label),
-      geoFontSize,
+      9,
+      6.5,
     );
     for (const p of placements) {
       const isFocused = p.node.id === focusId;

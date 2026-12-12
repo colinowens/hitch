@@ -119,6 +119,12 @@ button.primary:hover {
   background: #991b1b;
 }
 
+button:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
 .toggle {
   display: inline-flex;
   align-items: center;

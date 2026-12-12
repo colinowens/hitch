@@ -129,6 +129,8 @@ export const STAR_WARS_SCHEMA: DatasetSchema = {
     xLabel: 'Scenes Appeared In',
     yLabel: 'Total Connections',
   },
+  highlightLabel: '50+ scenes',
+  otherLabel: '< 50 scenes',
   formatNodeLabel: (node: HitchNode) => {
     const scenes = node.attributes.scenes;
     const prefix = typeof scenes === 'number' ? String(scenes).padStart(3, ' ') : '  0';

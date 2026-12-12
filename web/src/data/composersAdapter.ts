@@ -66,6 +66,8 @@ export const COMPOSERS_SCHEMA: DatasetSchema = {
     xLabel: 'Birth Year',
     yLabel: 'Total Connections',
   },
+  highlightLabel: 'Living',
+  otherLabel: 'Historical',
   formatNodeLabel: (node: HitchNode) => {
     const birth = node.attributes.birthYear;
     const prefix = typeof birth === 'number' && birth > 0 ? String(birth) : '????';

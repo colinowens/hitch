@@ -273,6 +273,8 @@ export const MBTA_SCHEMA: DatasetSchema = {
     latKey: 'lat',
     lonKey: 'lon',
   },
+  highlightLabel: 'Transfers',
+  otherLabel: 'Single-line',
   formatNodeLabel: (node: HitchNode) => node.label,
   formatNodeMeta: (node: HitchNode) => {
     const line = node.attributes.lines ?? node.attributes.line ?? 'MBTA';

@@ -1,6 +1,7 @@
 import './styles.css';
 import composersRaw from '../../data/composers.txt?raw';
 import starWarsData from './data/starwars.json';
+import { loadCatBreedsGraph } from './data/catBreedsAdapter';
 import { loadComposersGraph } from './data/composersAdapter';
 import { parseDelimitedRelations } from './data/edgeListParser';
 import { loadMbtaGraph } from './data/mbtaAdapter';
@@ -13,8 +14,10 @@ import { renderCanvas } from './render/canvas';
 import { buildSvgDocument, downloadSvg } from './render/svgExport';
 import {
   bindControls,
+  renderHighlightButtons,
   renderInspector,
   renderSortButtons,
+  syncSortButtonsForLayout,
   type BuiltinDatasetId,
 } from './ui/controls';
 import type { AppState, HitchGraph, HitchNode } from './types';
@@ -44,6 +47,7 @@ const state: AppState = {
   graph: emptyGraph,
   layout: 'radial',
   sortId: 'id',
+  highlightFilter: 'both',
   shape: 'circle',
   fullDataset: true,
   searchQuery: '',
@@ -78,8 +82,10 @@ function getActiveSortDescriptor() {
 function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
   state.graph = graph;
   state.sortId = graph.schema.defaultSortId;
+  state.highlightFilter = 'both';
   state.hoveredId = null;
   state.selectedId = null;
+  state.viewport = { offsetX: 0, offsetY: 0, scale: 1 };
 
   const hasGeo = hasGeoCoordinates(
     graph.nodes,
@@ -100,6 +106,12 @@ function applyGraph(graph: HitchGraph, snapImmediately: boolean): void {
   renderSortButtons(graph.schema.sortKeys, state.sortId, (sortId) => {
     state.sortId = sortId;
     recomputeLayout();
+  });
+  syncSortButtonsForLayout(state.layout, graph.schema, state.sortId);
+
+  renderHighlightButtons(graph.schema, state.highlightFilter, (filter) => {
+    state.highlightFilter = filter;
+    scheduleFrame();
   });
 
   const descriptor = getActiveSortDescriptor();
@@ -129,7 +141,9 @@ function loadActiveDataset(snapImmediately: boolean): void {
       ? loadStarWarsGraph(starWarsData as StarWarsJson, limit)
       : activeBuiltin === 'mbta'
         ? loadMbtaGraph(limit)
-        : loadComposersGraph(composersRaw, limit);
+        : activeBuiltin === 'cat-breeds'
+          ? loadCatBreedsGraph(limit)
+          : loadComposersGraph(composersRaw, limit);
   applyGraph(graph, snapImmediately);
 }
 
@@ -224,6 +238,11 @@ bindControls(canvas, state, {
   },
   onLayoutChange: (layout) => {
     state.layout = layout;
+    state.viewport = { offsetX: 0, offsetY: 0, scale: 1 };
+    if (layout === 'geo') {
+      state.sortId = state.graph.schema.defaultSortId;
+    }
+    syncSortButtonsForLayout(layout, state.graph.schema, state.sortId);
     recomputeLayout();
   },
   onSortChange: (sortId) => {

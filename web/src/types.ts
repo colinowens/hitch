@@ -1,5 +1,7 @@
 export type LayoutMode = 'radial' | 'horizon' | 'grid' | 'plot' | 'force' | 'geo';
 
+export type HighlightFilter = 'both' | 'highlighted' | 'others';
+
 export type NodeShape = 'circle' | 'rectangle' | 'svg';
 
 export type LabelAlign = 'LEFT' | 'RIGHT' | 'CENTER' | 'RADIAL';
@@ -40,6 +42,8 @@ export interface DatasetSchema {
     latKey: string;
     lonKey: string;
   };
+  highlightLabel?: string;
+  otherLabel?: string;
   formatNodeLabel?: (node: HitchNode) => string;
   formatNodeMeta?: (node: HitchNode) => string;
 }
@@ -92,6 +96,7 @@ export interface AppState {
   graph: HitchGraph;
   layout: LayoutMode;
   sortId: string;
+  highlightFilter: HighlightFilter;
   shape: NodeShape;
   fullDataset: boolean;
   searchQuery: string;

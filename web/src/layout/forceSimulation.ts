@@ -11,38 +11,30 @@ export interface ForceConfig {
 }
 
 const DEFAULT_CONFIG: ForceConfig = {
-  repulsion: 5200,
-  springStrength: 0.026,
-  restLength: 135,
-  gravity: 0.005,
-  damping: 0.88, // underdamped for a subtle physics bounce
-  bounce: 0.65,
-  labelRepulsion: 0.34,
+  repulsion: 3800,
+  springStrength: 0.014,
+  restLength: 145,
+  gravity: 0.0052,
+  damping: 0.74, // higher viscous damping for smooth settling with minimal spring bounce
+  bounce: 0.25,
+  labelRepulsion: 0.55,
 };
 
 /**
- * Gives nodes an initial outward/sorted impulse when entering or re-sorting Force mode
- * so the spring-damper simulation visibly bounces into equilibrium.
+ * Resets velocity when entering Force mode from pre-distributed positions
+ * so physics refines visibility smoothly without an initial spring explosion.
  */
 export function kickForceSimulation(
   orderedNodes: HitchNode[],
-  width: number,
-  height: number,
+  _width: number,
+  _height: number,
 ): void {
-  const count = orderedNodes.length;
-  if (count === 0) return;
-
-  const cx = width / 2;
-  const cy = height / 2;
-  const step = (Math.PI * 2) / count;
-
-  orderedNodes.forEach((node, i) => {
-    const angle = step * i;
-    node.vx += Math.cos(angle) * 4.5 + (cx - node.x) * 0.02;
-    node.vy += Math.sin(angle) * 4.5 + (cy - node.y) * 0.02;
+  for (const node of orderedNodes) {
+    node.vx = 0;
+    node.vy = 0;
     node.targetAngle = 0;
     node.labelAlign = 'LEFT';
-  });
+  }
 }
 
 /**
@@ -66,13 +58,16 @@ export function stepForceSimulation(
   const repulsionScale = n > 200 ? 0.55 : 1;
   const repulsion = config.repulsion * repulsionScale;
 
-  // Precompute approximate label bounding boxes for each node:
+  // Precompute approximate label bounding boxes for visible Force labels:
   // glyph sits at (x, y); label starts at x + 8 and extends right.
+  // Apply 1.25 leading top & bottom distance around each visible label.
+  const fontSize = n > 200 ? 7.5 : 10;
   const charW = n > 200 ? 4.5 : 5.8;
-  const halfH = n > 200 ? 8 : 10.5;
+  const halfH = fontSize * 1.25;
   const leftPad = 10;
   const rightPad = 14;
 
+  const hasLabelBox = new Uint8Array(n);
   const boxLeft = new Float64Array(n);
   const boxRight = new Float64Array(n);
   const boxTop = new Float64Array(n);
@@ -80,12 +75,21 @@ export function stepForceSimulation(
 
   for (let i = 0; i < n; i++) {
     const node = nodes[i];
-    const text = formatLabel ? formatLabel(node) : node.label;
-    const labelW = Math.min(200, text.length * charW);
-    boxLeft[i] = node.x - leftPad;
-    boxRight[i] = node.x + 8 + labelW + rightPad;
-    boxTop[i] = node.y - halfH;
-    boxBottom[i] = node.y + halfH;
+    const showLabel = n <= 160 || node.highlight;
+    hasLabelBox[i] = showLabel ? 1 : 0;
+    if (showLabel) {
+      const text = formatLabel ? formatLabel(node) : node.label;
+      const labelW = Math.min(200, text.length * charW);
+      boxLeft[i] = node.x - leftPad;
+      boxRight[i] = node.x + 8 + labelW + rightPad;
+      boxTop[i] = node.y - halfH;
+      boxBottom[i] = node.y + halfH;
+    } else {
+      boxLeft[i] = node.x - 4;
+      boxRight[i] = node.x + 4;
+      boxTop[i] = node.y - 4;
+      boxBottom[i] = node.y + 4;
+    }
   }
 
   // 1. Pairwise node-center + label-box repulsion
@@ -123,7 +127,8 @@ export function stepForceSimulation(
         b.vy -= fy;
       }
 
-      // Label bounding-box overlap repulsion
+      // Label bounding-box overlap repulsion (label-vs-label and label-vs-dot)
+      if (!hasLabelBox[i] && !hasLabelBox[j]) continue;
       const bL = boxLeft[j];
       const bR = boxRight[j];
       const bT = boxTop[j];
@@ -137,22 +142,24 @@ export function stepForceSimulation(
 
       const bCenterX = (bL + bR) * 0.5;
       const bCenterY = (bT + bB) * 0.5;
+      const weightA = hasLabelBox[i] === hasLabelBox[j] ? 0.5 : hasLabelBox[i] ? 0.25 : 0.75;
+      const weightB = 1 - weightA;
 
       // Push apart along the axis of least penetration (with slight vertical preference for wide labels)
       if (overlapY < overlapX * 0.75) {
         const signY = aCenterY >= bCenterY ? 1 : -1;
-        const pushY = overlapY * config.labelRepulsion * signY;
-        a.vy += pushY;
-        b.vy -= pushY;
+        const pushY = overlapY * config.labelRepulsion * 2 * signY;
+        a.vy += pushY * weightA;
+        b.vy -= pushY * weightB;
       } else {
         const signX = aCenterX >= bCenterX ? 1 : -1;
-        const pushX = Math.min(18, overlapX) * config.labelRepulsion * 0.7 * signX;
+        const pushX = Math.min(18, overlapX) * config.labelRepulsion * 1.4 * signX;
         const signY = aCenterY >= bCenterY ? 1 : -1;
-        const pushY = overlapY * config.labelRepulsion * 0.35 * signY;
-        a.vx += pushX;
-        a.vy += pushY;
-        b.vx -= pushX;
-        b.vy -= pushY;
+        const pushY = overlapY * config.labelRepulsion * 0.7 * signY;
+        a.vx += pushX * weightA;
+        a.vy += pushY * weightA;
+        b.vx -= pushX * weightB;
+        b.vy -= pushY * weightB;
       }
     }
   }
@@ -177,25 +184,33 @@ export function stepForceSimulation(
     dst.vy -= fy;
   }
 
-  // 3. Center gravity, integration, damping & wall bounce
+  // 3. Center gravity, soft boundary cushion, integration, damping & wall bounce
   const margin = 48;
+  const softMargin = 88;
   let totalEnergy = 0;
 
   for (let i = 0; i < n; i++) {
     const node = nodes[i];
     const labelSpan = Math.max(0, boxRight[i] - node.x);
     const rightLimit = Math.max(margin + 40, width - Math.min(130, margin + labelSpan * 0.45));
+    const softRight = Math.max(softMargin + 20, rightLimit - 36);
 
     node.vx += (cx - node.x) * config.gravity;
     node.vy += (cy - node.y) * config.gravity;
+
+    // Soft inward cushion before hitting the hard wall so outer nodes stay organic
+    if (node.x < softMargin) node.vx += (softMargin - node.x) * 0.04;
+    else if (node.x > softRight) node.vx -= (node.x - softRight) * 0.04;
+    if (node.y < softMargin) node.vy += (softMargin - node.y) * 0.04;
+    else if (node.y > height - softMargin) node.vy -= (node.y - (height - softMargin)) * 0.04;
 
     node.vx *= config.damping;
     node.vy *= config.damping;
 
     const speed = Math.hypot(node.vx, node.vy);
-    if (speed > 28) {
-      node.vx = (node.vx / speed) * 28;
-      node.vy = (node.vy / speed) * 28;
+    if (speed > 12) {
+      node.vx = (node.vx / speed) * 12;
+      node.vy = (node.vy / speed) * 12;
     }
 
     node.x += node.vx;

@@ -1,6 +1,15 @@
-import type { AppState, HitchNode, LayoutMode, NodeShape, SortDescriptor } from '../types';
+import { isNodeVisible } from '../render/canvas';
+import type {
+  AppState,
+  DatasetSchema,
+  HighlightFilter,
+  HitchNode,
+  LayoutMode,
+  NodeShape,
+  SortDescriptor,
+} from '../types';
 
-export type BuiltinDatasetId = 'composers' | 'star-wars' | 'mbta';
+export type BuiltinDatasetId = 'composers' | 'star-wars' | 'mbta' | 'cat-breeds';
 
 export interface ControlCallbacks {
   onBuiltinDatasetChange: (datasetId: BuiltinDatasetId) => void;
@@ -37,6 +46,7 @@ function hitTestNode(
   worldY: number,
   nodes: HitchNode[],
   scale: number,
+  filter: HighlightFilter,
 ): HitchNode | null {
   const threshold = 10 / scale;
   const thresholdSq = threshold * threshold;
@@ -44,6 +54,7 @@ function hitTestNode(
   let bestDistSq = thresholdSq;
 
   for (const node of nodes) {
+    if (!isNodeVisible(node, filter)) continue;
     const dx = node.x - worldX;
     const dy = node.y - worldY;
     const distSq = dx * dx + dy * dy;
@@ -70,6 +81,7 @@ export function renderSortButtons(
     btn.title = `Key ${idx + 1}`;
     btn.classList.toggle('active', sk.id === activeSortId);
     btn.addEventListener('click', () => {
+      if (btn.disabled) return;
       container.querySelectorAll('button').forEach((b) => {
         b.classList.toggle('active', b.dataset.sort === sk.id);
       });
@@ -77,6 +89,60 @@ export function renderSortButtons(
     });
     container.appendChild(btn);
   });
+}
+
+export function syncSortButtonsForLayout(
+  layout: LayoutMode,
+  schema: DatasetSchema,
+  activeSortId: string,
+): void {
+  const container = document.getElementById('sort-group');
+  if (!container) return;
+  const originId = schema.defaultSortId || schema.sortKeys[0]?.id;
+  const isGeo = layout === 'geo';
+  container.querySelectorAll<HTMLButtonElement>('button[data-sort]').forEach((btn) => {
+    const id = btn.dataset.sort;
+    btn.disabled = isGeo && id !== originId;
+    btn.classList.toggle('active', id === (isGeo ? originId : activeSortId));
+  });
+}
+
+export function renderHighlightButtons(
+  schema: DatasetSchema,
+  activeFilter: HighlightFilter,
+  onFilterChange: (filter: HighlightFilter) => void,
+): void {
+  const container = document.getElementById('highlight-group');
+  if (!container) return;
+
+  if (!schema.highlightLabel) {
+    container.style.display = 'none';
+    container.innerHTML = '';
+    return;
+  }
+
+  container.style.display = '';
+  container.innerHTML = '<span class="group-label">Show</span>';
+
+  const options: Array<{ id: HighlightFilter; label: string }> = [
+    { id: 'both', label: 'Both' },
+    { id: 'highlighted', label: schema.highlightLabel },
+    { id: 'others', label: schema.otherLabel ?? 'Others' },
+  ];
+
+  for (const opt of options) {
+    const btn = document.createElement('button');
+    btn.dataset.highlight = opt.id;
+    btn.textContent = opt.label;
+    btn.classList.toggle('active', opt.id === activeFilter);
+    btn.addEventListener('click', () => {
+      container.querySelectorAll('button').forEach((b) => {
+        b.classList.toggle('active', b.dataset.highlight === opt.id);
+      });
+      onFilterChange(opt.id);
+    });
+    container.appendChild(btn);
+  }
 }
 
 export function bindControls(
@@ -159,6 +225,9 @@ export function bindControls(
     const sortKeys = state.graph.schema.sortKeys;
     if (!Number.isNaN(index) && index >= 0 && index < sortKeys.length) {
       const sortId = sortKeys[index].id;
+      if (state.layout === 'geo' && sortId !== state.graph.schema.defaultSortId) {
+        return;
+      }
       document
         .querySelectorAll<HTMLButtonElement>('#sort-group button')
         .forEach((b) => b.classList.toggle('active', b.dataset.sort === sortId));
@@ -197,7 +266,13 @@ export function bindControls(
     }
 
     const { x, y } = screenToWorld(e.clientX, e.clientY, canvas, state);
-    const hit = hitTestNode(x, y, state.graph.nodes, state.viewport.scale);
+    const hit = hitTestNode(
+      x,
+      y,
+      state.graph.nodes,
+      state.viewport.scale,
+      state.highlightFilter,
+    );
     canvas.style.cursor = hit ? 'pointer' : 'grab';
     callbacks.onHoverNode(hit ? hit.id : null);
   });
@@ -209,7 +284,13 @@ export function bindControls(
 
     if (!dragMoved) {
       const { x, y } = screenToWorld(e.clientX, e.clientY, canvas, state);
-      const hit = hitTestNode(x, y, state.graph.nodes, state.viewport.scale);
+      const hit = hitTestNode(
+        x,
+        y,
+        state.graph.nodes,
+        state.viewport.scale,
+        state.highlightFilter,
+      );
       callbacks.onSelectNode(hit ? hit.id : null);
     }
   });
@@ -233,6 +314,10 @@ export function bindControls(
     },
     { passive: false },
   );
+
+  canvas.addEventListener('dblclick', () => {
+    callbacks.onResetView();
+  });
 }
 
 export function renderInspector(

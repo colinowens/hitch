@@ -1,6 +1,12 @@
-import { computeGeoLabelPlacements } from '../layout/geoLabels';
+import { fitGeoLabelPlacements } from '../layout/geoLabels';
 import { computePlotBounds } from '../layout/layouts';
-import type { AppState, HitchNode } from '../types';
+import type { AppState, HighlightFilter, HitchNode } from '../types';
+
+export function isNodeVisible(node: HitchNode, filter: HighlightFilter): boolean {
+  if (filter === 'highlighted') return node.highlight;
+  if (filter === 'others') return !node.highlight;
+  return true;
+}
 
 const FONT_FAMILY =
   '"AGaramondPro-Bold", "EB Garamond", "Cormorant Garamond", Garamond, Georgia, serif';
@@ -97,11 +103,23 @@ export function renderCanvas(
     const src = nodes[edge.sourceId];
     const dst = nodes[edge.targetId];
     if (!src || !dst) continue;
+    const srcVisible = isNodeVisible(src, state.highlightFilter);
+    const dstVisible = isNodeVisible(dst, state.highlightFilter);
+    const isGeoFilteredEdge = layout === 'geo' && (!srcVisible || !dstVisible);
+    if (!isGeoFilteredEdge && (!srcVisible || !dstVisible)) {
+      continue;
+    }
 
     const isFocusedEdge =
-      focusId !== null && (edge.sourceId === focusId || edge.targetId === focusId);
+      !isGeoFilteredEdge &&
+      focusId !== null &&
+      (edge.sourceId === focusId || edge.targetId === focusId);
 
-    if (focusId !== null && !isFocusedEdge) {
+    if (isGeoFilteredEdge) {
+      ctx.strokeStyle = 'rgba(156, 163, 175, 0.38)';
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 1.0 / viewport.scale;
+    } else if (focusId !== null && !isFocusedEdge) {
       ctx.strokeStyle = edge.color ?? 'rgba(220, 38, 38, 0.04)';
       ctx.globalAlpha = edge.color ? 0.14 : 1;
       ctx.lineWidth = 0.4 / viewport.scale;
@@ -157,14 +175,17 @@ export function renderCanvas(
 
   const geoLabeledNodes: HitchNode[] = [];
 
+  const dotScale = viewport.scale > 1 ? 1 / viewport.scale : 1;
+
   for (const node of orderedNodes) {
+    if (!isNodeVisible(node, state.highlightFilter)) continue;
     const isFocused = node.id === focusId;
     const isNeighbor = highlighted?.has(node.id) ?? false;
     const isSearchHit = searchMatches?.has(node.id) ?? false;
     const isDimmed =
       (highlighted !== null && !isNeighbor) || (searchMatches !== null && !isSearchHit);
 
-    const nodeSize = isFocused ? 9 : isNeighbor || isSearchHit ? 6.5 : 4.8;
+    const nodeSize = (isFocused ? 6.8 : isNeighbor || isSearchHit ? 4.8 : 3.4) * dotScale;
     ctx.globalAlpha = isDimmed && node.color ? 0.18 : 1;
     ctx.fillStyle = isFocused
       ? '#b91c1c'
@@ -182,9 +203,9 @@ export function renderCanvas(
       const side = nodeSize * 1.15;
       ctx.fillRect(node.x - side / 2, node.y - side / 2, side, side);
     } else {
-      const scale = isFocused ? 1.5 : isNeighbor || isSearchHit ? 1.2 : 1;
-      const w = 3.2 * scale;
-      const h = 6.2 * scale;
+      const scale = (isFocused ? 1.5 : isNeighbor || isSearchHit ? 1.2 : 1) * dotScale;
+      const w = 2.4 * scale;
+      const h = 4.8 * scale;
       ctx.fillStyle = isDimmed ? 'rgba(195, 16, 130, 0.2)' : '#c31082';
       ctx.fillRect(node.x - w * 1.15, node.y - h * 0.6, w, h);
       ctx.fillRect(node.x + w * 0.15, node.y - h * 0.35, w, h);
@@ -195,8 +216,8 @@ export function renderCanvas(
       layout === 'radial' ||
       layout === 'horizon' ||
       layout === 'grid' ||
+      layout === 'geo' ||
       (layout === 'force' && (nodes.length <= 160 || node.highlight)) ||
-      (layout === 'geo' && (node.highlight || viewport.scale >= 1.8)) ||
       isFocused ||
       isNeighbor ||
       isSearchHit;
@@ -229,12 +250,15 @@ export function renderCanvas(
   }
 
   if (layout === 'geo' && geoLabeledNodes.length > 0) {
-    const geoFontSize = Math.min(9, 10.5 / viewport.scale);
-    const placements = computeGeoLabelPlacements(
+    const maxGeoFont = Math.min(9, 10 / viewport.scale);
+    const minGeoFont = Math.min(6.5, 6.5 / Math.max(1, viewport.scale));
+    const visibleNodes = nodes.filter((n) => isNodeVisible(n, state.highlightFilter));
+    const { fontSize: geoFontSize, placements } = fitGeoLabelPlacements(
       geoLabeledNodes,
-      nodes,
+      visibleNodes,
       (n) => (schema.formatNodeLabel ? schema.formatNodeLabel(n) : n.label),
-      geoFontSize,
+      maxGeoFont,
+      minGeoFont,
     );
 
     ctx.save();

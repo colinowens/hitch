@@ -1,3 +1,4 @@
+import { distributeForForce } from './clusterPacking';
 import type { DatasetSchema, HitchNode, LayoutMode, SortDescriptor } from '../types';
 
 export interface PlotBounds {
@@ -81,17 +82,26 @@ export function applyLayout(
     }
 
     case 'grid': {
-      const cols = Math.max(4, Math.ceil(Math.sqrt(count * (width / Math.max(1, height)))));
+      const marginX = 48;
+      const rightLabelReserve = 128;
+      const marginY = 56;
+      const usableW = Math.max(240, width - marginX - rightLabelReserve);
+      const usableH = Math.max(200, height - marginY * 2);
+
+      const minCellW = count > 200 ? 96 : 118;
+      const maxColsByWidth = Math.max(4, Math.floor(usableW / minCellW));
+      const idealCols = Math.max(4, Math.ceil(Math.sqrt(count * (usableW / usableH))));
+      const minColsForHeight = Math.ceil(count / Math.max(1, Math.floor(usableH / 18)));
+      const cols = Math.max(Math.min(maxColsByWidth, idealCols), minColsForHeight);
       const rows = Math.ceil(count / cols);
-      const marginX = 80;
-      const marginY = 72;
-      const cellW = Math.max(90, (width - marginX * 2) / cols);
-      const cellH = Math.max(38, (height - marginY * 2) / rows);
+
+      const cellW = cols > 1 ? usableW / (cols - 1) : 0;
+      const cellH = Math.max(18, usableH / Math.max(1, rows));
 
       orderedNodes.forEach((node, i) => {
         const col = i % cols;
         const row = Math.floor(i / cols);
-        node.targetX = marginX + col * cellW + cellW * 0.25;
+        node.targetX = marginX + col * cellW;
         node.targetY = marginY + row * cellH + cellH * 0.5;
         node.targetAngle = 0;
         node.labelAlign = 'LEFT';
@@ -127,19 +137,7 @@ export function applyLayout(
     }
 
     case 'force': {
-      const seedRadius = Math.max(90, Math.min(width, height) * 0.22);
-      const step = (Math.PI * 2) / count;
-      orderedNodes.forEach((node, i) => {
-        if (node.x === 0 && node.y === 0) {
-          const angle = step * i;
-          node.x = Math.cos(angle) * seedRadius + cx;
-          node.y = Math.sin(angle) * seedRadius + cy;
-        }
-        node.targetX = node.x;
-        node.targetY = node.y;
-        node.targetAngle = 0;
-        node.labelAlign = 'LEFT';
-      });
+      distributeForForce(orderedNodes, width, height);
       break;
     }
 
@@ -169,7 +167,7 @@ export function applyLayout(
 
       const geoW = Math.max(1e-6, (maxLon - minLon) * cosLat);
       const geoH = Math.max(1e-6, maxLat - minLat);
-      const marginX = 72;
+      const marginX = 116;
       const marginY = 64;
       const availW = Math.max(200, width - marginX * 2);
       const availH = Math.max(200, height - marginY * 2);
